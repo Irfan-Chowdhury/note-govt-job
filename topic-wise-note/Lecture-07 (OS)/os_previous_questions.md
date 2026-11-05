@@ -290,6 +290,7 @@
 
 * 61. Name and define characteristics properties of the Deadlock situation in a computer system. **[Krishi Biponon Ministry-2022]**
 
+* 62. Consider page reference string `6,1,1,2,0,3,4,6,0,2,1,2,1,2,0,3,2,1,2,0` with 3 page frames. Find the number of page faults by using FIFO Algorithm. **[SBL-2023][AM-Teletalk-2023]**
 
 #### Prompt: 
 - analyse : notes/topic-wise-note/Lecture-07 (OS)/new.txt and /notes/Previous Question/FB_IT_Previous_Year_Questions.md
