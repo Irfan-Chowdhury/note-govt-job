@@ -1,0 +1,570 @@
+# Cyber Security, Cryptography & Network Security — Previous Questions (Topic-Wise with Bangla Explanations)
+
+---
+
+## Part 1: Basics and Cryptography (28)
+
+**1. Which of the following describes investigating moral conduct concerning the digital media landscape?** *[11. Officer IT - OCT’2024]*  
+(a) Cyber law | (b) Cyber safety | (c) Cyber ethics | (d) Cyber security  
+**Answer: (c) Cyber ethics**  
+**ব্যাখ্যা:** Digital media বা ইন্টারনেট ব্যবহারের নৈতিক আচরণ (moral conduct) ও উচিত-অনুচিত নিয়ে আলোচনা করে **Cyber ethics**। অন্যদিকে **Cyber law** হলো আইনি বিধিবিধান, **Cyber safety** হলো নিরাপদ ব্যবহারের সচেতনতা, এবং **Cyber security** হলো প্রযুক্তিগত সুরক্ষা ব্যবস্থা।
+
+**2. What are computer crimes that are organized around the Internet called?** *[5. Senior Officer (IT)-22.05.2026]*  
+(a) Cyber Crimes | (b) Computer Hardware Crimes | (c) Software Errors | (d) Network Maintenance  
+**Answer: (a) Cyber Crimes**  
+**ব্যাখ্যা:** ইন্টারনেট বা কম্পিউটার নেটওয়ার্ক ব্যবহার করে যে অপরাধ (যেমন—hacking, phishing, identity theft) সংঘটিত হয়, তাকে **Cyber Crimes** বলে।
+
+**3. Which of the following is the most secure practice for protecting a computer system?** *[3. Officer (IT)-27.07.2026]*  
+(a) Share passwords with colleagues. | (b) Disable antivirus software. | (c) Regularly update the operating system. | (d) Use the same password for every account.  
+**Answer: (c) Regularly update the operating system.**  
+**ব্যাখ্যা:** Operating System নিয়মিত update করলে নিরাপত্তা ত্রুটি (security patches/vulnerabilities) ঠিক হয়ে যায়। Password share করা, antivirus বন্ধ রাখা বা সব অ্যাকাউন্টে একই password ব্যবহার করা অত্যন্ত ঝুঁকিপূর্ণ।
+
+**4. Which of the following is the best practice before installing new software on a bank computer?** *[3. Officer (IT)-27.07.2026]*  
+(a) Disable the firewall permanently. | (b) Verify that the software is from a trusted source. | (c) Turn off the antivirus permanently. | (d) Remove all existing software.  
+**Answer: (b) Verify that the software is from a trusted source.**  
+**ব্যাখ্যা:** যেকোনো নতুন software ইনস্টল করার আগে সেটি **trusted source** থেকে এসেছে কি না তা যাচাই করতে হয়, যাতে malware বা trojan প্রবেশ করতে না পারে। Firewall বা antivirus বন্ধ করা যাবে না।
+
+**5. Which of the following best describes the CIA Triad in information security?** *[3. Officer (IT)-27.07.2026]*  
+(a) Confidentiality, Integrity, Availability | (b) Confidentiality, Internet, Authentication | (c) Communication, Integrity, Access | (d) Cryptography, Identification, Authorization  
+**Answer: (a) Confidentiality, Integrity, Availability**  
+**ব্যাখ্যা:** Information Security-এর মূল তিনটি স্তম্ভ হলো **CIA Triad**: **Confidentiality** (তথ্যের গোপনীয়তা), **Integrity** (তথ্যের নির্ভুলতা ও অপরিবর্তিত থাকা), এবং **Availability** (প্রয়োজনের সময় সিস্টেম/তথ্য পাওয়া)।
+
+**6. Cyber security Triad means** *[20. AP- September’2020]*  
+(a) Confidentiality, Reliability and Availability | (b) Confidentiality, Reliability and Accessibility | (c) Confidentiality, Integrity and Availability | (d) Privacy, Integrity and Approachability  
+**Answer: (c) Confidentiality, Integrity and Availability**  
+**ব্যাখ্যা:** Cyber security Triad বলতে **CIA Triad** (Confidentiality, Integrity, Availability)-কেই বোঝায়।
+
+**7. In the CIA Triad, what does "A" stand for?** *[5. Senior Officer (IT)-22.05.2026]*  
+(a) Authentication | (b) Availability | (c) Authorization | (d) Access Control  
+**Answer: (b) Availability**  
+**ব্যাখ্যা:** CIA Triad-এ **A** হলো **Availability** (প্রয়োজনের সময় অনুমোদিত ব্যবহারকারীর জন্য সিস্টেম ও ডেটা সচল থাকা)। Authentication বা Authorization হলো Access Control-এর অংশ।
+
+**8. Which of the following principle would be broken if a computer was no longer accessible?** *[11. Officer IT - OCT’2024]*  
+(a) Availability | (b) Access control | (c) Confidentiality | (d) All of the above  
+**Answer: (a) Availability**  
+**ব্যাখ্যা:** কম্পিউটার বা সার্ভার accessible না থাকলে (যেমন DoS অ্যাটাকের কারণে) **Availability** নীতি ভঙ্গ হয়। **Confidentiality** নষ্ট হয় ডেটা ফাঁস হলে।
+
+**9. Which of the following is an attack that threatens the integrity of information?** *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) Falsification of web pages | (b) Illegal copy of data stored in system | (c) DoS attack that creates system overload | (d) Wiretapping of communication contents  
+**Answer: (a) Falsification of web pages**  
+**ব্যাখ্যা:** ওয়েব পেজের তথ্য বিকৃত বা পরিবর্তন করা (**Falsification of web pages**) হলো **Integrity** আক্রমণ। Illegal copy ও Wiretapping আঘাত করে **Confidentiality**-কে, আর DoS আঘাত করে **Availability**-কে।
+
+**10. Which of the following is an attack that threatens the integrity of information?** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) Falsification of web pages | (b) Illegal copy of data stored in system | (c) DoS attack that creates system overload | (d) Wiretapping of communication contents  
+**Answer: (a) Falsification of web pages**  
+**ব্যাখ্যা:** অননুমোদিতভাবে ওয়েব পেজ বা ডেটা পরিবর্তন করা **Integrity** নষ্ট করে। Wiretapping/Illegal copy নষ্ট করে Confidentiality, এবং DoS নষ্ট করে Availability।
+
+**11. Special set of characters that computer associates with specific user identification is classified as** *[25. AP- Probashi Kallyan Bank-September'2019]*  
+(a) password | (b) identity code | (c) inquiry code | (d) dump code  
+**Answer: (a) password**  
+**ব্যাখ্যা:** কোনো নির্দিষ্ট ব্যবহারকারীর পরিচয় (user ID) যাচাইয়ের জন্য ব্যবহৃত গোপন character সমষ্টিকে **password** বলে।
+
+**12. Which of the following is an example of "something you are" in authentication?** *[3. Officer (IT)-27.07.2026]*  
+(a) Password | (b) Smart Card | (c) Fingerprint | (d) PIN  
+**Answer: (c) Fingerprint**  
+**ব্যাখ্যা:** Authentication-এর ৩টি factor: **Something you know** (Password, PIN), **Something you have** (Smart Card, OTP phone), এবং **Something you are** (Biometrics যেমন Fingerprint, Face ID)।
+
+**13. What is Two-Factor Authentication?** *[5. Senior Officer (IT)-22.05.2026]*  
+(a) A security process that requires two different methods of verification | (b) A method of creating two user accounts | (c) A technique used to store two copies of data | (d) A process of using two passwords only  
+**Answer: (a) A security process that requires two different methods of verification**  
+**ব্যাখ্যা:** **2FA (Two-Factor Authentication)**-এ পরিচয় যাচাইয়ের জন্য দুটি ভিন্ন ধরনের verification লাগে (যেমন—Password + OTP বা Password + Fingerprint)। শুধু দুটি password দিলে তা 2FA হয় না।
+
+**14. A logged-in user with a "viewer" role receives HTTP 403 on an admin page. Which concept denied access?** *[1. Combined Bank (AP)-31.10.2026]*  
+(a) Authentication | (b) Encryption | (c) Hashing | (d) Authorization  
+**Answer: (d) Authorization**  
+**ব্যাখ্যা:** ইউজার ইতোমধ্যেই logged-in (অর্থাৎ **Authentication** সম্পন্ন হয়েছে), কিন্তু admin পেজে যাওয়ার অনুমতি (permission) না থাকায় **HTTP 403 Forbidden** এসেছে—এটি **Authorization**-এর কাজ।
+
+**15. Which concept ensures that a sender cannot deny having sent a message?** *[8. Officer IT-2026]*  
+(a) Confidentiality | (b) Integrity | (c) Non-repudiation | (d) Availability  
+**Answer: (c) Non-repudiation**  
+**ব্যাখ্যা:** **Non-repudiation** নিশ্চিত করে যে প্রেরক পরবর্তীতে বার্তা বা লেনদেন করার কথা অস্বীকার করতে পারবে না। এটি **Digital Signature** ও audit log-এর মাধ্যমে নিশ্চিত করা হয়।
+
+**16. What is the principle of least privilege?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) Every user receives administrator access | (b) All services must run as root | (c) Users and processes receive only the permissions necessary for their tasks | (d) Passwords should never expire  
+**Answer: (c) Users and processes receive only the permissions necessary for their tasks**  
+**ব্যাখ্যা:** **Principle of Least Privilege** অনুযায়ী, কোনো user বা process-কে তার কাজ করার জন্য ঠিক যতটুকু ন্যূনতম permission প্রয়োজন, ঠিক ততটুকুই দেওয়া হয়—অতিরিক্ত কোনো ক্ষমতা দেওয়া হয় না।
+
+**17. USER150, USER153 can do certain tasks and USER151, USER152 can also do certain tasks as depicted in the picture. For this reason, two ____ have been created.** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) Roles | (b) Privileges | (c) Functions | (d) Stored Procedures  
+**Answer: (a) Roles**  
+**ব্যাখ্যা:** ডায়াগ্রামে `Account MGR` এবং `Inventory MGR` নামে দুটি **Role** তৈরি করে তাদের অধীনে নির্দিষ্ট privilege (CREATE TABLE, SELECT, INSERT) দেওয়া হয়েছে এবং সেগুলো user-দের assign করা হয়েছে—এটি **RBAC (Role-Based Access Control)**।
+
+**18. In a vigenere ciper plaintext is mypassword, and key is stream. What is the cipher text-** *[20. AP- September’2020]*  
+(a) d q edrdnfgf | (b) ergeseohih | (c) pm g pkpizoz | (d) fshftfpiji  
+**Answer: (b) ergeseohih**  
+**ব্যাখ্যা:** Vigenère cipher-এ প্রতিটি অক্ষর `C = (P + K) mod 26` সূত্রে যোগ হয় (`a=0...z=25`)। `m(12)+s(18)=30 mod 26 = 4 (e)`, `y(24)+t(19)=43 mod 26 = 17 (r)`, `p(15)+r(17)=32 mod 26 = 6 (g)`... এভাবে পুরো ciphertext হয় **ergeseohih**।
+
+**19. Which cryptographic algorithm is asymmetric?** *[7. 49th Special BCS-2025 (Information and Communication Technology)]*  
+(a) DES | (b) AES | (c) Triple DES | (d) RSA  
+**Answer: (d) RSA**  
+**ব্যাখ্যা:** **RSA** হলো Asymmetric (Public-key ও Private-key) এনক্রিপশন অ্যালগরিদম। **DES, AES, Triple DES (3DES)** হলো Symmetric encryption (একই key দিয়ে encrypt ও decrypt)।
+
+**20. Which one of the following is false for cryptography?** *[16. SO (IT) - September’2021]*  
+(a) Asymmetric key system uses only the private key | (b) An asymmetric key system makes use of both the public key and the private key | (c) An Asymmetric key system is used as a Public Key Infrastructure or PKI for short | (d) None of the above statements is false  
+**Answer: (a) Asymmetric key system uses only the private key**  
+**ব্যাখ্যা:** Asymmetric cryptography-তে একটি নয়, বরং দুটি key—**Public key** এবং **Private key** উভয়ই ব্যবহৃত হয়। তাই (a) উক্তিটি মিথ্যা।
+
+**21. Which algorithm is a cryptographic hash function?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) AES | (b) RSA | (c) SHA-256 | (d) Diffie-Hellman  
+**Answer: (c) SHA-256**  
+**ব্যাখ্যা:** **SHA-256** একটি one-way **cryptographic hash function** যা 256-bit digest তৈরি করে। **AES** = Symmetric encryption, **RSA** = Asymmetric encryption, **Diffie-Hellman** = Key exchange protocol।
+
+**22. Which of the followings is not a data encryption algorithm** *[20. AP- September’2020]*  
+(a) MD5 | (b) SHA1 | (c) RSA | (d) AES  
+**Answer: (b) SHA1**  
+**ব্যাখ্যা:** **SHA-1** (এবং MD5-ও মূলত) hashing algorithm, data encryption algorithm নয়। তবে প্রশ্নপত্রে **SHA1** (b) উত্তর হিসেবে দেওয়া আছে; **RSA** (asymmetric) ও **AES** (symmetric) হলো encryption algorithm।
+
+**23. Digital Signature uses which algorithm?** *[10. Bangladesh Bank AD (ICT) - February’2025]*  
+(a) AES | (b) RSA | (c) DES | (d) Diffie-Hellman  
+**Answer: (b) RSA**  
+**ব্যাখ্যা:** Digital Signature তৈরিতে প্রেরকের **Private key** ও যাচাইয়ে **Public key** লাগে, যা Asymmetric algorithm যেমন **RSA** (বা DSA/ECDSA) ব্যবহার করে। AES ও DES হলো symmetric।
+
+**24. Digital signature uses which algorithm for encryption?** *[10. Bangladesh Bank AD (ICT) - February’2025]*  
+(a) Symmetric Key Algorithm | (b) Asymmetric Key Algorithm | (c) Hashing Algorithm only | (d) Stream Cipher  
+**Answer: (b) Asymmetric Key Algorithm**  
+**ব্যাখ্যা:** Digital Signature-এ মেসেজের hash-কে প্রেরকের **Private key** দিয়ে encrypt করা হয়—যা **Asymmetric Key Algorithm**।
+
+**25. Digital signature is a cryptographic method that ensures** *[20. AP- September’2020]*  
+(a) Data confidentiality, integrity, availability | (b) data integrity, authentication, nonrepudiation | (c) data privacy, integrity, accessibility | (d) Data privacy integrity, approachability  
+**Answer: (b) data integrity, authentication, nonrepudiation**  
+**ব্যাখ্যা:** Digital signature তিনটি জিনিস নিশ্চিত করে: **Data Integrity** (তথ্য বদলায়নি), **Authentication** (প্রেরক আসল), এবং **Non-repudiation** (প্রেরক অস্বীকার করতে পারবে না)। এটি confidentiality (গোপনীয়তা) দেয় না।
+
+**26. Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?** *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) To manage a private key shared among the parties to the transaction. | (b) To manage digital signatures of the parties to the transaction | (c) To manage the passwords of the parties to the transaction | (d) To issue a digital certificate for the public key of the parties to the transaction  
+**Answer: (a) To manage a private key shared among the parties to the transaction.**  
+**ব্যাখ্যা:** মূল প্রশ্নব্যাংকে উত্তর (a) ছাপা থাকলেও, প্রকৃতপক্ষে **CA (Certification Authority)**-এর আসল কাজ হলো **(d) To issue a digital certificate**—যা কোনো ব্যক্তির বা ওয়েবসাইটের public key-কে তার পরিচয়ের সাথে যুক্ত করে দেয়। CA কারও private key বা password ম্যানেজ করে না।
+
+**27. Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) To manage a private key shared among the parties to the transaction. | (b) To manage digital signatures of the parties to the transaction | (c) To manage the passwords of the parties to the transaction | (d) To issue a digital certificate for the public key of the parties to the transaction  
+**Answer: (a) To manage a private key shared among the parties to the transaction.**  
+**ব্যাখ্যা:** প্রশ্ন ২৬-এর মতোই মূল উত্তরপত্রে (a) দেওয়া থাকলেও সঠিক প্রযুক্তিগত কাজ হলো **(d)**—অর্থাৎ Public key-এর জন্য **Digital Certificate issue** করা।
+
+**28. In the ____ protocol, the symmetric key is K = Gxy mod N, where G and N are public numbers.** *[16. SO (IT) - September’2021]*  
+(a) Needham-Schroeder | (b) Otway – Rees | (c) Diffie – Hellman | (d) Kerberos  
+**Answer: (c) Diffie – Hellman**  
+**ব্যাখ্যা:** **Diffie-Hellman Key Exchange** প্রোটোকলে দুটি পক্ষ অনিরাপদ নেটওয়ার্কে public number `G` ও `N` এবং নিজস্ব secret `x, y` ব্যবহার করে অভিন্ন shared symmetric key $K = G^{xy} \bmod N$ তৈরি করে। **Kerberos** হলো ticket-based authentication protocol।
+
+---
+
+## Part 2: Network Security (34)
+
+**29. What is Firewall?** *[4. Senior Officer (IT)-25.07.2026]*  
+(a) A device used for printing documents | (b) A network security system that filters network traffic | (c) A software used for creating presentations | (d) A device used for storing data  
+**Answer: (b) A network security system that filters network traffic**  
+**ব্যাখ্যা:** **Firewall** হলো এমন একটি network security system (hardware বা software) যা নির্দিষ্ট নিরাপত্তা নিয়ম (rules) অনুযায়ী নেটওয়ার্ক ট্রাফিক filter, monitor ও control করে।
+
+**30. What is the purpose of a Firewall?** *[5. Senior Officer (IT)-22.05.2026]*  
+(a) To increase internet speed | (b) To protect a network from unauthorized access | (c) To store data permanently | (d) To create computer programs  
+**Answer: (b) To protect a network from unauthorized access**  
+**ব্যাখ্যা:** Firewall-এর প্রধান উদ্দেশ্য হলো বাইরের অননুমোদিত প্রবেশ (**unauthorized access**) থেকে অভ্যন্তরীণ নেটওয়ার্ককে সুরক্ষা দেওয়া।
+
+**31. Firewall is used to:** *[8. Officer IT-2026]*  
+(a) Store data | (b) Monitor network traffic | (c) Compile programs | (d) Create backups  
+**Answer: (b) Monitor network traffic**  
+**ব্যাখ্যা:** প্রদত্ত অপশনগুলোর মধ্যে Firewall নেটওয়ার্ক ট্রাফিক পর্যবেক্ষণ ও নিয়ন্ত্রণ (**Monitor network traffic**) করার কাজে ব্যবহৃত হয়।
+
+**32. In computers, why is firewall uses for?** *[19. Officer (IT) - 2020]*  
+(a) Securing the computers | (b) Data Transmission | (c) Authentication | (d) Monitoring  
+**Answer: (c) Authentication**  
+**ব্যাখ্যা:** প্রশ্নব্যাংকে উত্তর (c) ছাপা হয়েছে, তবে সঠিকভাবে Firewall ব্যবহৃত হয় **(a) Securing the computers** বা নেটওয়ার্ক ট্রাফিক filter/monitor করার জন্য (Authentication-এর জন্য নয়)।
+
+**33. In computers, why Firewall used for?** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) Securing the computer | (b) Data Transmission | (c) Authentication | (d) Monitoring  
+**Answer: (a) Securing the computer**  
+**ব্যাখ্যা:** Firewall মূলত অননুমোদিত নেটওয়ার্ক ট্রাফিক ব্লক করে কম্পিউটার ও নেটওয়ার্ককে সুরক্ষিত (**Securing the computer**) রাখতে ব্যবহৃত হয়।
+
+**34. What is the function of a firewall?** *[12. BCC-AP - 2023]*  
+(No options in source)  
+**Answer: Network monitoring, filtering, and controlling of incoming and outgoing traffic**  
+**ব্যাখ্যা:** Firewall-এর কাজ হলো নেটওয়ার্কে আসা (incoming) এবং বাইরে যাওয়া (outgoing) ট্রাফিক monitor, filter এবং control করা।
+
+**35. Firewall examines each ___ that are entering or leaving the internal network.** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) emails users | (b) updates | (c) connections | (d) data packets  
+**Answer: (d) data packets**  
+**ব্যাখ্যা:** নেটওয়ার্কে প্রবেশ বা বের হওয়ার সময় Firewall প্রতিটি **data packet** (তার IP, port, protocol ইত্যাদি) পরীক্ষা করে rules অনুযায়ী allow বা block করে।
+
+**36. The firewall works at the ___ layer of OSI model.** *[7. 49th Special BCS-2025 (Information and Communication Technology)]*  
+(a) Network | (b) Physical | (c) Data link | (d) Presentation  
+**Answer: (a) Network**  
+**ব্যাখ্যা:** সাধারণ Packet-filtering Firewall মূলত OSI মডেলের **Network Layer (Layer 3)**-এ (এবং Transport Layer-এর port নিয়ে) কাজ করে। Proxy Firewall বা WAF কাজ করে Application Layer-এ।
+
+**37. Between a client and a web server, which of the following is used to inspect the data sent from the client to the web server and block attacks such as SOL injection?** *[16. SO (IT) - September’2021]*  
+(a) Cluster configuration | (b) Load balancing function | (c) SSL-VPN function | (d) WAF  
+**Answer: (d) WAF**  
+**ব্যাখ্যা:** **WAF (Web Application Firewall)** client ও web server-এর মাঝে থেকে HTTP/HTTPS ট্রাফিক পরীক্ষা করে এবং **SQL Injection, XSS** ইত্যাদি ওয়েব আক্রমণ ব্লক করে।
+
+**38. An engineer needs to configure an access list (ACL) to block standard web traffic (HTTP) targeting a specific web server host at 172.16.1.50. Which statement represents a valid extended ACL rule syntax?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) access-list 10 deny host 172.16.1.50 eq 80 | (b) access-list 101 deny tcp any host 172.16.1.50 eq 80 | (c) access-list 101 block http host 172.16.1.50 | (d) access-list 10 deny tcp host 172.16.1.50 any port 80  
+**Answer: (b) access-list 101 deny tcp any host 172.16.1.50 eq 80**  
+**ব্যাখ্যা:** Cisco Extended ACL-এর নম্বর **100–199** (তাই `101`, যেখানে `10` হলো Standard ACL)। HTTP চলে **TCP port 80**-তে। তাই সঠিক syntax: `access-list 101 deny tcp any host 172.16.1.50 eq 80`।
+
+**39. What is the primary purpose of a "Demilitarized Zone" (DMZ)?** *[8. Officer IT-2026]*  
+(a) To store the core database | (b) To host public-facing services (Web, Email) separate from the Internal LAN | (c) To connect the CEO's computer to the internet | (d) To test viruses safely  
+**Answer: (b) To host public-facing services (Web, Email) separate from the Internal LAN**  
+**ব্যাখ্যা:** **DMZ** হলো ইন্টারনেট ও internal LAN-এর মাঝের একটি সুরক্ষিত বাফার নেটওয়ার্ক, যেখানে public-facing server (যেমন Web, Email, DNS) রাখা হয়—যাতে এগুলো হ্যাক হলেও অভ্যন্তরীণ নেটওয়ার্ক নিরাপদ থাকে।
+
+**40. Which network security component is designed to passively monitor traffic and alert administrators to suspicious patterns without dropping packets inline?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) Stateful Firewall | (b) Intrusion Prevention System (IPS) | (c) Proxy Server | (d) Intrusion Detection System (IDS)  
+**Answer: (d) Intrusion Detection System (IDS)**  
+**ব্যাখ্যা:** **IDS** passive-ভাবে ট্রাফিক পর্যবেক্ষণ করে এবং সন্দেহজনক কিছু দেখলে শুধু alert পাঠায় (প্যাকেট drop করে না)। অন্যদিকে **IPS** inline থেকে আক্রমণ detect ও **block** উভয়ই করে।
+
+**41. What does https mean?** *[35. Janata Bank Limited — AEO- (IT) Preliminary Exam - 2015]*  
+(a) Hypertext Transfer Protocol Secure | (b) Hypertext Transfer Protocol System | (c) Hypertext Transfer Protocol Service | (d) Hypertext Transfer Protocol Sense  
+**Answer: (a) Hypertext Transfer Protocol Secure**  
+**ব্যাখ্যা:** **HTTPS**-এর পূর্ণরূপ **Hypertext Transfer Protocol Secure**, যা HTTP-এর সাথে SSL/TLS এনক্রিপশন যুক্ত করে।
+
+**42. HTTPS is more secure than HTTP because it uses:** *[8. Officer IT-2026]*  
+(a) IP | (b) Encryption | (c) Cookies | (d) Proxy  
+**Answer: (b) Encryption**  
+**ব্যাখ্যা:** HTTP ডেটা plain text-এ পাঠায়, কিন্তু **HTTPS** TLS/SSL **Encryption** ব্যবহার করে ডেটা নিরাপদ ও গোপন রাখে।
+
+**43. Which protocol is primarily used for securely browsing the web?** *[8. Officer IT-2026]*  
+(a) HTTP | (b) FTP | (c) HTTPS | (d) SMTP  
+**Answer: (c) HTTPS**  
+**ব্যাখ্যা:** নিরাপদ web browsing-এর জন্য **HTTPS** ব্যবহৃত হয়। **FTP** ফাইল ট্রান্সফারে ও **SMTP** ইমেইল পাঠাতে ব্যবহৃত হয়।
+
+**44. Which protocol is used for secure web browsing?** *[28. Combined Bank — Assistant Maintenance Engineer MCQ Test - 30-11-2018 (Exam Taker : AUST)]*  
+(a) WWW | (b) RSA | (c) ftp | (d) https  
+**Answer: (d) https**  
+**ব্যাখ্যা:** Secure web browsing-এর প্রোটোকল হলো **HTTPS**। RSA হলো encryption algorithm, FTP ফাইল ট্রান্সফার প্রোটোকল।
+
+**45. Which protocol is used for secured web browsing** *[32. Sonali Bank Limited — Assistant Engineer Preliminary Exam - 2016]*  
+(a) WWW | (b) RSA | (c) https | (d) ftp  
+**Answer: (c) https**  
+**ব্যাখ্যা:** ব্রাউজার ও ওয়েব সার্ভারের মধ্যে নিরাপদ যোগাযোগের জন্য **HTTPS** ব্যবহৃত হয়।
+
+**46. Which of the following protocols is used together with HTTP in HTTPS?** *[6. 49th Special BCS-2025 (Computer Science)]*  
+(a) SHA | (b) SSH | (c) TLS | (d) VPN  
+**Answer: (c) TLS**  
+**ব্যাখ্যা:** **HTTPS = HTTP + TLS** (পূর্বে SSL)। **SHA** হলো hash function, **SSH** হলো remote login protocol।
+
+**47. What is the default port number for HTTPS?** *[1. Combined Bank (AP)-31.10.2026]*  
+(a) 21 | (b) 25 | (c) 80 | (d) 443  
+**Answer: (d) 443**  
+**ব্যাখ্যা:** HTTPS-এর default port **443**। অন্য অপশনগুলো: **21** = FTP, **25** = SMTP, **80** = HTTP।
+
+**48. Whis is the Port number of HTTPS?** *[4. Senior Officer (IT)-25.07.2026]*  
+(a) 21 | (b) 25 | (c) 80 | (d) 443  
+**Answer: (d) 443**  
+**ব্যাখ্যা:** HTTPS ব্যবহার করে **443** পোর্ট, আর সাধারণ HTTP ব্যবহার করে **80** পোর্ট।
+
+**49. What is the HTTPs Port Number?** *[5. Senior Officer (IT)-22.05.2026]*  
+(a) 21 | (b) 80 | (c) 443 | (d) 2  
+**Answer: (c) 443**  
+**ব্যাখ্যা:** HTTPS-এর স্ট্যান্ডার্ড TCP পোর্ট নম্বর **443**।
+
+**50. Which of these is the default port number for many web servers when using HTTPS?** *[11. Officer IT - OCT’2024]*  
+(a) 443 | (b) 80 | (c) 20 | (d) 40  
+**Answer: (a) 443**  
+**ব্যাখ্যা:** ওয়েব সার্ভারে HTTPS ট্রাফিকের জন্য default port হলো **443** (HTTP = 80, FTP data = 20)।
+
+**51. Which of the following statements is false for SSL?** *[16. SO (IT) - September’2021]*  
+(a) Secure Sockets Layer (SSL) is a security protocol that provides privacy, authentication, and integrity to Internet communications | (b) SSL evolved into Transport Layer Security (TLS) | (c) SSL's final version was SSL 4.0 | (d) None of the above statements is false  
+**Answer: (c) SSL's final version was SSL 4.0**  
+**ব্যাখ্যা:** SSL-এর সর্বশেষ ভার্সন ছিল **SSL 3.0** (SSL 4.0 নামে কোনো ভার্সন নেই)। এরপর এটি **TLS 1.0**-এ রূপান্তরিত হয় (বর্তমান সর্বশেষ TLS 1.3)। তাই (c) মিথ্যা।
+
+**52. What is/are the main operation of SSL/TLS?** *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) Encrypt packet in Data Link Layer | (b) Check error in Network Layer | (c) Ensure data security in Transport Layer | (d) All of above  
+**Answer: (d) All of above**  
+**ব্যাখ্যা:** মূল প্রশ্নব্যাংকে উত্তর (d) দেওয়া থাকলেও, প্রযুক্তিগতভাবে SSL/TLS প্রধানত **(c) Transport Layer (TCP)-এর ওপরে** কাজ করে ডেটা encryption, integrity ও authentication নিশ্চিত করে (Data Link বা Network layer-এ নয়)।
+
+**53. What is/are the main operation of SSL/TLS?** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) Encrypt packet in Data Link Layer | (b) Check error in Network Layer | (c) Ensure data security in Transport Layer | (d) All of above  
+**Answer: (d) All of above**  
+**ব্যাখ্যা:** প্রশ্ন ৫২-এর মতোই উত্তরপত্রে (d) থাকলেও সঠিক ধারণা হলো **(c) Ensure data security in Transport Layer**।
+
+**54. Which protocol is commonly used to securely access a remote Linux server through a command-line interface?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) Telnet | (b) SSH | (c) FTP | (d) SNMP  
+**Answer: (b) SSH**  
+**ব্যাখ্যা:** Linux সার্ভারে নিরাপদে (encrypted) CLI remote login করার জন্য **SSH (Secure Shell)** ব্যবহৃত হয়। **Telnet** plain-text পাঠায় বলে অনিরাপদ।
+
+**55. Which of the following is the most secure method for remote administration of a Linux server?** *[8. Officer IT-2026]*  
+(a) Telnet using root account | (b) SSH using password authentication | (c) SSH using key-based authentication | (d) VNC without encryption  
+**Answer: (c) SSH using key-based authentication**  
+**ব্যাখ্যা:** SSH-এ password-এর চেয়ে **key-based authentication** (public/private key pair) অনেক বেশি নিরাপদ, কারণ এটি brute-force password attack প্রতিরোধ করে।
+
+**56. What is the standard port number used by Secure Shell (SSH) for encrypted remote access?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) Port 20 | (b) Port 22 | (c) Port 25 | (d) Port 443  
+**Answer: (b) Port 22**  
+**ব্যাখ্যা:** SSH-এর স্ট্যান্ডার্ড পোর্ট **22** (Telnet = 23, SMTP = 25, HTTPS = 443, FTP data = 20)।
+
+**57. Which standard TCP port is assigned for contacting SSH servers?** *[8. Officer IT-2026]*  
+(a) 21 | (b) 22 | (c) 23 | (d) 24  
+**Answer: (b) 22**  
+**ব্যাখ্যা:** SSH সার্ভারের জন্য নির্ধারিত TCP পোর্ট হলো **22** (FTP = 21, Telnet = 23)।
+
+**58. In which layer IpSec works?** *[12. BCC-AP - 2023]*  
+(No options in source)  
+**Answer: Network Layer**  
+**ব্যাখ্যা:** **IPsec** OSI মডেলের **Network Layer (Layer 3)**-এ কাজ করে এবং IP packet-কে encrypt ও authenticate করে (VPN-এ ব্যাপকভাবে ব্যবহৃত)।
+
+**59. Which of the items listed below is the least strong security protocol?** *[11. Officer IT - OCT’2024]*  
+(a) SFTP | (b) SMTP | (c) SSL | (d) HTTPS  
+**Answer: (b) SMTP**  
+**ব্যাখ্যা:** **SMTP** মূলত ইমেইল পাঠানোর প্রোটোকল, যা ডিফল্টভাবে encryption ছাড়া (plain text) কাজ করে; তাই এটি সবচেয়ে দুর্বল। **SFTP, SSL, HTTPS** সবই নিরাপত্তা/এনক্রিপশন দেয়।
+
+**60. What kind of encryption is used for securing emails in transit?** *[10. Bangladesh Bank AD (ICT) - February’2025]*  
+(a) Symmetric Encryption | (b) Asymmetric Encryption | (c) TLS (Transport Layer Security) | (d) Hashing  
+**Answer: (c) TLS (Transport Layer Security)**  
+**ব্যাখ্যা:** ইন্টারনেট দিয়ে ইমেইল যাওয়ার সময় (in transit) সার্ভার-টু-সার্ভার যোগাযোগ নিরাপদ রাখতে **TLS** প্রোটোকল ব্যবহৃত হয়।
+
+**61. Which algorithm is used in email security?** *[10. Bangladesh Bank AD (ICT) - February’2025]*  
+(a) AES | (b) RSA | (c) SHA | (d) All of the above  
+**Answer: (d) All of the above**  
+**ব্যাখ্যা:** Email security (যেমন PGP, S/MIME, TLS)-এ ডেটা এনক্রিপশনের জন্য **AES** (symmetric), key exchange/signature-এর জন্য **RSA** (asymmetric), এবং integrity যাচাইয়ের জন্য **SHA** (hashing)—সবগুলোই ব্যবহৃত হয়।
+
+**62. Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) WEP | (b) WPA | (c) WPA2 | (d) WPS  
+**Answer: (c) WPA2**  
+**ব্যাখ্যা:** **WPA2** (IEEE 802.11i) প্রোটোকলে শক্তিশালী **AES-CCMP** এনক্রিপশন চালু হয়। এর আগে WEP-এ ছিল RC4 (ভাঙা/দুর্বল) এবং WPA-তে ছিল TKIP।
+
+---
+
+## Part 3: Network Attacks (8)
+
+**63. Which attack floods a system with traffic?** *[8. Officer IT-2026]*  
+(a) Phishing | (b) DOS | (c) Spoofing | (d) Sniffing  
+**Answer: (b) DOS**  
+**ব্যাখ্যা:** **DoS (Denial of Service)** অ্যাটাকে অতিরিক্ত ট্রাফিক পাঠিয়ে সার্ভারকে অচল করে দেওয়া হয়। **Phishing** = প্রতারণামূলক ইমেইল, **Spoofing** = ভুয়া পরিচয় ধারণ, **Sniffing** = নেটওয়ার্ক প্যাকেট গোপনে দেখা।
+
+**64. ____ is an assault on a service from a single source that floods it with so many requests that it becomes overwhelmed and it is either stopped completely or operates at a significantly reduced rate?** *[23. AME(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) Denial-of-services(DoS) attack | (b) Spoofing attack | (c) Cross-site scripting (XSS) | (d) Buffer overflow attack  
+**Answer: (a) Denial-of-services(DoS) attack**  
+**ব্যাখ্যা:** একটিমাত্র উৎস (single source) থেকে অসংখ্য request পাঠিয়ে কোনো সার্ভিস বন্ধ বা ধীরগতি করে দেওয়াকে **DoS attack** বলে। একাধিক উৎস (botnet) থেকে হলে তাকে **DDoS** বলে।
+
+**65. Which attack redirects users to a fake website?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) Phishing | (b) Pharming | (c) Man-in-the-Middle (MitM) | (d) SQL Injection  
+**Answer: (b) Pharming**  
+**ব্যাখ্যা:** **Pharming**-এ DNS cache poisoning বা hosts file পরিবর্তন করে আসল ওয়েবসাইটের URL টাইপ করলেও ব্যবহারকারীকে ভুয়া (fake) ওয়েবসাইটে redirect করা হয়।
+
+**66. Which is not a type of DNS attack?** *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) Cache Poisoning Attack | (b) Denial of service Attack | (c) DNS spoofing | (d) CSRF Attack  
+**Answer: (d) CSRF Attack**  
+**ব্যাখ্যা:** Cache Poisoning, DoS এবং DNS spoofing হলো DNS সম্পর্কিত আক্রমণ। **CSRF (Cross-Site Request Forgery)** হলো একটি web application attack, যা logged-in ইউজারের ব্রাউজার দিয়ে ভুয়া request পাঠায়।
+
+**67. Which is not a type of DNS attack?** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) Cache Poisoning Attack | (b) Denial of service Attack | (c) DNS spoofing | (d) CSRF Attack  
+**Answer: (d) CSRF Attack**  
+**ব্যাখ্যা:** **CSRF** একটি ওয়েব অ্যাপ্লিকেশন vulnerability/attack, এটি কোনো DNS attack নয়।
+
+**68. Which attack creates a fake wireless access point?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) MAC filtering | (b) Evil twin | (c) Port scanning | (d) Packet fragmentation  
+**Answer: (b) Evil twin**  
+**ব্যাখ্যা:** আসল Wi-Fi-এর মতো একই নামে (SSID) একটি ভুয়া wireless access point তৈরি করে ব্যবহারকারীর ডেটা চুরি করাকে **Evil Twin** attack বলে।
+
+**69. Which of the below-mentioned tool is used for Wi-Fi hacking?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) Wireshark | (b) Nessus | (c) Aircrack-ng | (d) Snort  
+**Answer: (c) Aircrack-ng**  
+**ব্যাখ্যা:** **Aircrack-ng** হলো Wi-Fi (WEP/WPA/WPA2) সিকিউরিটি অডিটিং ও ক্র্যাকিং টুল। অন্য অপশন: **Wireshark** = packet sniffer, **Nessus** = vulnerability scanner, **Snort** = IDS/IPS।
+
+**70. An administrator executes a packet capture using Wireshark and notices TCP flags set to SYN followed by SYN-ACK, but the client repeatedly sends RST instead of ACK. What condition does this pattern most strongly indicate?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) Normal 3-way TCP handshake completion | (b) Port scanning or host discovery activity | (c) DNS cache poisoning attack | (d) Maximum Transmission Unit (MTU) path discovery  
+**Answer: (b) Port scanning or host discovery activity**  
+**ব্যাখ্যা:** Half-open (SYN stealth) **port scanning**-এ (যেমন Nmap `-sS`) client `SYN` পাঠায়, সার্ভার `SYN-ACK` দিলে client 3-way handshake সম্পূর্ণ (`ACK`) না করেই `RST` পাঠিয়ে কানেকশন কেটে দেয়, যাতে খোলা পোর্ট জানা যায় কিন্তু লগ কম থাকে।
+
+---
+
+## Part 4: Human Attacks, Passwords and Malware (19)
+
+**71. Which of the following describes a "Phishing" attack?** *[8. Officer IT-2026]*  
+(a) Scanning ports to find open services | (b) Sending fraudulent emails to trick users into revealing credentials | (c) Overloading a server with traffic | (d) Intercepting Wi-Fi signals from a parking lot  
+**Answer: (b) Sending fraudulent emails to trick users into revealing credentials**  
+**ব্যাখ্যা:** **Phishing** হলো ভুয়া ইমেইল বা লিংক পাঠিয়ে ব্যবহারকারীকে প্রতারিত করে তার password, OTP বা card তথ্য হাতিয়ে নেওয়ার কৌশল।
+
+**72. An unsolicited e-mail message sent to many recipients at once is a ____** *[11. Officer IT - OCT’2024]*  
+(a) worm | (b) virus | (c) threat | (d) spam  
+**Answer: (d) spam**  
+**ব্যাখ্যা:** একসাথে অনেক মানুষের কাছে পাঠানো অনাকাঙ্ক্ষিত (unsolicited) বাল্ক ইমেইলকে **Spam** বলে।
+
+**73. Which of the following effectively mitigates "Social Engineering" attacks?** *[8. Officer IT-2026]*  
+(a) Installing a stronger firewall | (b) Regular security awareness training for employees | (c) Increasing the complexity of database passwords | (d) Upgrading the server RAM  
+**Answer: (b) Regular security awareness training for employees**  
+**ব্যাখ্যা:** **Social Engineering** মানুষকে প্রতারণা করে (প্রযুক্তিকে নয়)। তাই কর্মীদের নিয়মিত **security awareness training** দেওয়াই এর সবচেয়ে কার্যকর প্রতিরোধ।
+
+**74. What describes a "Dictionary Attack"?** *[8. Officer IT-2026]*  
+(a) Guessing passwords by trying every word in a pre-defined list | (b) Trying every possible combination of characters (Brute Force) | (c) Stealing the physical password notebook | (d) Asking the user for their password  
+**Answer: (a) Guessing passwords by trying every word in a pre-defined list**  
+**ব্যাখ্যা:** **Dictionary attack**-এ সম্ভাব্য ও বহুল ব্যবহৃত শব্দের একটি তালিকা (wordlist) দিয়ে password অনুমান করা হয়। সব সম্ভাব্য character combination চেষ্টা করা হলো **Brute Force**।
+
+**75. Which attack tries common passwords against many different accounts?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) SQL injection | (b) Password spraying | (c) XSS | (d) Replay attack  
+**Answer: (b) Password spraying**  
+**ব্যাখ্যা:** Account lockout এড়াতে হাতেগোনা কয়েকটি common password অনেকগুলো ভিন্ন ভিন্ন অ্যাকাউন্টে চেষ্টা করাকে **Password spraying** বলে।
+
+**76. Which technique is commonly used to protect stored passwords against offline guessing attacks?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) Store passwords in plaintext | (b) Use reversible encryption alone | (c) Use a unique salt and a password-hashing | (d) None  
+**Answer: (c) Use a unique salt and a password-hashing**  
+**ব্যাখ্যা:** প্রতিটি password-এর সাথে একটি unique random **Salt** যোগ করে strong one-way **password-hashing** (যেমন bcrypt, Argon2) করলে **Rainbow table** ও offline guessing অ্যাটাক থেকে রক্ষা পাওয়া যায়।
+
+**77. What is the useful technique of Password security?** *[4. Senior Officer (IT)-25.07.2026]*  
+(a) Storing passwords in a text file | (b) Encryption | (c) Salted Hash | (d) Plain text storage  
+**Answer: (c) Salted Hash**  
+**ব্যাখ্যা:** ডেটাবেসে password সংরক্ষণের সবচেয়ে নিরাপদ পদ্ধতি হলো **Salted Hash** (password + random salt → hash)।
+
+**78. What is the best method to protect passwords when storing them in a database?** *[5. Senior Officer (IT)-22.05.2026]*  
+(a) Store passwords as plain text | (b) Store passwords using encryption only | (c) Store passwords using salted hashing | (d) Store passwords in a text file  
+**Answer: (c) Store passwords using salted hashing**  
+**ব্যাখ্যা:** Plain text বা শুধু encryption-এর বদলে **salted hashing** ব্যবহার করলে ডেটাবেস ফাঁস হলেও আসল password বের করা যায় না।
+
+**79. User passwords in Linux are stored as** *[16. SO (IT) - September’2021]*  
+(a) Direct text data | (b) Encrypted using some sort of hashing function | (c) Encrypted using monoalphabetic cipher | (d) Encrypted using a homophonic substitution cipher  
+**Answer: (a) Direct text data**  
+**ব্যাখ্যা:** মূল প্রশ্নব্যাংকে উত্তর (a) ছাপা হয়েছে, তবে সঠিকভাবে Linux-এ (`/etc/shadow` ফাইলে) user password **(b) Salted hashing function** (যেমন SHA-512/yescrypt) ব্যবহার করে সংরক্ষণ করা হয়, plain text-এ নয়।
+
+**80. Software that downloaded from internet and installed, which is malicious, is called -** *[12. BCC-AP - 2023]*  
+(No options in source)  
+**Answer: Malware (or Malicious Software)**  
+**ব্যাখ্যা:** ইন্টারনেট থেকে ডাউনলোড বা ইনস্টল হওয়া ক্ষতিকর সফটওয়্যারকে **Malware** (Malicious Software) বলে।
+
+**81. Which of the following is not a malware?** *[29. Combined Bank — Senior Officer (IT/ICT) MCQ Test - 31-11-2018 (Exam Taker: DU)]*  
+(a) Virus | (b) Worm | (c) Bug | (d) Trojan horse  
+**Answer: (c) Bug**  
+**ব্যাখ্যা:** Virus, Worm ও Trojan horse হলো Malware। কিন্তু **Bug** হলো প্রোগ্রামের কোডের অনিচ্ছাকৃত ভুল বা ত্রুটি, এটি কোনো malware নয়।
+
+**82. Elaboration of VIRUS is ---------------** *[36. Sonali Bank Limited — Senior officer (IT) Preliminary Exam - 2013]*  
+(a) Versatile Information Research Under Seize | (b) Vital Information Resource Under Seize. | (c) Volume of information Resource under Seize | (d) Video Information Resource Under Seize  
+**Answer: (b) Vital Information Resource Under Seize.**  
+**ব্যাখ্যা:** VIRUS-এর পূর্ণরূপ হলো **Vital Information Resource Under Seize**।
+
+**83. Viruses that take up residence in the computer's memory and making hard to detect is called-** *[19. Officer (IT) - 2020]*  
+(a) Cluster Virus | (b) Self-Encrypting Virus | (c) Stealth Virus | (d) Macro Virus  
+**Answer: (c) Stealth Virus**  
+**ব্যাখ্যা:** **Stealth Virus** মেমোরিতে অবস্থান নিয়ে নিজেকে ও নিজের পরিবর্তিত ফাইলের আকার/তথ্য লুকিয়ে রাখে, ফলে antivirus দিয়ে সহজে শনাক্ত করা যায় না।
+
+**84. Viruses that take up residence in the computer's memory and making hard to detect is called:** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) Cluster Virus | (b) Self-Encrypting Virus | (c) Stealth Virus | (d) Macro Virus  
+**Answer: (c) Stealth Virus**  
+**ব্যাখ্যা:** নিজেকে লুকিয়ে রেখে মেমোরিতে থাকা ভাইরাসকে **Stealth Virus** বলে। **Macro Virus** অফিস ফাইল (Word/Excel)-এ আক্রমণ করে।
+
+**85. In computer systems, what is Trojan Horse"?** *[19. Officer (IT) - 2020]*  
+(a) Virus | (b) Malware | (c) Worm | (d) Spyware  
+**Answer: (b) Malware**  
+**ব্যাখ্যা:** **Trojan Horse** একটি **Malware**, যা দরকারি সফটওয়্যারের ছদ্মবেশে এসে ক্ষতি করে (এটি Virus বা Worm-এর মতো নিজে নিজে ছড়ায় না)।
+
+**86. Trojan can be introduced through?** *[28. Combined Bank — Assistant Maintenance Engineer MCQ Test - 30-11-2018 (Exam Taker : AUST)]*  
+(a) Internet browsing | (b) Database accessing | (c) emails | (d) troubleshooting  
+**Answer: (c) emails**  
+**ব্যাখ্যা:** Trojan সাধারণত ফিশিং বা সন্দেহজনক **email** attachment ও ভুয়া ডাউনলোডের মাধ্যমে সিস্টেমে প্রবেশ করে।
+
+**87. Which of the following is a package of unauthorized programs and tools that has functions to create a back door in a server and hide the trace of entry into the server?** *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) RFID | (b) Rootkit | (c) TKIP | (d) web beacon  
+**Answer: (b) Rootkit**  
+**ব্যাখ্যা:** **Rootkit** হলো এমন একগুচ্ছ টুল যা সার্ভারে গোপন **backdoor** তৈরি করে, root/admin অ্যাক্সেস নেয় এবং সিস্টেমে অনুপ্রবেশের সব চিহ্ন (logs/files) লুকিয়ে রাখে।
+
+**88. Which of the following is a package of unauthorized programs and tools that has functions to create a back door in a server and hide the trace of entry into the server?** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) RFID | (b) Rootkit | (c) TKIP | (d) web beacon  
+**Answer: (b) Rootkit**  
+**ব্যাখ্যা:** সার্ভারে প্রবেশের চিহ্ন লুকিয়ে backdoor তৈরি করার টুল হলো **Rootkit**।
+
+**89. ......... A means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[20. AP- September’2020]*  
+(a) Spyware | (b) Ransomware | (c) Cross-site Scripting | (d) Backdoor  
+**Answer: (d) Backdoor**  
+**ব্যাখ্যা:** কোনো সিস্টেম হ্যাক করার পর হ্যাকার পরবর্তীতে সহজে ও গোপনে পুনরায় remote access পাওয়ার জন্য যে পথ তৈরি করে, তাকে **Backdoor** বলে। **Ransomware** ফাইল encrypt করে মুক্তিপণ চায়, **Spyware** গোপনে তথ্য চুরি করে।
+
+---
+
+## Part 5: Web Application Security & Vulnerabilities (9)
+
+**90. The most effective primary defense against SQL injection is:** *[1. Combined Bank (AP)-31.10.2026]*  
+(a) Parameterized queries | (b) Longer passwords | (c) Longer session timeouts | (d) Disabling cookies  
+**Answer: (a) Parameterized queries**  
+**ব্যাখ্যা:** SQL Injection ঠেকানোর সবচেয়ে কার্যকর উপায় হলো **Parameterized queries** (বা Prepared Statements), কারণ এতে user input-কে SQL code হিসেবে নয়, শুধুই data হিসেবে গণ্য করা হয়।
+
+**91. If data is stored in a SQL database, which attack is possible to hack the data?** *[4. Senior Officer (IT)-25.07.2026]*  
+(a) Phishing Attack | (b) SQL Injection Attack | (c) DDoS Attack | (d) Man-in-the-Middle Attack  
+**Answer: (b) SQL Injection Attack**  
+**ব্যাখ্যা:** SQL ডেটাবেসের কুয়েরি ম্যানিপুলেট করে ডেটা চুরি বা ডিলিট করার আক্রমণকে **SQL Injection Attack** বলে।
+
+**92. How can we prevent SQL injection Attack?** *[23. AME(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) Show the database error to the users | (b) User input validation | (c) Use the user input directly | (d) Do not remove potential malicious code  
+**Answer: (b) User input validation**  
+**ব্যাখ্যা:** প্রদত্ত অপশনগুলোর মধ্যে **User input validation** (এবং prepared statements) SQL injection প্রতিরোধ করে। Database error দেখানো বা input সরাসরি ব্যবহার করা ঝুঁকিপূর্ণ।
+
+**93. How can we prevent SQL injection attack?** *[23. AME(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) Show the database error to the users | (b) Use input validation | (c) Use the user input directly | (d) Do not remove potential malicious code  
+**Answer: (b) Use input validation**  
+**ব্যাখ্যা:** User input যাচাই-বাছাই (**input validation**) ও sanitize করলে ক্ষতিকর SQL code প্রবেশ করতে পারে না।
+
+**94. Which tool could be used for detecting vulnerability through SQL injection?** *[26. Combined Bank — Sonali & Janata Bank Officer (IT/ICT) - 2019 (Exam Taker: AUST)]*  
+(a) nmap | (b) metasploit | (c) bit defender | (d) UML  
+**Answer: (b) metasploit**  
+**ব্যাখ্যা:** **Metasploit** হলো penetration testing ও vulnerability exploitation/detection framework। অন্য অপশন: **Nmap** = network/port scanner, **Bitdefender** = antivirus, **UML** = modeling language।
+
+**95. Which tool could be used for deleting vulnerability through SQL Injection?** *[32. Sonali Bank Limited — Assistant Engineer Preliminary Exam - 2016]*  
+(a) Nmap | (b) Metasploit | (c) Bitdefender | (d) UML  
+**Answer: (b) Metasploit**  
+**ব্যাখ্যা:** পূর্ববর্তী প্রশ্ন ৯৪-এর অনুরূপ (এখানে "detecting" এর বদলে "deleting" টাইপো রয়েছে); সঠিক উত্তর **Metasploit**।
+
+**96. Which attack tricks a browser into sending an authenticated request?** *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
+(a) XSS | (b) CSRF | (c) DDoS | (d) Brute force  
+**Answer: (b) CSRF**  
+**ব্যাখ্যা:** **CSRF (Cross-Site Request Forgery)**-তে logged-in ইউজারের ব্রাউজার ব্যবহার করে তার অজান্তেই (stored cookies সহ) ভুয়া authenticated request পাঠানো হয়। এটি ঠেকাতে **CSRF token** ও `SameSite` cookie ব্যবহৃত হয়।
+
+**97. Which one is the part of software vulnerability?** *[19. Officer (IT) - 2020]*  
+(a) Lack of users knowledge | (b) Hidden bugs | (c) Radiation of Transmission line | (d) Passing internal information by employees  
+**Answer: (b) Hidden bugs**  
+**ব্যাখ্যা:** সফটওয়্যারের ভেতরের লুকানো ত্রুটি (**Hidden bugs**) হলো software vulnerability-র মূল অংশ, যা কাজে লাগিয়ে হ্যাকাররা আক্রমণ চালায়।
+
+**98. Which one is the part of software vulnerability?** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) Lack of user knowledge | (b) Hidden Bugs | (c) Radiation of transmission lines | (d) Passing internal information by employee  
+**Answer: (b) Hidden Bugs**  
+**ব্যাখ্যা:** Software-এর কোডে থাকা **Hidden Bugs** বা security flaws হলো software vulnerability।
+
+---
+
+## Part 6: Incident Response, Physical/Cloud Security & Other Concepts (11)
+
+**99. Which phase of Incident Response removes malware from infected systems?** *[3. Officer (IT)-27.07.2026]*  
+(a) Preparation | (b) Containment | (c) Eradication | (d) Recovery  
+**Answer: (c) Eradication**  
+**ব্যাখ্যা:** Incident Response-এর ধাপগুলো: **Preparation** (প্রস্তুতি) → **Detection** → **Containment** (আক্রান্ত অংশ আলাদা করা) → **Eradication** (malware/মূল কারণ নির্মূল করা) → **Recovery** (সিস্টেম স্বাভাবিক করা)।
+
+**100. The Bangladesh Bank robbery, also known as the Bangladesh bank cyber heist, wasa theft that took place in February 20The governor of the central bank engaged ____ to lead the security incident response, vulnerability assessment and remediation.** *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) Fortinet Cyber Security | (b) Zacco Cyber security Research Lab | (c) Palo Alto Networks | (d) World Informatix Cyber Security  
+**Answer: (d) World Informatix Cyber Security**  
+**ব্যাখ্যা:** ২০১৬ সালের বাংলাদেশ ব্যাংকের রিজার্ভ চুরির (SWIFT cyber heist) ঘটনার পর Incident Response ও ফরেনসিক তদন্তের জন্য **World Informatix Cyber Security**-কে নিয়োগ দেওয়া হয়েছিল।
+
+**101. The Bangladesh Bank robbery, also known as the Bangladesh bank cyber heist, wasa theft that took place in February 20The governor of the central bank engaged ____ to lead the security incident response, vulnerability assessment and remediation.** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) Fortinet Cyber Security | (b) Zacco Cyber security Research Lab | (c) Palo Alto Networks | (d) World Informatix Cyber Security  
+**Answer: (d) World Informatix Cyber Security**  
+**ব্যাখ্যা:** বাংলাদেশ ব্যাংক সাইবার হ্যাকিং তদন্তে **World Informatix Cyber Security** দায়িত্ব পালন করেছিল।
+
+**102. What are hackers called who find bugs and vulnerabilities?** *[12. BCC-AP - 2023]*  
+(No options in source)  
+**Answer: White hat hacker or Ethical Hacker**  
+**ব্যাখ্যা:** যারা অনুমোদন নিয়ে সিস্টেমের নিরাপত্তা ত্রুটি (bugs/vulnerabilities) খুঁজে বের করে ঠিক করতে সাহায্য করেন, তাদের **White Hat Hacker** বা **Ethical Hacker** বলে। ক্ষতিকর উদ্দেশ্যে হ্যাক করলে তাকে **Black Hat Hacker** বলে।
+
+**103. What are the physical security measures in a data center to prevent data hacking?** *[4. Senior Officer (IT)-25.07.2026]*  
+(a) Encryption and Firewall | (b) Data backup and RAID configuration | (c) Antivirus and Password policy | (d) Fingerprint-based access control and CCTV surveillance  
+**Answer: (d) Fingerprint-based access control and CCTV surveillance**  
+**ব্যাখ্যা:** **Physical security** বলতে বাস্তবিক প্রবেশ নিয়ন্ত্রণ বোঝায়—যেমন Biometric/Fingerprint access ও CCTV নজরদারি। Encryption/Firewall হলো Technical control এবং Password policy হলো Administrative control।
+
+**104. Which of the following is an Administrative Control?** *[8. Officer IT-2026]*  
+(a) Security Guards | (b) User Training Program | (c) Smart Cards | (d) Encryption  
+**Answer: (b) User Training Program**  
+**ব্যাখ্যা:** নিরাপত্তা নিয়ন্ত্রণ ৩ প্রকার: **Administrative** (নীতিমালা ও **User Training Program**), **Physical** (Security Guards, CCTV), এবং **Technical/Logical** (Encryption, Smart Cards, Firewall)।
+
+**105. Which of the following is an example of a fail-safe concept for improving the security and reliability of an information system?** *[9. Senior Officer IT - Octber’2025]*  
+(a) Even when the user performs an incorrect operation, a problem does not occur in the system. | (b) Even when there is a partial system fault, the required functions of the overall system are maintained. | (c) When a device configuring the system fails, damage can be minimized by enabling the system to stop safely. | (d) When a system failure occurs, processing is continued by switching to a standby system.  
+**Answer: (c) When a device configuring the system fails, damage can be minimized by enabling the system to stop safely.**  
+**ব্যাখ্যা:** **Fail-safe** মানে হলো সিস্টেমে কোনো ত্রুটি হলে বড় ক্ষতি এড়াতে সিস্টেমকে নিরাপদ অবস্থায় বন্ধ (stop safely) করা। (a) হলো Fool-proof, (b) হলো Fail-soft, এবং (d) হলো Fail-over।
+
+**106. The main threat of Cloud based provisioning is :** *[30. Investment Corporation of Bangladesh — (AP) Preliminary Exam-2017]*  
+(a) Cost | (b) Security | (c) Virtualization | (d) All of the above  
+**Answer: (b) Security**  
+**ব্যাখ্যা:** Cloud computing-এ ডেটা তৃতীয় পক্ষের (cloud provider) সার্ভারে থাকে বলে **Security** (ডেটা গোপনীয়তা ও সুরক্ষা) সবচেয়ে বড় ঝুঁকি/হুমকি হিসেবে বিবেচিত হয়।
+
+**107. The main threat of cloud-based provisioning is--** *[32. Sonali Bank Limited — Assistant Engineer Preliminary Exam - 2016]*  
+(a) Coast | (b) Security | (c) Virtualization | (d) All of the above  
+**Answer: (b) Security**  
+**ব্যাখ্যা:** Cloud-ভিত্তিক সিস্টেমের প্রধান চ্যালেঞ্জ বা threat হলো **Security**।
+
+**108. ____ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.** *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
+(a) Cryptography Proper | (b) Overt Writing | (c) Steganography | (d) Coding  
+**Answer: (c) Steganography**  
+**ব্যাখ্যা:** **Steganography** হলো কোনো সাধারণ ছবি, অডিও বা ফাইলের ভেতরে গোপন তথ্য লুকিয়ে রাখার কৌশল (যাতে কেউ বুঝতে না পারে যে ভেতরে গোপন ডেটা আছে)। অন্যদিকে **Cryptography**-তে ডেটার রূপ বদলে (encrypt) পড়া অযোগ্য করা হয়।
+
+**109. ____ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.** *[24. Officer(IT)- Sonali & Janata - 2020]*  
+(a) Cryptography Proper | (b) Overt Writing | (c) Steganography | (d) Coding  
+**Answer: (c) Steganography**  
+**ব্যাখ্যা:** সাধারণ ফাইলের আড়ালে গোপন তথ্য লুকিয়ে রাখার পদ্ধতিকে **Steganography** বলে।

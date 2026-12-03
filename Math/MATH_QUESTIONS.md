@@ -6,7 +6,7 @@ All questions are organized topic-wise with a **continuous sequential numbering*
 
 ---
 
-# Topic 01: Number System, Fraction, Decimal & HCF/LCM (সংখ্যা পদ্ধতি, ভগ্নাংশ, দশমিক ও ল.সা.গু-গ.সা.গু)
+## Topic 01: Number System, Fraction, Decimal & HCF/LCM (সংখ্যা পদ্ধতি, ভগ্নাংশ, দশমিক ও ল.সা.গু-গ.সা.গু)
 
 ### Q1: মৌলিক সংখ্যা দ্বারা গঠিত সেট কোনটি?
 
@@ -41,33 +41,39 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ---
 
+### Q4: The product of two consecutive odd numbers is 143. What are the two numbers?
+
+**[Combined Bank (AP)- OCT'2026]**
+
+---
+
 ## Topic 02: Percentage (শতকরা)
 
-### Q4: A basketball team has won 15 games and lost 9. If these games represent $16\frac{2}{3}\%$ of the games to be played, then how many more games must the team win to average $75\%$ for the season?
+### Q5: A basketball team has won 15 games and lost 9. If these games represent $16\frac{2}{3}\%$ of the games to be played, then how many more games must the team win to average $75\%$ for the season?
 
 **[Bangladesh Bank (AP) - 2023]**
 
 ---
 
-### Q5: In an office, $72\%$ of workers prefer tea, $44\%$ prefer coffee. If each worker prefers tea or coffee and 40 workers like both, what is the total number of workers in the office?
+### Q6: In an office, $72\%$ of workers prefer tea, $44\%$ prefer coffee. If each worker prefers tea or coffee and 40 workers like both, what is the total number of workers in the office?
 
 **[AP - 2024]**
 
 ---
 
-### Q6: In a class, the number of boys is $35\%$ more than that of the girls. The total number of students in the class is 94. If 6 more boys are admitted to the class, calculate the ratio of the number of boys to that of the girls.
+### Q7: In a class, the number of boys is $35\%$ more than that of the girls. The total number of students in the class is 94. If 6 more boys are admitted to the class, calculate the ratio of the number of boys to that of the girls.
 
 **[Combined Bank (AP) - 2026]**
 
 ---
 
-### Q7: Mr. X uses $30\%$ of his salary for one expense, $20\%$ for another, and $10\%$ for another. His remaining amount is Tk. 12,000. What is his total salary?
+### Q8: Mr. X uses $30\%$ of his salary for one expense, $20\%$ for another, and $10\%$ for another. His remaining amount is Tk. 12,000. What is his total salary?
 
 **[BB, AD - 2025]**
 
 ---
 
-### Q8: A man bought some eggs of which $10\%$ are rotten. He gives $80\%$ of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs did he buy?
+### Q9: A man bought some eggs of which $10\%$ are rotten. He gives $80\%$ of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs did he buy?
 
 **[O(IT) - 2024]**
 
@@ -75,27 +81,33 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ## Topic 03: Ratio, Proportion & Variation (অনুপাত, সমানুপাত ও ভেদানুপাত)
 
-### Q9: The cost of a diamond varies directly as the square of its weight. A diamond is broken into four pieces with their weights in the ratio of $1 : 2 : 3 : 4$. If the loss in the total value of the diamond was Tk. 70,000, find the price of the original diamond.
+### Q10: The cost of a diamond varies directly as the square of its weight. A diamond is broken into four pieces with their weights in the ratio of $1 : 2 : 3 : 4$. If the loss in the total value of the diamond was Tk. 70,000, find the price of the original diamond.
 
 **[AP - 2024]**
 
 ---
 
-### Q10: If $\frac{x}{y} = \frac{1}{3}$, then what is the value of $\frac{x^2 + y^2}{x^2 - y^2}$?
+### Q11: If $\frac{x}{y} = \frac{1}{3}$, then what is the value of $\frac{x^2 + y^2}{x^2 - y^2}$?
 
 **[O(IT) - 2024]**
+
+---
+
+### Q12: A:B = 3:4 and B:C = 5:6. A gave 5000 Taka to B, and now the new ratio of A:B:C is 2:3:4. What are the initial values of A, B, and C?
+
+**[Combined Bank (AP)- OCT'2026]**
 
 ---
 
 ## Topic 04: Average (গড়)
 
-### Q11: The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?
+### Q13: The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?
 
 **[O(IT) - 2024]**
 
 ---
 
-### Q12: The average temperature for the first 4 days of a week is $40.2^\circ\text{C}$ and that of the last 4 days is $41.3^\circ\text{C}$. If the average temperature for the whole week is $40.6^\circ\text{C}$, then find the temperature on the fourth day.
+### Q14: The average temperature for the first 4 days of a week is $40.2^\circ\text{C}$ and that of the last 4 days is $41.3^\circ\text{C}$. If the average temperature for the whole week is $40.6^\circ\text{C}$, then find the temperature on the fourth day.
 
 **[O(IT) - 2024]**
 
@@ -103,13 +115,13 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ## Topic 05: Profit, Loss & Discount (লাভ, ক্ষতি ও কমিশন/ছাড়)
 
-### Q13: একটি নির্দিষ্ট শর্তে ক্রয়মূল্য ও বিক্রয়মূল্য-সংক্রান্ত শতকরা হিসাব (লাভ বা ক্ষতির হার) নির্ণয় কর।
+### Q15: একটি নির্দিষ্ট শর্তে ক্রয়মূল্য ও বিক্রয়মূল্য-সংক্রান্ত শতকরা হিসাব (লাভ বা ক্ষতির হার) নির্ণয় কর।
 
 **[BUET - 2025]**
 
 ---
 
-### Q14: A restaurant makes $20\%$ profit after selling a set menu at a discount of $20\%$. What is the percentage increase of the marked price over the cost price?
+### Q16: A restaurant makes $20\%$ profit after selling a set menu at a discount of $20\%$. What is the percentage increase of the marked price over the cost price?
 
 **[O(IT) - 2026]**
 
@@ -117,25 +129,25 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ## Topic 06: Simple & Compound Interest (সরল ও চক্রবৃদ্ধি সুদ)
 
-### Q15: Simple interest on a certain sum of money at the rate of $5\%$ p.a. for 8 years is Tk. 840. At what rate of interest can the same amount of interest be received on the same principal sum after 5 years?
+### Q17: Simple interest on a certain sum of money at the rate of $5\%$ p.a. for 8 years is Tk. 840. At what rate of interest can the same amount of interest be received on the same principal sum after 5 years?
 
 **[AP - 2024]**
 
 ---
 
-### Q16: $10\%$ চক্রবৃদ্ধি সুদে কোন আসলের সুদ ২৬৮ টাকা হয়?
+### Q18: $10\%$ চক্রবৃদ্ধি সুদে কোন আসলের সুদ ২৬৮ টাকা হয়?
 
 **[BUET - 2025]**
 
 ---
 
-### Q17: ৮.৬% হারে সরল সুদে একটি ঋণ নেওয়া হলো। ঋণ এবং সুদের সমন্বয় ৮.৬% হারে কত বছর?
+### Q19: ৮.৬% হারে সরল সুদে একটি ঋণ নেওয়া হলো। ঋণ এবং সুদের সমন্বয় ৮.৬% হারে কত বছর?
 
 **[BCC (AP) - 2025]**
 
 ---
 
-### Q18: A man borrowed some money for 120 days. The banker charged Tk. 360 interest at $6\%$ per annum. What was the amount borrowed?
+### Q20: A man borrowed some money for 120 days. The banker charged Tk. 360 interest at $6\%$ per annum. What was the amount borrowed?
 
 **[O(IT) - 2024]**
 
@@ -143,13 +155,15 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ## Topic 07: Partnership & Mixture (অংশীদারি কারবার ও মিশ্রণ)
 
-*(No questions found under this topic in the current previous exam question collection)*
+### Q21: In a mixture of milk and water, their ratio is 5:2. If 12 liters of water are added to the mixture, the ratio becomes 5:3. What was the initial quantity of milk in the mixture?
+
+**[Combined Bank (AP)- OCT'2026]**
 
 ---
 
 ## Topic 08: Time & Work (সময় ও কাজ)
 
-### Q19: A can complete a work in 40 days and B can complete the same work in 15 days. How many days will they take to complete the work together?
+### Q22: A can complete a work in 40 days and B can complete the same work in 15 days. How many days will they take to complete the work together?
 
 **[BCIC - 2025]**
 
@@ -157,39 +171,45 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ## Topic 09: Pipe & Cistern (পাইপ ও চৌবাচ্চা)
 
-### Q20: A pipe can fill a tank in 4 hours, and another pipe can fill it in 6 hours. How much time will they take to fill the tank together? <br> (একটি পাইপ একটি ট্যাংক ৪ ঘণ্টায় পূর্ণ করতে পারে এবং অন্য একটি পাইপ ৬ ঘণ্টায় পূর্ণ করতে পারে। দুটি পাইপ একসঙ্গে চালু করলে কত সময়ে ট্যাংকটি পূর্ণ হবে?)
+### Q23: A pipe can fill a tank in 4 hours, and another pipe can fill it in 6 hours. How much time will they take to fill the tank together? <br> (একটি পাইপ একটি ট্যাংক ৪ ঘণ্টায় পূর্ণ করতে পারে এবং অন্য একটি পাইপ ৬ ঘণ্টায় পূর্ণ করতে পারে। দুটি পাইপ একসঙ্গে চালু করলে কত সময়ে ট্যাংকটি পূর্ণ হবে?)
 
 **[BB, AD - 2025]**
 
 ---
 
+### Q24: Pipe A takes 10 hours to fill a tank, Pipe B takes 15 hours to fill the tank, and Pipe C empties the tank in 12 hours. If all three pipes are opened together, how long will it take to fill the tank?
+
+**[Combined Bank (AP)- OCT'2026]**
+
+---
+
 ## Topic 10: Speed, Time & Distance / Train / Boat & Stream (গতিবেগ, সময়, দূরত্ব, ট্রেন ও নৌকা-স্রোত)
 
-### Q21: A man can row 12 km/h in still water. It takes him thrice as long to row up as to row down the river. Find the rate of the stream.
+### Q25: A man can row 12 km/h in still water. It takes him thrice as long to row up as to row down the river. Find the rate of the stream.
 
 **[Combined Bank (AP) - 2026]**
 
 ---
 
-### Q22: A car travels at 60 km/h for some distance and travels the rest at 40 km/h. The total distance is 240 km and the total time spent is 5 hours. How many kilometers does it travel at 60 km/h?
+### Q26: A car travels at 60 km/h for some distance and travels the rest at 40 km/h. The total distance is 240 km and the total time spent is 5 hours. How many kilometers does it travel at 60 km/h?
 
 **[BCIC - 2025]**
 
 ---
 
-### Q23: A train 220 m long is moving at 45 km/h. Find the time taken by the train to cross a tunnel 260 m long.
+### Q27: A train 220 m long is moving at 45 km/h. Find the time taken by the train to cross a tunnel 260 m long.
 
 **[O(IT) - 2026]**
 
 ---
 
-### Q24: Two trucks 300 km away are travelling towards each other with constant speeds. Truck A is moving at a constant speed of 70 km/h while Truck B is moving at a constant speed of 50 km/h. How long does it take for them to meet?
+### Q28: Two trucks 300 km away are travelling towards each other with constant speeds. Truck A is moving at a constant speed of 70 km/h while Truck B is moving at a constant speed of 50 km/h. How long does it take for them to meet?
 
 **[O(IT) - 2026]**
 
 ---
 
-### Q25: একটি নৌকা স্রোতের অনুকূলে ২৪ কি.মি. এবং প্রতিকূলে ২৮ কি.মি. যায় ৬ ঘণ্টায়। আবার অনুকূলে ২৯ কি.মি. এবং প্রতিকূলে ২২ কি.মি. যায় ৬.৫ ঘণ্টায়। নৌকার স্থির পানিতে বেগ কত?
+### Q29: একটি নৌকা স্রোতের অনুকূলে ২৪ কি.মি. এবং প্রতিকূলে ২৮ কি.মি. যায় ৬ ঘণ্টায়। আবার অনুকূলে ২৯ কি.মি. এবং প্রতিকূলে ২২ কি.মি. যায় ৬.৫ ঘণ্টায়। নৌকার স্থির পানিতে বেগ কত?
 
 **[SO(IT) - 2026]**
 
@@ -197,123 +217,129 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ## Topic 11: Algebra: Formulae, Equations, Inequalities, Series & Factorization (বীজগণিত: সূত্রাবলি, সমীকরণ, অসমতা, ধারা ও উৎপাদক)
 
-### Q26: If $x$ is an integer and $x + \frac{1}{x} = \frac{17}{4}$, then find the value of $x - \frac{1}{x}$.
+### Q30: If $x$ is an integer and $x + \frac{1}{x} = \frac{17}{4}$, then find the value of $x - \frac{1}{x}$.
 
 **[Bangladesh Bank (AP) - 2023]**
 
 ---
 
-### Q27: If $x + \frac{2}{x} = 3$, then find the value of $x^3 + \frac{8}{x^3}$. <br> (\(x+\frac{2}{x}=3\) হলে \(x^3+\frac{8}{x^3}=?\))
+### Q31: If $x + \frac{2}{x} = 3$, then find the value of $x^3 + \frac{8}{x^3}$. <br> (\(x+\frac{2}{x}=3\) হলে \(x^3+\frac{8}{x^3}=?\))
 
 **[BCIC - 2025]**
 
 ---
 
-### Q28: If $x + y = 5$, $xy = 6$, and $x > y$, then find the value of $2(x^2 + y^2)$. <br> (\(x+y=5,\ xy=6,\ x>y\) হলে, \(2(x^2+y^2)=?\))
+### Q32: If $x + y = 5$, $xy = 6$, and $x > y$, then find the value of $2(x^2 + y^2)$. <br> (\(x+y=5,\ xy=6,\ x>y\) হলে, \(2(x^2+y^2)=?\))
 
 **[BCIC - 2025]**
 
 ---
 
-### Q29: If $x + \frac{1}{x} = 7$, then what is the value of $x^2 + \frac{1}{x^2}$?
+### Q33: If $x + \frac{1}{x} = 7$, then what is the value of $x^2 + \frac{1}{x^2}$?
 
 **[O(IT) - 2026]**
 
 ---
 
-### Q30: If $(x + y)^2 = 12$ and $xy = 32$, then find the value of $x^2 + y^2$.
+### Q34: If $(x + y)^2 = 12$ and $xy = 32$, then find the value of $x^2 + y^2$.
 
 **[SO(IT) - 2026]**
 
 ---
 
-### Q31: Students of a class are made to stand in rows. If 4 students are extra in each row, then there would be 2 rows less. If 4 students are less in each row, then there would be 4 more rows. What is the number of students in the class?
+### Q35: Students of a class are made to stand in rows. If 4 students are extra in each row, then there would be 2 rows less. If 4 students are less in each row, then there would be 4 more rows. What is the number of students in the class?
 
 **[Bangladesh Bank (AP) - 2023]**
 
 ---
 
-### Q32: ১২০টি MCQ প্রশ্নের মধ্যে একজন পরীক্ষার্থী ৬৫ নম্বর পেল। প্রতিটি সঠিক উত্তরের জন্য ১ নম্বর পাওয়া যায় এবং প্রতিটি ভুল উত্তরের জন্য ০.২৫ নম্বর কাটা যায়। পরীক্ষার্থী কয়টি সঠিক এবং কয়টি ভুল উত্তর দিয়েছিল?
+### Q36: ১২০টি MCQ প্রশ্নের মধ্যে একজন পরীক্ষার্থী ৬৫ নম্বর পেল। প্রতিটি সঠিক উত্তরের জন্য ১ নম্বর পাওয়া যায় এবং প্রতিটি ভুল উত্তরের জন্য ০.২৫ নম্বর কাটা যায়। পরীক্ষার্থী কয়টি সঠিক এবং কয়টি ভুল উত্তর দিয়েছিল?
 
 **[BCC (AP) - 2025]**
 
 ---
 
-### Q33: Which two values of $x$ satisfy the equation $(x + 3)^2 = x + 5$?
+### Q37: Which two values of $x$ satisfy the equation $(x + 3)^2 = x + 5$?
 
 **[O(IT) - 2026]**
 
 ---
 
-### Q34: In a T-20 cricket match, the number of boundaries scored was twice the number of over-boundaries by a team. The team took 22 single runs, scored no twos or threes, and could not score from 38 deliveries (dot balls). If an innings consists of 120 deliveries, how many runs did the team score?
+### Q38: In a T-20 cricket match, the number of boundaries scored was twice the number of over-boundaries by a team. The team took 22 single runs, scored no twos or threes, and could not score from 38 deliveries (dot balls). If an innings consists of 120 deliveries, how many runs did the team score?
 
 **[O(IT) - 2024]**
 
 ---
 
-### Q35: How many linear factors does $8 + 4x + 6x^2 + 3x^3 - 2x^4 - x^5$ have?
+### Q39: How many linear factors does $8 + 4x + 6x^2 + 3x^3 - 2x^4 - x^5$ have?
 
 **[O(IT) - 2026]**
 
 ---
 
-### Q36: Find the factors of $4x^4 + 1$.
+### Q40: Find the factors of $4x^4 + 1$.
 
 **[O(IT) - 2026]**
 
 ---
 
-### Q37: If $2 < x < 5$ and $3 < y < 5$, find the value of $x - y$ in terms of inequality.
+### Q41: If $2 < x < 5$ and $3 < y < 5$, find the value of $x - y$ in terms of inequality.
 
 **[Combined Bank (AP) - 2026]**
 
 ---
 
-### Q38: $-3, -6, -9, -12, \dots$ ধারাটির ১২তম পদ পর্যন্ত যোগফল কত?
+### Q42: $-3, -6, -9, -12, \dots$ ধারাটির ১২তম পদ পর্যন্ত যোগফল কত?
 
 **[BUET - 2025]**
 
 ---
 
-### Q39: On a 2 km road, a total of 201 trees are planted on one side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that on the 2 km road?
+### Q43: On a 2 km road, a total of 201 trees are planted on one side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that on the 2 km road?
 
 **[O(IT) - 2024]**
+
+---
+
+### Q44: If 4 students sit on each bench in a classroom, 3 benches remain empty. However, if 3 students sit on each bench, 6 students remain standing. What is the number of benches and the total number of students in that class?
+
+**[Combined Bank (AP)- OCT'2026]**
 
 ---
 
 ## Topic 12: Geometry & Mensuration (জ্যামিতি ও পরিমিতি)
 
-### Q40: If the line segment $CE$ bisects $\angle ACB$, then find the value of $x$.
+### Q45: If the line segment $CE$ bisects $\angle ACB$, then find the value of $x$.
 
 **[AP - 2024]**
 
 ---
 
-### Q41: A ladder rests against a wall that is perpendicular to the ground. If the bottom of the ladder is 4 m away from the bottom of the wall, while the tip of the ladder is at a height of 3 m, what is the length of the ladder?
+### Q46: A ladder rests against a wall that is perpendicular to the ground. If the bottom of the ladder is 4 m away from the bottom of the wall, while the tip of the ladder is at a height of 3 m, what is the length of the ladder?
 
 **[O(IT) - 2026]**
 
 ---
 
-### Q42: A rectangle and a square have the same area. The square has a perimeter of 32 meters and the width of the rectangle is 4 meters. Find the length of the rectangle (in meters).
+### Q47: A rectangle and a square have the same area. The square has a perimeter of 32 meters and the width of the rectangle is 4 meters. Find the length of the rectangle (in meters).
 
 **[Combined Bank (AP) - 2026]**
 
 ---
 
-### Q43: The area of a rectangle $R$ with width 4 feet is equal to the area of a square $S$, which has a perimeter of 24 feet. What is the perimeter of the rectangle $R$?
+### Q48: The area of a rectangle $R$ with width 4 feet is equal to the area of a square $S$, which has a perimeter of 24 feet. What is the perimeter of the rectangle $R$?
 
 **[O(IT) - 2024]**
 
 ---
 
-### Q44: Two small circular parks of diameter 16 m and 12 m are to be replaced by a bigger circular park. What would be the radius of this new park if the new park has to occupy the same space as the two small parks combined?
+### Q49: Two small circular parks of diameter 16 m and 12 m are to be replaced by a bigger circular park. What would be the radius of this new park if the new park has to occupy the same space as the two small parks combined?
 
 **[O(IT) - 2024]**
 
 ---
 
-### Q45: A box having height 2 m, length 10 m and width 7 m has the top lid open. What is the total surface area of the box?
+### Q50: A box having height 2 m, length 10 m and width 7 m has the top lid open. What is the total surface area of the box?
 
 **[O(IT) - 2026]**
 
@@ -321,31 +347,31 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ## Topic 13: Probability, Permutation & Combination (সম্ভাব্যতা ও বিন্যাস-সমাবেশ)
 
-### Q46: How many permutations of the word **"CARBON"** can be made such that the vowels must occupy odd positions?
+### Q51: How many permutations of the word **"CARBON"** can be made such that the vowels must occupy odd positions?
 
 **[BCIC (AP) - 2025]**
 
 ---
 
-### Q47: If you throw two unbiased dice (each with six sides) together, what is the probability that the sum of the two upward faces will be 7?
+### Q52: If you throw two unbiased dice (each with six sides) together, what is the probability that the sum of the two upward faces will be 7?
 
 **[Officer (IT) - 2024]**
 
 ---
 
-### Q48: দুটি ডাইস একসঙ্গে নিক্ষেপ করলে প্রাপ্ত সংখ্যা দুটির যোগফল ৯ হওয়ার সম্ভাব্যতা কত?
+### Q53: দুটি ডাইস একসঙ্গে নিক্ষেপ করলে প্রাপ্ত সংখ্যা দুটির যোগফল ৯ হওয়ার সম্ভাব্যতা কত?
 
 **[SO(IT) - 2026]**
 
 ---
 
-### Q49: In Bangladesh Bank, there are 6 Assistant Directors (ADs) and 4 Deputy Directors (DDs). Each AD always brings a bag to the workplace, whereas only half of the DDs bring a bag. If a bag is selected completely at random from all the bags brought to the office, what is the probability that the chosen bag belongs to a Deputy Director (DD)?
+### Q54: In Bangladesh Bank, there are 6 Assistant Directors (ADs) and 4 Deputy Directors (DDs). Each AD always brings a bag to the workplace, whereas only half of the DDs bring a bag. If a bag is selected completely at random from all the bags brought to the office, what is the probability that the chosen bag belongs to a Deputy Director (DD)?
 
 **[Bangladesh Bank (AD ICT) - 2025]**
 
 ---
 
-### Q50: Server X handles $60\%$ of the traffic and has a $2\%$ failure rate. Server Y handles $40\%$ of the traffic and has a $5\%$ failure rate.
+### Q55: Server X handles $60\%$ of the traffic and has a $2\%$ failure rate. Server Y handles $40\%$ of the traffic and has a $5\%$ failure rate.
 
 (a) Find the probability of total failure.
 
@@ -355,7 +381,7 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ---
 
-### Q51: Two machines, A and B, manufacture $60\%$ and $40\%$ of the total daily production of a factory, respectively. It is known that $2\%$ of the items produced by machine A are defective, and $5\%$ of the items produced by machine B are defective. If a randomly chosen item from the daily production is found to be defective, what is the probability (expressed as a decimal) that it was produced by machine B?
+### Q56: Two machines, A and B, manufacture $60\%$ and $40\%$ of the total daily production of a factory, respectively. It is known that $2\%$ of the items produced by machine A are defective, and $5\%$ of the items produced by machine B are defective. If a randomly chosen item from the daily production is found to be defective, what is the probability (expressed as a decimal) that it was produced by machine B?
 
 **[Combined Bank (AE) - 2026]**
 
@@ -363,7 +389,7 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ## Topic 14: Coordinate Geometry (স্থানাঙ্ক জ্যামিতি)
 
-### Q52: $4x + 3y = 22$ সরলরেখাটির মূলবিন্দু $(0, 0)$ থেকে লম্ব দূরত্ব কত?
+### Q57: $4x + 3y = 22$ সরলরেখাটির মূলবিন্দু $(0, 0)$ থেকে লম্ব দূরত্ব কত?
 
 (a) 5  
 (b) 4.4  
@@ -374,13 +400,13 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ---
 
-### Q53: $qx + py + r = 0$ সরলরেখাটির ঢাল (Slope) কত?
+### Q58: $qx + py + r = 0$ সরলরেখাটির ঢাল (Slope) কত?
 
 **[BUET - 2025]**
 
 ---
 
-### Q54: $x^2 + y^2 + 6x - 8y + 1 = 0$ বৃত্তটির কেন্দ্র ও ব্যাসার্ধ নির্ণয় কর।
+### Q59: $x^2 + y^2 + 6x - 8y + 1 = 0$ বৃত্তটির কেন্দ্র ও ব্যাসার্ধ নির্ণয় কর।
 
 **[BUET - 2025]**
 
@@ -388,7 +414,7 @@ Given that $1\text{ GB} = 1,000\text{ MB}$ and $1\text{ MB} = 1,000\text{ KB}$:
 
 ## Topic 15: Higher Mathematics: Calculus & Linear Algebra (উচ্চতর গণিত: ক্যালকুলাস ও ম্যাট্রিক্স)
 
-### Q55: Evaluate the definite integral:
+### Q60: Evaluate the definite integral:
 
 $$\int_0^2 (2x^2 + 3x)\,dx$$
 
@@ -396,7 +422,7 @@ $$\int_0^2 (2x^2 + 3x)\,dx$$
 
 ---
 
-### Q56: Let $M$ be a $3 \times 3$ real matrix with eigenvalues 1, 2, and 3. What is the determinant of the matrix $M^2 - M + I$, where $I$ is the $3 \times 3$ identity matrix?
+### Q61: Let $M$ be a $3 \times 3$ real matrix with eigenvalues 1, 2, and 3. What is the determinant of the matrix $M^2 - M + I$, where $I$ is the $3 \times 3$ identity matrix?
 
 **[Combined Bank (AE) - 2026]**
 
@@ -404,13 +430,13 @@ $$\int_0^2 (2x^2 + 3x)\,dx$$
 
 ## Topic 16: Set Theory & Mathematical Logic (সেট তত্ত্ব ও গাণিতিক যুক্তিবিজ্ঞান)
 
-### Q57: Find the sets $X$ and $Y$ if $X \cup Y = \{1, 2, 3, 5, 6, 8, 9, 10\}$, $X \cap Y = \{1, 5\}$ and $Y - X = \{2, 6, 9, 10\}$.
+### Q62: Find the sets $X$ and $Y$ if $X \cup Y = \{1, 2, 3, 5, 6, 8, 9, 10\}$, $X \cap Y = \{1, 5\}$ and $Y - X = \{2, 6, 9, 10\}$.
 
 **[Officer (IT) - 2024]**
 
 ---
 
-### Q58: Given a propositional logic expression:
+### Q63: Given a propositional logic expression:
 
 $$(P \to Q) \leftrightarrow (\neg P \to \neg Q)$$
 
@@ -422,25 +448,25 @@ Determine whether it is a tautology, contradiction, or contingency. Show the res
 
 ## Topic 17: Mental Ability, Analytical Reasoning & Puzzles (দিক-দূরত্ব, বয়স ও বিশ্লেষণধর্মী ধাঁধা)
 
-### Q59: A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the shortest distance from A's starting point to his final position?
+### Q64: A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the shortest distance from A's starting point to his final position?
 
 **[BB, AD - 2025]**
 
 ---
 
-### Q60: The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?
+### Q65: The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?
 
 **[BB, AD - 2025]**
 
 ---
 
-### Q61: M is older than N but younger than O. If $m, n,$ and $o$ are the ages of M, N, and O respectively, then which inequality represents the correct relationship?
+### Q66: M is older than N but younger than O. If $m, n,$ and $o$ are the ages of M, N, and O respectively, then which inequality represents the correct relationship?
 
 **[O(IT) - 2024]**
 
 ---
 
-### Q62: There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many minimum weighings on a two-pan balance scale are required to guarantee finding the heavier ball?
+### Q67: There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many minimum weighings on a two-pan balance scale are required to guarantee finding the heavier ball?
 
 **[BB, AD - 2025]**
 
@@ -448,19 +474,17 @@ Determine whether it is a tautology, contradiction, or contingency. Show the res
 
 ## Topic 18: Engineering Science & Technical MCQs (প্রকৌশল সম্পর্কিত অতিরিক্ত প্রশ্ন)
 
-### Q63: If saturation is $100\%$, void ratio is _______ specific gravity?
+### Q68: If saturation is $100\%$, void ratio is _______ specific gravity?
 
 **[BCIC - 2025]**
 
 ---
 
-### Q64: Unconfined compressive test is _______?
+### Q69: Unconfined compressive test is _______?
 
 **[BCIC - 2025]**
 
 ---
-
-
 
 
 

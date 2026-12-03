@@ -8,93 +8,137 @@
 
 ### Easy (সহজ)
 
-1. If 3x/4 = 1, then x is greater than 3/4 approximately by what percent? [BIDA-AD-2026]
+1. If 3x/4 = 1, then x is greater than 3/4 approximately by what percent? <br>
+   যদি 3x/4 = 1 হয়, তবে x এর মান 3/4 অপেক্ষা শতকরা প্রায় কত বেশি? <span style="float:right"> **[BIDA-AD-2026]**  </span>
 
-2. If the price of an item increases from Tk. 10 to Tk. 15, the old price is what % of the new price? [Institute-and-Year-Not-Specified]
+2. If the price of an item increases from Tk. 10 to Tk. 15, the old price is what % of the new price? <br>
+   একটি পণ্যের দাম ১০ টাকা থেকে বেড়ে ১৫ টাকা হলে, পূর্বের দামটি নতুন দামের শতকরা কত শতাংশ? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-3. Netflix subscribers drop by one-fifth every 4 years. If Netflix currently has 100,000 subscribers, how many subscribers will it have in 12 years from now? [BCIC-AM-2025]
+3. Netflix subscribers drop by one-fifth every 4 years. If Netflix currently has 100,000 subscribers, how many subscribers will it have in 12 years from now? <br>
+   নেটফ্লিক্সের গ্রাহক সংখ্যা প্রতি ৪ বছরে এক-পঞ্চমাংশ (১/৫) হ্রাস পায়। বর্তমানে নেটফ্লিক্সের গ্রাহক সংখ্যা ১,০০,০০০ হলে, এখন থেকে ১২ বছর পর এর গ্রাহক সংখ্যা কত হবে? <span style="float:right"> **[BCIC-AM-2025]**  </span>
 
-4. In a group of 1200 people, 80% were women. A certain number of women left and the new percentage of women is 70%. How many women left the group? [IBA-MBA-Admission-Test-Dec-2024]
+4. In a group of 1200 people, 80% were women. A certain number of women left and the new percentage of women is 70%. How many women left the group? <br>
+   ১,২০০ জনের একটি দলে ৮০% ছিল মহিলা। কিছু সংখ্যক মহিলা দল ত্যাগ করায় মহিলার নতুন শতকরা হার দাঁড়ায় ৭০%। কতজন মহিলা দল ত্যাগ করেছিলেন? <span style="float:right"> **[IBA-MBA-Admission-Test-Dec-2024]**  </span>
 
-5. A tank that was 40% full of oil emptied into a 20-gallon bucket. If the oil fills 35% of the bucket‘s volume, what is the total capacity of the tank? [IBA-MBA-Admission-Test-Dec-2024]
+5. A tank that was 40% full of oil emptied into a 20-gallon bucket. If the oil fills 35% of the bucket‘s volume, what is the total capacity of the tank? <br>
+   একটি তেলের ট্যাংকের ৪০% তেল দিয়ে একটি ২০-গ্যালনের বালতিতে ঢালা হলো। যদি সেই তেলে বালতিটির আয়তনের ৩৫% পূর্ণ হয়, তবে ট্যাংকটির মোট ধারণক্ষমতা কত? <span style="float:right"> **[IBA-MBA-Admission-Test-Dec-2024]**  </span>
 
-6. In a small town, there were 3300 registered voters, 75 percent of whom voted in an election. If Hanson received 594 votes, what percent of the vote did he receive? [IBA-MBA-68-Year-Not-Specified]
+6. In a small town, there were 3300 registered voters, 75 percent of whom voted in an election. If Hanson received 594 votes, what percent of the vote did he receive? <br>
+   একটি ছোট শহরে ৩,৩০০ জন নিবন্ধিত ভোটার ছিলেন, যাদের মধ্যে ৭৫ শতাংশ একটি নির্বাচনে ভোট দেন। যদি হ্যানসন ৫৯৪টি ভোট পেয়ে থাকেন, তবে তিনি প্রদত্ত ভোটের শতকরা কত ভাগ পেয়েছিলেন? <span style="float:right"> **[IBA-MBA-68-Year-Not-Specified]**  </span>
 
-7. A box contains 400 marbles, of which 40% are blue. You pick some marbles of which 25% are blue. Of the remaining marbles, 50% are blue marbles. How many marbles did you pick? [BIDA-AD-2026]
+7. A box contains 400 marbles, of which 40% are blue. You pick some marbles of which 25% are blue. Of the remaining marbles, 50% are blue marbles. How many marbles did you pick? <br>
+   একটি বাক্সে ৪০০টি মার্বেল রয়েছে, যার ৪০% নীল। আপনি কিছু মার্বেল তুলে নিলেন যার ২৫% নীল। অবশিষ্ট মার্বেলগুলোর ৫০% হলো নীল মার্বেল। আপনি কতটি মার্বেল তুলে নিয়েছিলেন? <span style="float:right"> **[BIDA-AD-2026]**  </span>
 
-8. In 2016 Rasel's savings were 20% of his salary. In 2017, he didn't get any yearly increments but his expenditure rose by 20%. Now he saves 1000 taka the month. What is his salary? [IBA-MBA-Admission-Test-Dec-2023]
+8. In 2016 Rasel's savings were 20% of his salary. In 2017, he didn't get any yearly increments but his expenditure rose by 20%. Now he saves 1000 taka the month. What is his salary? <br>
+   ২০১৬ সালে রাসেলের সঞ্চয় ছিল তার বেতনের ২০%। ২০১৭ সালে তিনি কোনো বার্ষিক ইনক্রিমেন্ট পাননি কিন্তু তার ব্যয় ২০% বৃদ্ধি পায়। বর্তমানে তিনি মাসে ১,০০০ টাকা সঞ্চয় করেন। তার মাসিক বেতন কত? <span style="float:right"> **[IBA-MBA-Admission-Test-Dec-2023]**  </span>
 
-9. Last year, a magazine charged a $50 subscription fee. This year the price increased by 20%. If it could lose 4 subscribers and still collect the same revenue, how many subscribers did it have last year? [IBA-MBA-Admission-Test-Dec-2024]
+9. Last year, a magazine charged a $50 subscription fee. This year the price increased by 20%. If it could lose 4 subscribers and still collect the same revenue, how many subscribers did it have last year? <br>
+   গত বছর একটি ম্যাগাজিনের গ্রাহক ফি ছিল $৫০ ডলার। চলতি বছর এর মূল্য ২০% বৃদ্ধি পায়। যদি ৪ জন গ্রাহক কমে যাওয়া সত্ত্বেও মোট আয়ের পরিমাণ একই থাকে, তবে গত বছর ম্যাগাজিনটির কতজন গ্রাহক ছিল? <span style="float:right"> **[IBA-MBA-Admission-Test-Dec-2024]**  </span>
 
-10. One fifth of the products made by a company are defective. Four-fifth of the defectives was rejected and one-twentieth of the products were rejected by mistake. What percent of the products sold by the company is defective? [Institute-and-Year-Not-Specified]
+10. One fifth of the products made by a company are defective. Four-fifth of the defectives was rejected and one-twentieth of the products were rejected by mistake. What percent of the products sold by the company is defective? <br>
+   একটি কোম্পানির উৎপাদিত পণ্যের এক-পঞ্চমাংশ (১/৫) ত্রুটিপূর্ণ। ত্রুটিপূর্ণ পণ্যগুলোর চার-পঞ্চমাংশ (৪/৫) বাতিল করা হয় এবং ভুলবশত ভালো পণ্যগুলোর এক-বিংশতি অংশ (১/২০) বাতিল করা হয়। কোম্পানি কর্তৃক বিক্রিত পণ্যের শতকরা কত ভাগ ত্রুটিপূর্ণ? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-11. One fifth of the products made by a company are defective. Four-fifth of the defectives was rejected and one-twentieth of the products were rejected by mistake. What percent of the products sold by the company is defective? [Institute-and-Year-Not-Specified]
+11. One fifth of the products made by a company are defective. Four-fifth of the defectives was rejected and one-twentieth of the products were rejected by mistake. What percent of the products sold by the company is defective? <br>
+   একটি কোম্পানির উৎপাদিত পণ্যের এক-পঞ্চমাংশ (১/৫) ত্রুটিপূর্ণ। ত্রুটিপূর্ণ পণ্যগুলোর চার-পঞ্চমাংশ বাতিল করা হয় এবং ভুলবশত পণ্যের এক-বিংশতি অংশ (১/২০) বাতিল করা হয়। কোম্পানি কর্তৃক বিক্রিত পণ্যের শতকরা কত ভাগ ত্রুটিপূর্ণ? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-12. In a recruitment exam a company selects 60% male and the rest females. 75% of males were from commerce background and 75% of females were from non- commerce background. Total selected was 80. Find total selected from commerce background. [IBA-MBA-Admission-Test-Dec-2024]
+12. In a recruitment exam a company selects 60% male and the rest females. 75% of males were from commerce background and 75% of females were from non- commerce background. Total selected was 80. Find total selected from commerce background. <br>
+   একটি নিয়োগ পরীক্ষায় একটি কোম্পানি ৬০% পুরুষ এবং অবশিষ্ট মহিলা নির্বাচন করে। নির্বাচিত পুরুষদের ৭৫% ছিল বাণিজ্য বিভাগের এবং নির্বাচিত মহিলাদের ৭৫% ছিল বাণিজ্যবহির্ভূত বিভাগের। সর্বমোট ৮০ জন নির্বাচিত হলে, বাণিজ্য বিভাগ থেকে মোট কতজন নির্বাচিত হয়েছিল? <span style="float:right"> **[IBA-MBA-Admission-Test-Dec-2024]**  </span>
 
-13. Two numbers A and B are such that the sum of 5% of A and 4% of B is two- third of the sum of 6% of A and 8% of B. Find the ratio of A and B. [BCIC-AM-2025]
+13. Two numbers A and B are such that the sum of 5% of A and 4% of B is two- third of the sum of 6% of A and 8% of B. Find the ratio of A and B. <br>
+   দুটি সংখ্যা A এবং B এমন যে, A-এর ৫% এবং B-এর ৪%-এর যোগফল হলো A-এর ৬% এবং B-এর ৮%-এর যোগফলের দুই-তৃতীয়াংশ (২/৩)। A এবং B-এর অনুপাত নির্ণয় কর। <span style="float:right"> **[BCIC-AM-2025]**  </span>
 
-14. One month Rehana used of her monthly salary for a loan payment. Her rent 𝟔 payment was 25% more than the loan payment. What fraction of monthly salary did Rehana use that month for the loan and rent payments combined? [Institute-and-Year-Not-Specified]
+14. One month Rehana used of her monthly salary for a loan payment. Her rent 𝟔 payment was 25% more than the loan payment. What fraction of monthly salary did Rehana use that month for the loan and rent payments combined? <br>
+   কোনো এক মাসে রেহানা তার মাসিক বেতনের একটি অংশ [১/৬ অংশ] ঋণের কিস্তি পরিশোধে ব্যবহার করলেন। তার বাড়ি ভাড়া ছিল ঋণের কিস্তির চেয়ে ২৫% বেশি। সেই মাসে ঋণ ও বাড়ি ভাড়া বাবদ সম্মিলিতভাবে রেহানা তার মাসিক বেতনের কত ভগ্নাংশ খরচ করেছিলেন? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
+
 
 ### Intermediate (মধ্যম)
 
-15. In a group the ratio of male to female was 1 to 4. After 140 additional males were added, the ratio of male to female became 2 to 3. How large was the entire group after the additional males were added? [Institute-and-Year-Not-Specified]
+15. In a group the ratio of male to female was 1 to 4. After 140 additional males were added, the ratio of male to female became 2 to 3. How large was the entire group after the additional males were added? <br>
+   একটি দলে পুরুষ ও মহিলার অনুপাত ছিল ১:৪। ১৪০ জন অতিরিক্ত পুরুষ যোগ দেওয়ার পর পুরুষ ও মহিলার অনুপাত দাঁড়ায় ২:৩। অতিরিক্ত পুরুষ যোগ দেওয়ার পর পুরো দলটিতে মোট সদস্য সংখ্যা কত হয়েছিল? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-16. Last year 60 students enrolled in the Economics course. Of the enrolled students, 90% took the final exam. Two-thirds of the students who took the final exam passed in the final exam. What percentage of enrolled students did not pass the exam? [Institute-and-Year-Not-Specified]
+16. Last year 60 students enrolled in the Economics course. Of the enrolled students, 90% took the final exam. Two-thirds of the students who took the final exam passed in the final exam. What percentage of enrolled students did not pass the exam? <br>
+   গত বছর ৬০ জন শিক্ষার্থী অর্থনীতি কোর্সে ভর্তি হয়েছিল। ভর্তিকৃত শিক্ষার্থীদের মধ্যে ৯০% চূড়ান্ত পরীক্ষায় অংশ নেয়। চূড়ান্ত পরীক্ষায় অংশগ্রহণকারী শিক্ষার্থীদের দুই-তৃতীয়াংশ (২/৩) উত্তীর্ণ হয়। ভর্তিকৃত শিক্ষার্থীদের শতকরা কত শতাংশ পরীক্ষায় উত্তীর্ণ হয়নি? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-17. Last year 60 students enrolled in the Economics course. Of the enrolled students, 90% took the final exam. Two-thirds of the students who took the final exam passed in the final exam. What percentage of enrolled students did not pass the exam? [Institute-and-Year-Not-Specified]
+17. Last year 60 students enrolled in the Economics course. Of the enrolled students, 90% took the final exam. Two-thirds of the students who took the final exam passed in the final exam. What percentage of enrolled students did not pass the exam? <br>
+   গত বছর ৬০ জন শিক্ষার্থী অর্থনীতি কোর্সে ভর্তি হয়েছিল। ভর্তিকৃত শিক্ষার্থীদের মধ্যে ৯০% চূড়ান্ত পরীক্ষায় অংশ নেয়। চূড়ান্ত পরীক্ষায় অংশগ্রহণকারীদের দুই-তৃতীয়াংশ উত্তীর্ণ হয়। ভর্তিকৃত শিক্ষার্থীদের শতকরা কত শতাংশ উত্তীর্ণ হতে পারেনি? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-18. In an election, 75% voters were present to elect a mayor from two candidates. Mr. X got 55% of the votes cast and he received 7500 votes more than the casts in favor of Mr. Y. Calculate the total number of voters. [Institute-and-Year-Not-Specified]
+18. In an election, 75% voters were present to elect a mayor from two candidates. Mr. X got 55% of the votes cast and he received 7500 votes more than the casts in favor of Mr. Y. Calculate the total number of voters. <br>
+   একটি নির্বাচনে দুজন প্রার্থীর মধ্য থেকে মেয়র নির্বাচনের জন্য ৭৫% ভোটার উপস্থিত ছিলেন। জনাব X প্রদত্ত ভোটের ৫৫% পেয়ে জনাব Y-এর প্রাপ্ত ভোটের চেয়ে ৭,৫০০ ভোট বেশি পান। মোট ভোটারের সংখ্যা নির্ণয় কর। <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-19. A box contains 200 pens of which 25% are red and the rest are black. You sold a certain number of pens of which 60% were black. You then found that among the remaining pens, only 20% are red. How many pens did you sell? [PetroBangla-AM-2024]
+19. A box contains 200 pens of which 25% are red and the rest are black. You sold a certain number of pens of which 60% were black. You then found that among the remaining pens, only 20% are red. How many pens did you sell? <br>
+   একটি বাক্সে ২০০টি কলম রয়েছে যার ২৫% লাল এবং বাকিগুলো কালো। আপনি নির্দিষ্ট সংখ্যক কলম বিক্রি করলেন যার ৬০% ছিল কালো। এরপর দেখলেন যে অবশিষ্ট কলমগুলোর মধ্যে মাত্র ২০% লাল। আপনি কতটি কলম বিক্রি করেছিলেন? <span style="float:right"> **[PetroBangla-AM-2024]**  </span>
 
-20. A student fails an exam by scoring 30% marks and falling short by 8 marks. On the other hand, another student passes the exam by scoring 60% marks and getting 16 marks more than the passing marks. What were the passing marks for the exam? [BCIC-Assistant-Audit-Officer-2025]
+20. A student fails an exam by scoring 30% marks and falling short by 8 marks. On the other hand, another student passes the exam by scoring 60% marks and getting 16 marks more than the passing marks. What were the passing marks for the exam? <br>
+   একজন শিক্ষার্থী ৩০% নম্বর পেয়ে পাস নম্বর থেকে ৮ নম্বর কম পেয়ে অনুত্তীর্ণ হয়। অন্যদিকে, অন্য এক শিক্ষার্থী ৬০% নম্বর পেয়ে পাস নম্বরের চেয়ে ১৬ নম্বর বেশি পেয়ে উত্তীর্ণ হয়। পরীক্ষাটির পাস নম্বর কত ছিল? <span style="float:right"> **[BCIC-Assistant-Audit-Officer-2025]**  </span>
 
-21. Company A owns 40% of the stock in ABC Company. Company B owns 15,000 shares. Company C owns all the shares not owned by Companies A or B. How many shares of stock does Company A own if Company C has 25% more shares than Company A? [Institute-and-Year-Not-Specified]
+21. Company A owns 40% of the stock in ABC Company. Company B owns 15,000 shares. Company C owns all the shares not owned by Companies A or B. How many shares of stock does Company A own if Company C has 25% more shares than Company A? <br>
+   ABC কোম্পানিতে কোম্পানি A-এর ৪০% শেয়ার রয়েছে। কোম্পানি B-এর ১৫,০০০টি শেয়ার রয়েছে। কোম্পানি A বা B-এর মালিকানায় নেই এমন অবশিষ্ট সব শেয়ার কোম্পানি C-এর মালিকানাধীন। কোম্পানি C-এর শেয়ারের সংখ্যা যদি কোম্পানি A-এর চেয়ে ২৫% বেশি হয়, তবে কোম্পানি A-এর কতটি শেয়ার রয়েছে? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-22. Hamim and Milon were taking turns to shoot air guns. For every 3 shots by Milon, Hamim took 5 shots. The odds of hitting the target by Hamim and Milon are 1/3 and 1/2 respectively. If Milon ends up with 27 missed shots, how many targets did the duo hit together? [IBA-MBA-68-Year-Not-Specified]
+22. Hamim and Milon were taking turns to shoot air guns. For every 3 shots by Milon, Hamim took 5 shots. The odds of hitting the target by Hamim and Milon are 1/3 and 1/2 respectively. If Milon ends up with 27 missed shots, how many targets did the duo hit together? <br>
+   হামিম ও মিলন পর্যায়ক্রমে এয়ারগান দিয়ে নিশানা ছুড়ছিল। মিলনের প্রতি ৩টি গুলির বিপরীতে হামিম ৫টি গুলি ছোড়ে। হামিম ও মিলনের লক্ষ্যবস্তুতে আঘাত করার সম্ভাবনা যথাক্রমে ১/৩ এবং ১/২। যদি মিলনের মোট ২৭টি গুলি লক্ষ্যভ্রষ্ট হয়ে থাকে, তবে তারা দুজনে মিলে মোট কতবার লক্ষ্যবস্তুতে আঘাত করেছিল? <span style="float:right"> **[IBA-MBA-68-Year-Not-Specified]**  </span>
 
-23. A laborer is paid Tk. 20 per hour for an 8-hour day. If he works overtime (above 8 hours) in a single day, he is paid 1.5 times the rate he is paid for regular hours. If the laborer received Tk. 200 for a single day's work, how long did he work on that day? [Institute-and-Year-Not-Specified]
+23. A laborer is paid Tk. 20 per hour for an 8-hour day. If he works overtime (above 8 hours) in a single day, he is paid 1.5 times the rate he is paid for regular hours. If the laborer received Tk. 200 for a single day's work, how long did he work on that day? <br>
+   একজন শ্রমিককে দৈনিক ৮ ঘণ্টার কাজের জন্য প্রতি ঘণ্টায় ২০ টাকা করে দেওয়া হয়। একদিনে ৮ ঘণ্টার অতিরিক্ত (ওভারটাইম) কাজ করলে তাকে নিয়মিত ঘণ্টার মজুরির ১.৫ গুণ হারে মজুরি দেওয়া হয়। শ্রমিকটি যদি একদিনের কাজের জন্য মোট ২০০ টাকা পেয়ে থাকে, তবে তিনি সেদিন কত সময় কাজ করেছিলেন? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-24. A laborer is paid Tk. 20 per hour for an 8-hour day. If he works overtime (above 8 hours) in a single day, he is paid 1.5 times the rate he is paid for regular hours. If the laborer received Tk. 200 for a single day's work, how long did he work on that day? [Institute-and-Year-Not-Specified]
+24. A laborer is paid Tk. 20 per hour for an 8-hour day. If he works overtime (above 8 hours) in a single day, he is paid 1.5 times the rate he is paid for regular hours. If the laborer received Tk. 200 for a single day's work, how long did he work on that day? <br>
+   একজন শ্রমিককে দৈনিক ৮ ঘণ্টার কাজের জন্য প্রতি ঘণ্টায় ২০ টাকা দেওয়া হয়। দৈনিক ৮ ঘণ্টার অতিরিক্ত কাজ করলে নিয়মিত হারের ১.৫ গুণ বেশি মজুরি পান। একদিনের কাজের জন্য ২০০ টাকা পেলে তিনি সেদিন কত ঘণ্টা কাজ করেছিলেন? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-25. A manager has a budget of Tk. 60,000 for giving salary increment to 4 full- time and 2 part time employees. Each of the full-time employees receives the same increment, which is twice the increment that each of the part-time employees received. What is the amount of the increment that each of the full time employee received? [Institute-and-Year-Not-Specified]
+25. A manager has a budget of Tk. 60,000 for giving salary increment to 4 full- time and 2 part time employees. Each of the full-time employees receives the same increment, which is twice the increment that each of the part-time employees received. What is the amount of the increment that each of the full time employee received? <br>
+   ৪ জন পূর্ণকালীন এবং ২ জন খণ্ডকালীন কর্মীকে বেতন বৃদ্ধি (ইনক্রিমেন্ট) দেওয়ার জন্য একজন ম্যানেজারের ৬০,০০০ টাকার বাজেট রয়েছে। পূর্ণকালীন কর্মীদের প্রত্যেকে সমান ইনক্রিমেন্ট পান, যা খণ্ডকালীন কর্মীদের প্রত্যেকের ইনক্রিমেন্টের দ্বিগুণ। পূর্ণকালীন কর্মীদের প্রত্যেকে কত টাকা করে ইনক্রিমেন্ট পেয়েছিলেন? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-26. A manager has a budget of Tk. 60,000 for giving salary increment to 4 full- time and 2 part time employees. Each of the full-time employees receives the same increment, which is twice the increment that each of the part-time employees received. What is the amount of the increment that each of the full time employee received? [Institute-and-Year-Not-Specified]
+26. A manager has a budget of Tk. 60,000 for giving salary increment to 4 full- time and 2 part time employees. Each of the full-time employees receives the same increment, which is twice the increment that each of the part-time employees received. What is the amount of the increment that each of the full time employee received? <br>
+   ৪ জন পূর্ণকালীন ও ২ জন খণ্ডকালীন কর্মীর ইনক্রিমেন্টের জন্য ম্যানেজারের বাজেট ৬০,০০০ টাকা। প্রত্যেক পূর্ণকালীন কর্মী একজন খণ্ডকালীন কর্মীর দ্বিগুণ ইনক্রিমেন্ট পেলে, পূর্ণকালীন কর্মীদের প্রত্যেকের প্রাপ্ত ইনক্রিমেন্ট কত? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-27. Some students (only boys and girls) from different schools appeared for an Olympiad exam. 20% of the boys and 15% of the girls failed the exam. The number of boys who passed the exam was 70 more than that of the girls who passed the exam. A total of 90 students failed. Find the number of students that appeared for the exam. [Jamuna-Oil-Junior-Purchase-Officer-2025]
+27. Some students (only boys and girls) from different schools appeared for an Olympiad exam. 20% of the boys and 15% of the girls failed the exam. The number of boys who passed the exam was 70 more than that of the girls who passed the exam. A total of 90 students failed. Find the number of students that appeared for the exam. <br>
+   বিভিন্ন স্কুল থেকে কিছু শিক্ষার্থী (কেবল ছাত্র ও ছাত্রী) একটি অলিম্পিয়াড পরীক্ষায় অংশ নেয়। ২০% ছাত্র এবং ১৫% ছাত্রী পরীক্ষায় অনুত্তীর্ণ হয়। পরীক্ষায় উত্তীর্ণ ছাত্রের সংখ্যা উত্তীর্ণ ছাত্রীর সংখ্যার চেয়ে ৭০ জন বেশি ছিল। সর্বমোট ৯০ জন শিক্ষার্থী অনুত্তীর্ণ হলে, মোট কতজন শিক্ষার্থী পরীক্ষায় অংশগ্রহণ করেছিল? <span style="float:right"> **[Jamuna-Oil-Junior-Purchase-Officer-2025]**  </span>
 
-28. Toyota sold twice the amount of car that Nissan sold during 2016. In 2017 Toyota sold 25% less than the previous year and Nissan sold 25% more. What is the ratio of their sales during 2017? [IBA-MBA-Admission-Test-Dec-2023]
+28. Toyota sold twice the amount of car that Nissan sold during 2016. In 2017 Toyota sold 25% less than the previous year and Nissan sold 25% more. What is the ratio of their sales during 2017? <br>
+   ২০১৬ সালে টয়োটা নিসানের বিক্রিত গাড়ির দ্বিগুণ গাড়ি বিক্রি করে। ২০১৭ সালে টয়োটা পূর্ববর্তী বছরের তুলনায় ২৫% কম এবং নিসান ২৫% বেশি গাড়ি বিক্রি করে। ২০১৭ সালে তাদের বিক্রির অনুপাত কত? <span style="float:right"> **[IBA-MBA-Admission-Test-Dec-2023]**  </span>
 
-29. A sum of money is distributed between X and Y. X got 10% more than Y. If X gives Tk. 1,500 to Y, X will then have 10% less than Y. What is the total amount distributed? [Trading-Corporation-of-Bangladesh-Assistant-Director-2026]
+29. A sum of money is distributed between X and Y. X got 10% more than Y. If X gives Tk. 1,500 to Y, X will then have 10% less than Y. What is the total amount distributed? <br>
+   কিছু পরিমাণ টাকা X এবং Y-এর মধ্যে বণ্টন করা হলো। X পেল Y-এর চেয়ে ১০% বেশি। X যদি Y-কে ১,৫০০ টাকা দিয়ে দেয়, তবে X-এর কাছে Y-এর চেয়ে ১০% কম টাকা থাকবে। মোট কত টাকা বণ্টন করা হয়েছিল? <span style="float:right"> **[Trading-Corporation-of-Bangladesh-Assistant-Director-2026]**  </span>
 
-30. Helen bought a ticket for $252. If she had bought it 1 day later, she would have paid $306. Advance discounts: 5–29 days 15%; 30–59 days 30%; 60–89 days 40%. How many days in advance did she buy? [IBA-MBA-Admission-Test-Dec-2024]
+30. Helen bought a ticket for $252. If she had bought it 1 day later, she would have paid $306. Advance discounts: 5–29 days 15%; 30–59 days 30%; 60–89 days 40%. How many days in advance did she buy? <br>
+   হেলেন $২৫২ ডলারে একটি টিকিট কিনলেন। যদি তিনি ১ দিন পরে কিনতেন, তবে তাকে $৩০৬ ডলার পরিশোধ করতে হতো। অগ্রিম ক্রয়ের ছাড়ের হার ছিল: ৫–২৯ দিন আগে কিনলে ১৫%; ৩০–৫৯ দিন আগে কিনলে ৩০%; ৬০–৮৯ দিন আগে কিনলে ৪০%। তিনি কত দিন আগে টিকিটটি কিনেছিলেন? <span style="float:right"> **[IBA-MBA-Admission-Test-Dec-2024]**  </span>
 
-31. The total of company C's assets in 1994 was 300% greater than the total in 1993, which in turn was 400% greater than the total in 1992. If assets in 1992 were N dollars, what represents assets in 1994? [IBA-MBA-Admission-Test-Dec-2024]
+31. The total of company C's assets in 1994 was 300% greater than the total in 1993, which in turn was 400% greater than the total in 1992. If assets in 1992 were N dollars, what represents assets in 1994? <br>
+   ১৯৯৪ সালে কোম্পানি C-এর মোট সম্পদ ১৯৯৩ সালের মোট সম্পদের চেয়ে ৩০০% বেশি ছিল, যা আবার ১৯৯২ সালের মোট সম্পদের চেয়ে ৪০০% বেশি ছিল। ১৯৯২ সালে সম্পদ যদি N ডলার হয়ে থাকে, তবে ১৯৯৪ সালের সম্পদ কত হবে? <span style="float:right"> **[IBA-MBA-Admission-Test-Dec-2024]**  </span>
+
 
 ### Advanced (কঠিন)
 
-32. Zaid's mother contributes to her son's savings by giving him 10% of his total savings. If Zaid saves Tk 200 in June, Tk 250 in July and Tk 150 in August, how much will he have in savings at the end of August? [BCIC-AM-2025]
+32. Zaid's mother contributes to her son's savings by giving him 10% of his total savings. If Zaid saves Tk 200 in June, Tk 250 in July and Tk 150 in August, how much will he have in savings at the end of August? <br>
+   জায়েদের মা তার ছেলের মোট সঞ্চয়ের ওপর ১০% অর্থ দিয়ে ছেলের সঞ্চয়ে অবদান রাখেন। জায়েদ যদি জুনে ২০০ টাকা, জুলাইয়ে ২৫০ টাকা এবং আগস্টে ১৫০ টাকা সঞ্চয় করে, তবে আগস্টের শেষে তার মোট সঞ্চয়ের পরিমাণ কত হবে? <span style="float:right"> **[BCIC-AM-2025]**  </span>
 
-33. There were 900 students in a school in 1998. In 1999, 4% of the male students left and 5% new female students joined the school. But the total number of students remained unchanged. How many female students were in the school in 1998? [Institute-and-Year-Not-Specified]
+33. There were 900 students in a school in 1998. In 1999, 4% of the male students left and 5% new female students joined the school. But the total number of students remained unchanged. How many female students were in the school in 1998? <br>
+   ১৯৯৮ সালে একটি স্কুলে ৯০০ জন শিক্ষার্থী ছিল। ১৯৯৯ সালে ৪% ছাত্র বিদ্যালয় ত্যাগ করে এবং ৫% নতুন ছাত্রী বিদ্যালয়ে ভর্তি হয়। কিন্তু মোট শিক্ষার্থীর সংখ্যা অপরিবর্তিত থাকে। ১৯৯৮ সালে ওই স্কুলে কতজন ছাত্রী ছিল? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-34. Mr. X pays 10% tax on all income over Tk. 60,000 but he does not pay any tax on interest on postal saving certificate. In 2000 he paid Tk. 7,500 as tax and he earned Tk. 12,000 as interest on postal savings account. What is his net income in 2000? [Institute-and-Year-Not-Specified]
+34. Mr. X pays 10% tax on all income over Tk. 60,000 but he does not pay any tax on interest on postal saving certificate. In 2000 he paid Tk. 7,500 as tax and he earned Tk. 12,000 as interest on postal savings account. What is his net income in 2000? <br>
+   জনাব X ৬০,০০০ টাকার অতিরিক্ত আয়ের ওপর ১০% হারে কর প্রদান করেন, তবে ডাকঘর সঞ্চয়পত্রের সুদের ওপর তাকে কোনো কর দিতে হয় না। ২০০০ সালে তিনি কর বাবদ ৭,৫০০ টাকা দেন এবং ডাকঘর সঞ্চয়ী হিসাব থেকে সুদ বাবদ ১২,০০০ টাকা আয় করেন। ২০০০ সালে তার প্রকৃত/নিট আয় কত ছিল? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-35. Mr. X pays 10% tax on all income over Tk. 60,000 but he does not pay any tax on interest on postal saving account. In 2000 he paid Tk. 7,500 as tax and he earned Tk. 12,000 as interest on postal savings account. What is his net income in 2000? [Institute-and-Year-Not-Specified]
+35. Mr. X pays 10% tax on all income over Tk. 60,000 but he does not pay any tax on interest on postal saving account. In 2000 he paid Tk. 7,500 as tax and he earned Tk. 12,000 as interest on postal savings account. What is his net income in 2000? <br>
+   জনাব X ৬০,০০০ টাকার ওপরের আয়ে ১০% কর দেন, তবে ডাকঘর সঞ্চয়ী হিসাবের সুদে কোনো কর দিতে হয় না। ২০০০ সালে ৭,৫০০ টাকা কর দেন এবং সুদ বাবদ ১২,০০০ টাকা পান। ২০০০ সালে তার নিট আয় কত ছিল? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-36. In an organization, 8 out of every 9 employees cast their votes in an election. It is found that 1/11 of the votes cast are invalid. Of the valid votes, the losing policy receives 33.5% and the winning policy wins by a margin of 384 votes. Find the total number of employees in the organization. [NRBC-Bank-MTO-2025]
+36. In an organization, 8 out of every 9 employees cast their votes in an election. It is found that 1/11 of the votes cast are invalid. Of the valid votes, the losing policy receives 33.5% and the winning policy wins by a margin of 384 votes. Find the total number of employees in the organization. <br>
+   একটি প্রতিষ্ঠানে প্রতি ৯ জন কর্মচারীর মধ্যে ৮ জন একটি নির্বাচনে ভোট দেন। দেখা গেল যে, প্রদত্ত ভোটের ১/১১ অংশ বাতিল হয়েছে। বৈধ ভোটের মধ্যে পরাজিত প্রস্তাবটি ৩৩.৫% ভোট পায় এবং বিজয়ী প্রস্তাবটি ৩৮৪ ভোটের ব্যবধানে জয়লাভ করে। প্রতিষ্ঠানটিতে মোট কর্মচারীর সংখ্যা কত? <span style="float:right"> **[NRBC-Bank-MTO-2025]**  </span>
 
-37. Mr. Rashid is insured completely for Tk. 13,00,000 against damage to his Mercedes car. For any damage over Tk. 13,00,000 the insurance company will pay Tk. 13,00,000 plus only 15% of the additional damage. For a recent accident, Mr. Rashid was paid Tk. 13,60,000 by the insurance company. What was the total amount of the damage estimated? [Institute-and-Year-Not-Specified]
+37. Mr. Rashid is insured completely for Tk. 13,00,000 against damage to his Mercedes car. For any damage over Tk. 13,00,000 the insurance company will pay Tk. 13,00,000 plus only 15% of the additional damage. For a recent accident, Mr. Rashid was paid Tk. 13,60,000 by the insurance company. What was the total amount of the damage estimated? <br>
+   জনাব রশীদ তার মার্সিডিজ গাড়ির ক্ষতির বিপরীতে ১৩,০০,০০০ টাকার পূর্ণাঙ্গ বীমা করেছেন। ১৩,০০,০০০ টাকার অতিরিক্ত যেকোনো ক্ষতির জন্য বীমা কোম্পানি ১৩,০০,০০০ টাকা এবং অতিরিক্ত ক্ষতির মাত্র ১৫% পরিশোধ করবে। সাম্প্রতিক এক দুর্ঘটনায় বীমা কোম্পানি জনাব রশীদকে ১৩,৬০,০০০ টাকা পরিশোধ করে। ক্ষতির মোট আনুমানিক পরিমাণ কত ছিল? <span style="float:right"> **[Institute-and-Year-Not-Specified]**  </span>
 
-38. The fee for a course was increased by x percent from that of the previous year. Arif, a meritorious student, got y percent waiver on his course fee for his extraordinary performance. If the fee collected from Arif is 60% of the course fee of the previous year, what is the value of y in terms of x? [PetroBangla-AM-2024]
+38. The fee for a course was increased by x percent from that of the previous year. Arif, a meritorious student, got y percent waiver on his course fee for his extraordinary performance. If the fee collected from Arif is 60% of the course fee of the previous year, what is the value of y in terms of x? <br>
+   একটি কোর্সের ফি পূর্ববর্তী বছরের তুলনায় x শতাংশ বৃদ্ধি করা হলো। আরিফ নামের এক মেধাবী শিক্ষার্থী তার অসাধারণ পারফরম্যান্সের জন্য কোর্স ফিতে y শতাংশ ছাড় (ওয়েভার) পেল। আরিফের কাছ থেকে সংগৃহীত ফি যদি পূর্ববর্তী বছরের কোর্স ফির ৬০% হয়, তবে x-এর সাপেক্ষে y-এর মান কত? <span style="float:right"> **[PetroBangla-AM-2024]**  </span>
 
-39. An employee of Sicily is entitled to a disability benefit equal to the sum of 60 percent of the first Tk 2,000 of monthly salary and 40 percent of the amount of monthly salary in excess of Tk 2,000. What is the monthly salary of an employee in Tk who receives Tk 1,400 in disability benefits under this plan? [IBA-MBA-68-Year-Not-Specified]
+39. An employee of Sicily is entitled to a disability benefit equal to the sum of 60 percent of the first Tk 2,000 of monthly salary and 40 percent of the amount of monthly salary in excess of Tk 2,000. What is the monthly salary of an employee in Tk who receives Tk 1,400 in disability benefits under this plan? <br>
+   সিসিলির একজন কর্মী মাসিক বেতনের প্রথম ২,০০০ টাকার ৬০ শতাংশ এবং ২,০০০ টাকার অতিরিক্ত অংশের ৪০ শতাংশের সমান অক্ষমতা ভাতা পাওয়ার অধিকারী। এই নিয়মে একজন কর্মী অক্ষমতা ভাতা হিসেবে ১,৪০০ টাকা পেলে তার মাসিক বেতন কত টাকা? <span style="float:right"> **[IBA-MBA-68-Year-Not-Specified]**  </span>
 
-40. Hamid sold a certain number of B-grade papers for Tk 1.00 each and a certain number of A-grade papers for Tk 1.25 each. He did not sell any other type. If r percent of the store‘s revenues came from B-grade paper and if p percent of the papers sold were B-graded, which of the following expresses r in terms of p? [IBA-MBA-67-Year-Not-Specified]
+40. Hamid sold a certain number of B-grade papers for Tk 1.00 each and a certain number of A-grade papers for Tk 1.25 each. He did not sell any other type. If r percent of the store‘s revenues came from B-grade paper and if p percent of the papers sold were B-graded, which of the following expresses r in terms of p? <br>
+   হামিদ প্রতি পিস ১.০০ টাকা মূল্যে কিছু বি-গ্রেড পেপার এবং প্রতি পিস ১.২৫ টাকা মূল্যে কিছু এ-গ্রেড পেপার বিক্রি করল। সে অন্য কোনো ধরনের পেপার বিক্রি করেনি। দোকানের আয়ের r শতাংশ যদি বি-গ্রেড পেপার থেকে আসে এবং বিক্রিত পেপারের p শতাংশ যদি বি-গ্রেডের হয়ে থাকে, তবে নিচের কোনটি p-এর মাধ্যমে r-কে প্রকাশ করে? <span style="float:right"> **[IBA-MBA-67-Year-Not-Specified]**  </span>
 
-41. During the Fall 2025 semester, 30 percent of the students who enrolled in classes at University of Dhaka enrolled in a science course. If no student enrolled in more than one science course, and if 20 percent of the students who enrolled in science enrolled in chemistry, what percentage of the students who enrolled in classes that semester enrolled in a science course other than chemistry? [IBA-MBA-68-Year-Not-Specified]
+41. During the Fall 2025 semester, 30 percent of the students who enrolled in classes at University of Dhaka enrolled in a science course. If no student enrolled in more than one science course, and if 20 percent of the students who enrolled in science enrolled in chemistry, what percentage of the students who enrolled in classes that semester enrolled in a science course other than chemistry? <br>
+   ফল ২০২৫ সেমিস্টারে ঢাকা বিশ্ববিদ্যালয়ে ভর্তিকৃত শিক্ষার্থীদের ৩০ শতাংশ একটি বিজ্ঞান কোর্সে ভর্তি হয়। কোনো শিক্ষার্থী যদি একাধিক বিজ্ঞান কোর্সে ভর্তি না হয়ে থাকে এবং বিজ্ঞান বিষয়ে ভর্তিকৃত শিক্ষার্থীদের ২০ শতাংশ রসায়নে ভর্তি হয়ে থাকে, তবে ওই সেমিস্টারে ভর্তিকৃত শিক্ষার্থীদের শতকরা কত শতাংশ রসায়ন ব্যতীত অন্য কোনো বিজ্ঞান কোর্সে ভর্তি হয়েছিল? <span style="float:right"> **[IBA-MBA-68-Year-Not-Specified]**  </span>
 
-42. In a club, 20% of the members are more than 20 years old and 60% of the men are less than or equal to 60 years old. Forty percent of the members are engineers by profession. If 25% of the members above the age of 60 are engineers, what percentage of the non-engineers are less than or equal to 60 years old? [IBA-MBA-67-Year-Not-Specified]
+42. In a club, 20% of the members are more than 20 years old and 60% of the men are less than or equal to 60 years old. Forty percent of the members are engineers by profession. If 25% of the members above the age of 60 are engineers, what percentage of the non-engineers are less than or equal to 60 years old? <br>
+   একটি ক্লাবে ২০% সদস্যের বয়স ২০ বছরের বেশি এবং পুরুষ সদস্যদের ৬০% এর বয়স ৬০ বছর বা তার কম। সদস্যদের ৪০% পেশায় প্রকৌশলী। যদি ৬০ বছরের বেশি বয়সী সদস্যদের ২৫% প্রকৌশলী হন, তবে অ-প্রকৌশলীদের শতকরা কত শতাংশের বয়স ৬০ বছর বা তার কম? <span style="float:right"> **[IBA-MBA-67-Year-Not-Specified]**  </span>
 
 ## Ratio, Proportion & Variation (অনুপাত ও সমানুপাত)
 
