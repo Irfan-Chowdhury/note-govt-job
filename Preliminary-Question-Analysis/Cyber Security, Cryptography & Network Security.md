@@ -37,7 +37,8 @@
 <span style="color: #1D4ED8;">**7. In the CIA Triad, what does "A" stand for?**</span> *[5. Senior Officer (IT)-22.05.2026]*  
 (a) Authentication | (b) Availability | (c) Authorization | (d) Access Control  
 <span style="color: #15803D;">**Answer: (b) Availability**</span>  
-**ব্যাখ্যা:** CIA Triad-এ **A** হলো **Availability** (প্রয়োজনের সময় অনুমোদিত ব্যবহারকারীর জন্য সিস্টেম ও ডেটা সচল থাকা)। Authentication বা Authorization হলো Access Control-এর অংশ।
+**ব্যাখ্যা:** CIA Triad-এ **A** হলো **Availability** (প্রয়োজনের সময় অনুমোদিত ব্যবহারকারীর জন্য সিস্টেম ও ডেটা সচল থাকা)। Authentication বা Authorization হলো Access Control-এর অংশ।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> অনেকে ভুল করে CIA-র 'A'-কে **Authentication** বা **Authorization** ভেবে বসেন—মনে রাখবেন CIA-তে A মানে সবসময় **Availability**।
 
 <span style="color: #1D4ED8;">**8. Which of the following principle would be broken if a computer was no longer accessible?**</span> *[11. Officer IT - OCT’2024]*  
 (a) Availability | (b) Access control | (c) Confidentiality | (d) All of the above  
@@ -67,12 +68,14 @@
 <span style="color: #1D4ED8;">**13. What is Two-Factor Authentication?**</span> *[5. Senior Officer (IT)-22.05.2026]*  
 (a) A security process that requires two different methods of verification | (b) A method of creating two user accounts | (c) A technique used to store two copies of data | (d) A process of using two passwords only  
 <span style="color: #15803D;">**Answer: (a) A security process that requires two different methods of verification**</span>  
-**ব্যাখ্যা:** **2FA (Two-Factor Authentication)**-এ পরিচয় যাচাইয়ের জন্য দুটি ভিন্ন ধরনের verification লাগে (যেমন—Password + OTP বা Password + Fingerprint)। শুধু দুটি password দিলে তা 2FA হয় না।
+**ব্যাখ্যা:** **2FA (Two-Factor Authentication)**-এ পরিচয় যাচাইয়ের জন্য দুটি ভিন্ন ধরনের verification লাগে (যেমন—Password + OTP বা Password + Fingerprint)।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> দুটি আলাদা password ব্যবহার করলে সেটি 2FA হয় না, কারণ দুটোই একই factor (*something you know*)।
 
 <span style="color: #1D4ED8;">**14. A logged-in user with a "viewer" role receives HTTP 403 on an admin page. Which concept denied access?**</span> *[1. Combined Bank (AP)-31.10.2026]*  
 (a) Authentication | (b) Encryption | (c) Hashing | (d) Authorization  
 <span style="color: #15803D;">**Answer: (d) Authorization**</span>  
-**ব্যাখ্যা:** ইউজার ইতোমধ্যেই logged-in (অর্থাৎ **Authentication** সম্পন্ন হয়েছে), কিন্তু admin পেজে যাওয়ার অনুমতি (permission) না থাকায় **HTTP 403 Forbidden** এসেছে—এটি **Authorization**-এর কাজ।
+**ব্যাখ্যা:** ইউজার ইতোমধ্যেই logged-in (অর্থাৎ **Authentication** সম্পন্ন হয়েছে), কিন্তু admin পেজে যাওয়ার অনুমতি (permission) না থাকায় **HTTP 403 Forbidden** এসেছে—এটি **Authorization**-এর কাজ।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> HTTP 401 = **Authentication** ব্যর্থ (Unauthenticated); HTTP 403 = **Authorization** ব্যর্থ (Forbidden)।
 
 <span style="color: #1D4ED8;">**15. Which concept ensures that a sender cannot deny having sent a message?**</span> *[8. Officer IT-2026]*  
 (a) Confidentiality | (b) Integrity | (c) Non-repudiation | (d) Availability  
@@ -112,7 +115,8 @@
 <span style="color: #1D4ED8;">**22. Which of the followings is not a data encryption algorithm**</span> *[20. AP- September’2020]*  
 (a) MD5 | (b) SHA1 | (c) RSA | (d) AES  
 <span style="color: #15803D;">**Answer: (b) SHA1**</span>  
-**ব্যাখ্যা:** **SHA-1** (এবং MD5-ও মূলত) hashing algorithm, data encryption algorithm নয়। তবে প্রশ্নপত্রে **SHA1** (b) উত্তর হিসেবে দেওয়া আছে; **RSA** (asymmetric) ও **AES** (symmetric) হলো encryption algorithm।
+**ব্যাখ্যা:** **SHA-1** (এবং MD5-ও মূলত) hashing algorithm, data encryption algorithm নয়। তবে প্রশ্নপত্রে **SHA1** (b) উত্তর হিসেবে দেওয়া আছে; **RSA** (asymmetric) ও **AES** (symmetric) হলো encryption algorithm।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> Hash (MD5, SHA) হলো **one-way** (Integrity-র জন্য), একে decrypt করে মূল ডেটা ফেরত পাওয়া যায় না।
 
 <span style="color: #1D4ED8;">**23. Digital Signature uses which algorithm?**</span> *[10. Bangladesh Bank AD (ICT) - February’2025]*  
 (a) AES | (b) RSA | (c) DES | (d) Diffie-Hellman  
@@ -122,27 +126,30 @@
 <span style="color: #1D4ED8;">**24. Digital signature uses which algorithm for encryption?**</span> *[10. Bangladesh Bank AD (ICT) - February’2025]*  
 (a) Symmetric Key Algorithm | (b) Asymmetric Key Algorithm | (c) Hashing Algorithm only | (d) Stream Cipher  
 <span style="color: #15803D;">**Answer: (b) Asymmetric Key Algorithm**</span>  
-**ব্যাখ্যা:** Digital Signature-এ মেসেজের hash-কে প্রেরকের **Private key** দিয়ে encrypt করা হয়—যা **Asymmetric Key Algorithm**।
+**ব্যাখ্যা:** Digital Signature-এ মেসেজের hash-কে প্রেরকের **Private key** দিয়ে encrypt করা হয়—যা **Asymmetric Key Algorithm**।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> Secret মেসেজ encrypt করতে **Receiver's Public Key** লাগে, আর Digital Signature দিতে **Sender's Private Key** লাগে।
 
 <span style="color: #1D4ED8;">**25. Digital signature is a cryptographic method that ensures**</span> *[20. AP- September’2020]*  
 (a) Data confidentiality, integrity, availability | (b) data integrity, authentication, nonrepudiation | (c) data privacy, integrity, accessibility | (d) Data privacy integrity, approachability  
 <span style="color: #15803D;">**Answer: (b) data integrity, authentication, nonrepudiation**</span>  
-**ব্যাখ্যা:** Digital signature তিনটি জিনিস নিশ্চিত করে: **Data Integrity** (তথ্য বদলায়নি), **Authentication** (প্রেরক আসল), এবং **Non-repudiation** (প্রেরক অস্বীকার করতে পারবে না)। এটি confidentiality (গোপনীয়তা) দেয় না।
+**ব্যাখ্যা:** Digital signature তিনটি জিনিস নিশ্চিত করে: **Data Integrity** (তথ্য বদলায়নি), **Authentication** (প্রেরক আসল), এবং **Non-repudiation** (প্রেরক অস্বীকার করতে পারবে না)।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> Digital signature কখনোই **Confidentiality** (গোপনীয়তা) দেয় না।
 
 <span style="color: #1D4ED8;">**26. Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?**</span> *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
 (a) To manage a private key shared among the parties to the transaction. | (b) To manage digital signatures of the parties to the transaction | (c) To manage the passwords of the parties to the transaction | (d) To issue a digital certificate for the public key of the parties to the transaction  
 <span style="color: #15803D;">**Answer: (a) To manage a private key shared among the parties to the transaction.**</span>  
-**ব্যাখ্যা:** মূল প্রশ্নব্যাংকে উত্তর (a) ছাপা থাকলেও, প্রকৃতপক্ষে **CA (Certification Authority)**-এর আসল কাজ হলো **(d) To issue a digital certificate**—যা কোনো ব্যক্তির বা ওয়েবসাইটের public key-কে তার পরিচয়ের সাথে যুক্ত করে দেয়। CA কারও private key বা password ম্যানেজ করে না।
+<span style="color: #DC2626;">**Warning (Printed Key Error):**</span> মূল প্রশ্নব্যাংকে উত্তর (a) ছাপা থাকলেও, প্রকৃতপক্ষে **CA (Certification Authority)**-এর আসল কাজ হলো **(d) To issue a digital certificate for the public key**—যা কোনো ব্যক্তির বা ওয়েবসাইটের public key-কে তার পরিচয়ের সাথে যুক্ত করে দেয়। CA কারও private key বা password ম্যানেজ করে না।
 
 <span style="color: #1D4ED8;">**27. Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?**</span> *[24. Officer(IT)- Sonali & Janata - 2020]*  
 (a) To manage a private key shared among the parties to the transaction. | (b) To manage digital signatures of the parties to the transaction | (c) To manage the passwords of the parties to the transaction | (d) To issue a digital certificate for the public key of the parties to the transaction  
 <span style="color: #15803D;">**Answer: (a) To manage a private key shared among the parties to the transaction.**</span>  
-**ব্যাখ্যা:** প্রশ্ন ২৬-এর মতোই মূল উত্তরপত্রে (a) দেওয়া থাকলেও সঠিক প্রযুক্তিগত কাজ হলো **(d)**—অর্থাৎ Public key-এর জন্য **Digital Certificate issue** করা।
+<span style="color: #DC2626;">**Warning (Printed Key Error):**</span> প্রশ্ন ২৬-এর মতোই মূল উত্তরপত্রে (a) দেওয়া থাকলেও সঠিক প্রযুক্তিগত কাজ হলো **(d)**—অর্থাৎ Public key-এর জন্য **Digital Certificate issue** করা।
 
 <span style="color: #1D4ED8;">**28. In the ____ protocol, the symmetric key is K = Gxy mod N, where G and N are public numbers.**</span> *[16. SO (IT) - September’2021]*  
 (a) Needham-Schroeder | (b) Otway – Rees | (c) Diffie – Hellman | (d) Kerberos  
 <span style="color: #15803D;">**Answer: (c) Diffie – Hellman**</span>  
-**ব্যাখ্যা:** **Diffie-Hellman Key Exchange** প্রোটোকলে দুটি পক্ষ অনিরাপদ নেটওয়ার্কে public number `G` ও `N` এবং নিজস্ব secret `x, y` ব্যবহার করে অভিন্ন shared symmetric key $K = G^{xy} \bmod N$ তৈরি করে। **Kerberos** হলো ticket-based authentication protocol।
+**ব্যাখ্যা:** **Diffie-Hellman Key Exchange** প্রোটোকলে দুটি পক্ষ অনিরাপদ নেটওয়ার্কে public number `G` ও `N` এবং নিজস্ব secret `x, y` ব্যবহার করে অভিন্ন shared symmetric key $K = G^{xy} \bmod N$ তৈরি করে। **Kerberos** হলো ticket-based authentication protocol।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> Diffie-Hellman শুধু **Key Exchange** প্রোটোকল, এটি দিয়ে ডেটা encrypt করা হয় না।
 
 ---
 
@@ -166,7 +173,7 @@
 <span style="color: #1D4ED8;">**32. In computers, why is firewall uses for?**</span> *[19. Officer (IT) - 2020]*  
 (a) Securing the computers | (b) Data Transmission | (c) Authentication | (d) Monitoring  
 <span style="color: #15803D;">**Answer: (c) Authentication**</span>  
-**ব্যাখ্যা:** প্রশ্নব্যাংকে উত্তর (c) ছাপা হয়েছে, তবে সঠিকভাবে Firewall ব্যবহৃত হয় **(a) Securing the computers** বা নেটওয়ার্ক ট্রাফিক filter/monitor করার জন্য (Authentication-এর জন্য নয়)।
+<span style="color: #DC2626;">**Warning (Printed Key Error):**</span> প্রশ্নব্যাংকে উত্তর (c) ছাপা হয়েছে, তবে সঠিকভাবে Firewall ব্যবহৃত হয় **(a) Securing the computers** বা নেটওয়ার্ক ট্রাফিক filter/monitor করার জন্য (Authentication-এর জন্য নয়)।
 
 <span style="color: #1D4ED8;">**33. In computers, why Firewall used for?**</span> *[24. Officer(IT)- Sonali & Janata - 2020]*  
 (a) Securing the computer | (b) Data Transmission | (c) Authentication | (d) Monitoring  
@@ -206,7 +213,8 @@
 <span style="color: #1D4ED8;">**40. Which network security component is designed to passively monitor traffic and alert administrators to suspicious patterns without dropping packets inline?**</span> *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
 (a) Stateful Firewall | (b) Intrusion Prevention System (IPS) | (c) Proxy Server | (d) Intrusion Detection System (IDS)  
 <span style="color: #15803D;">**Answer: (d) Intrusion Detection System (IDS)**</span>  
-**ব্যাখ্যা:** **IDS** passive-ভাবে ট্রাফিক পর্যবেক্ষণ করে এবং সন্দেহজনক কিছু দেখলে শুধু alert পাঠায় (প্যাকেট drop করে না)। অন্যদিকে **IPS** inline থেকে আক্রমণ detect ও **block** উভয়ই করে।
+**ব্যাখ্যা:** **IDS** passive-ভাবে ট্রাফিক পর্যবেক্ষণ করে এবং সন্দেহজনক কিছু দেখলে শুধু alert পাঠায় (প্যাকেট drop করে না)। অন্যদিকে **IPS** inline থেকে আক্রমণ detect ও **block** উভয়ই করে।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> **IDS** = Detect & Alert (Passive); **IPS** = Detect & Block (Active/Inline)।
 
 <span style="color: #1D4ED8;">**41. What does https mean?**</span> *[35. Janata Bank Limited — AEO- (IT) Preliminary Exam - 2015]*  
 (a) Hypertext Transfer Protocol Secure | (b) Hypertext Transfer Protocol System | (c) Hypertext Transfer Protocol Service | (d) Hypertext Transfer Protocol Sense  
@@ -266,12 +274,12 @@
 <span style="color: #1D4ED8;">**52. What is/are the main operation of SSL/TLS?**</span> *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
 (a) Encrypt packet in Data Link Layer | (b) Check error in Network Layer | (c) Ensure data security in Transport Layer | (d) All of above  
 <span style="color: #15803D;">**Answer: (d) All of above**</span>  
-**ব্যাখ্যা:** মূল প্রশ্নব্যাংকে উত্তর (d) দেওয়া থাকলেও, প্রযুক্তিগতভাবে SSL/TLS প্রধানত **(c) Transport Layer (TCP)-এর ওপরে** কাজ করে ডেটা encryption, integrity ও authentication নিশ্চিত করে (Data Link বা Network layer-এ নয়)।
+<span style="color: #DC2626;">**Warning (Printed Key Error):**</span> মূল প্রশ্নব্যাংকে উত্তর (d) দেওয়া থাকলেও, প্রযুক্তিগতভাবে SSL/TLS প্রধানত **(c) Transport Layer (TCP)-এর ওপরে** কাজ করে ডেটা encryption, integrity ও authentication নিশ্চিত করে (Data Link বা Network layer-এ নয়)।
 
 <span style="color: #1D4ED8;">**53. What is/are the main operation of SSL/TLS?**</span> *[24. Officer(IT)- Sonali & Janata - 2020]*  
 (a) Encrypt packet in Data Link Layer | (b) Check error in Network Layer | (c) Ensure data security in Transport Layer | (d) All of above  
 <span style="color: #15803D;">**Answer: (d) All of above**</span>  
-**ব্যাখ্যা:** প্রশ্ন ৫২-এর মতোই উত্তরপত্রে (d) থাকলেও সঠিক ধারণা হলো **(c) Ensure data security in Transport Layer**।
+<span style="color: #DC2626;">**Warning (Printed Key Error):**</span> প্রশ্ন ৫২-এর মতোই উত্তরপত্রে (d) থাকলেও সঠিক ধারণা হলো **(c) Ensure data security in Transport Layer**।
 
 <span style="color: #1D4ED8;">**54. Which protocol is commonly used to securely access a remote Linux server through a command-line interface?**</span> *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
 (a) Telnet | (b) SSH | (c) FTP | (d) SNMP  
@@ -296,7 +304,8 @@
 <span style="color: #1D4ED8;">**58. In which layer IpSec works?**</span> *[12. BCC-AP - 2023]*  
 (No options in source)  
 <span style="color: #15803D;">**Answer: Network Layer**</span>  
-**ব্যাখ্যা:** **IPsec** OSI মডেলের **Network Layer (Layer 3)**-এ কাজ করে এবং IP packet-কে encrypt ও authenticate করে (VPN-এ ব্যাপকভাবে ব্যবহৃত)।
+**ব্যাখ্যা:** **IPsec** OSI মডেলের **Network Layer (Layer 3)**-এ কাজ করে এবং IP packet-কে encrypt ও authenticate করে (VPN-এ ব্যাপকভাবে ব্যবহৃত)।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> **SSH** = Application Layer (Port 22); **IPsec** = Network Layer (Layer 3)।
 
 <span style="color: #1D4ED8;">**59. Which of the items listed below is the least strong security protocol?**</span> *[11. Officer IT - OCT’2024]*  
 (a) SFTP | (b) SMTP | (c) SSL | (d) HTTPS  
@@ -335,7 +344,8 @@
 <span style="color: #1D4ED8;">**65. Which attack redirects users to a fake website?**</span> *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
 (a) Phishing | (b) Pharming | (c) Man-in-the-Middle (MitM) | (d) SQL Injection  
 <span style="color: #15803D;">**Answer: (b) Pharming**</span>  
-**ব্যাখ্যা:** **Pharming**-এ DNS cache poisoning বা hosts file পরিবর্তন করে আসল ওয়েবসাইটের URL টাইপ করলেও ব্যবহারকারীকে ভুয়া (fake) ওয়েবসাইটে redirect করা হয়।
+**ব্যাখ্যা:** **Pharming**-এ DNS cache poisoning বা hosts file পরিবর্তন করে আসল ওয়েবসাইটের URL টাইপ করলেও ব্যবহারকারীকে ভুয়া (fake) ওয়েবসাইটে redirect করা হয়।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> **Phishing**-এ ইউজার ভুয়া লিংকে ক্লিক করে; **Pharming**-এ সঠিক URL লিখলেও DNS/hosts হাইজ্যাক হয়ে ভুয়া সাইটে নিয়ে যায়।
 
 <span style="color: #1D4ED8;">**66. Which is not a type of DNS attack?**</span> *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
 (a) Cache Poisoning Attack | (b) Denial of service Attack | (c) DNS spoofing | (d) CSRF Attack  
@@ -389,7 +399,8 @@
 <span style="color: #1D4ED8;">**75. Which attack tries common passwords against many different accounts?**</span> *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
 (a) SQL injection | (b) Password spraying | (c) XSS | (d) Replay attack  
 <span style="color: #15803D;">**Answer: (b) Password spraying**</span>  
-**ব্যাখ্যা:** Account lockout এড়াতে হাতেগোনা কয়েকটি common password অনেকগুলো ভিন্ন ভিন্ন অ্যাকাউন্টে চেষ্টা করাকে **Password spraying** বলে।
+**ব্যাখ্যা:** Account lockout এড়াতে হাতেগোনা কয়েকটি common password অনেকগুলো ভিন্ন ভিন্ন অ্যাকাউন্টে চেষ্টা করাকে **Password spraying** বলে।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> **Credential stuffing** = এক সাইটের leaked password অন্য সাইটে চেষ্টা করা; **Password spraying** = কয়েকটি common password অনেক অ্যাকাউন্টে চেষ্টা করা।
 
 <span style="color: #1D4ED8;">**76. Which technique is commonly used to protect stored passwords against offline guessing attacks?**</span> *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
 (a) Store passwords in plaintext | (b) Use reversible encryption alone | (c) Use a unique salt and a password-hashing | (d) None  
@@ -409,7 +420,7 @@
 <span style="color: #1D4ED8;">**79. User passwords in Linux are stored as**</span> *[16. SO (IT) - September’2021]*  
 (a) Direct text data | (b) Encrypted using some sort of hashing function | (c) Encrypted using monoalphabetic cipher | (d) Encrypted using a homophonic substitution cipher  
 <span style="color: #15803D;">**Answer: (a) Direct text data**</span>  
-**ব্যাখ্যা:** মূল প্রশ্নব্যাংকে উত্তর (a) ছাপা হয়েছে, তবে সঠিকভাবে Linux-এ (`/etc/shadow` ফাইলে) user password **(b) Salted hashing function** (যেমন SHA-512/yescrypt) ব্যবহার করে সংরক্ষণ করা হয়, plain text-এ নয়।
+<span style="color: #DC2626;">**Warning (Printed Key Error):**</span> মূল প্রশ্নব্যাংকে উত্তর (a) ছাপা হয়েছে, তবে সঠিকভাবে Linux-এ (`/etc/shadow` ফাইলে) user password **(b) Salted hashing function** (যেমন SHA-512/yescrypt) ব্যবহার করে সংরক্ষণ করা হয়, plain text-এ নয়।
 
 <span style="color: #1D4ED8;">**80. Software that downloaded from internet and installed, which is malicious, is called -**</span> *[12. BCC-AP - 2023]*  
 (No options in source)  
@@ -439,7 +450,8 @@
 <span style="color: #1D4ED8;">**85. In computer systems, what is Trojan Horse"?**</span> *[19. Officer (IT) - 2020]*  
 (a) Virus | (b) Malware | (c) Worm | (d) Spyware  
 <span style="color: #15803D;">**Answer: (b) Malware**</span>  
-**ব্যাখ্যা:** **Trojan Horse** একটি **Malware**, যা দরকারি সফটওয়্যারের ছদ্মবেশে এসে ক্ষতি করে (এটি Virus বা Worm-এর মতো নিজে নিজে ছড়ায় না)।
+**ব্যাখ্যা:** **Trojan Horse** একটি **Malware**, যা দরকারি সফটওয়্যারের ছদ্মবেশে এসে ক্ষতি করে।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> **Virus** = host file + user action লাগে; **Worm** = নিজে নিজে network দিয়ে ছড়ায়; **Trojan** = ছদ্মবেশী malware, **self-replicate করে না**।
 
 <span style="color: #1D4ED8;">**86. Trojan can be introduced through?**</span> *[28. Combined Bank — Assistant Maintenance Engineer MCQ Test - 30-11-2018 (Exam Taker : AUST)]*  
 (a) Internet browsing | (b) Database accessing | (c) emails | (d) troubleshooting  
@@ -498,7 +510,8 @@
 <span style="color: #1D4ED8;">**96. Which attack tricks a browser into sending an authenticated request?**</span> *[2. ANE/ANSE-25109 (BSCS)-16.10.2026]*  
 (a) XSS | (b) CSRF | (c) DDoS | (d) Brute force  
 <span style="color: #15803D;">**Answer: (b) CSRF**</span>  
-**ব্যাখ্যা:** **CSRF (Cross-Site Request Forgery)**-তে logged-in ইউজারের ব্রাউজার ব্যবহার করে তার অজান্তেই (stored cookies সহ) ভুয়া authenticated request পাঠানো হয়। এটি ঠেকাতে **CSRF token** ও `SameSite` cookie ব্যবহৃত হয়।
+**ব্যাখ্যা:** **CSRF (Cross-Site Request Forgery)**-তে logged-in ইউজারের ব্রাউজার ব্যবহার করে তার অজান্তেই (stored cookies সহ) ভুয়া authenticated request পাঠানো হয়। এটি ঠেকাতে **CSRF token** ও `SameSite` cookie ব্যবহৃত হয়।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> **XSS** = ভিক্টিমের ব্রাউজারে malicious script চালায়; **CSRF** = ইউজারের active login/session ব্যবহার করে ভুয়া request পাঠায়; **SQLi** = database-এ আক্রমণ করে।
 
 <span style="color: #1D4ED8;">**97. Which one is the part of software vulnerability?**</span> *[19. Officer (IT) - 2020]*  
 (a) Lack of users knowledge | (b) Hidden bugs | (c) Radiation of Transmission line | (d) Passing internal information by employees  
@@ -542,7 +555,8 @@
 <span style="color: #1D4ED8;">**104. Which of the following is an Administrative Control?**</span> *[8. Officer IT-2026]*  
 (a) Security Guards | (b) User Training Program | (c) Smart Cards | (d) Encryption  
 <span style="color: #15803D;">**Answer: (b) User Training Program**</span>  
-**ব্যাখ্যা:** নিরাপত্তা নিয়ন্ত্রণ ৩ প্রকার: **Administrative** (নীতিমালা ও **User Training Program**), **Physical** (Security Guards, CCTV), এবং **Technical/Logical** (Encryption, Smart Cards, Firewall)।
+**ব্যাখ্যা:** নিরাপত্তা নিয়ন্ত্রণ ৩ প্রকার: **Administrative** (নীতিমালা ও **User Training Program**), **Physical** (Security Guards, CCTV), এবং **Technical/Logical** (Encryption, Smart Cards, Firewall)।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> Security Guards = **Physical** control; Smart Cards/Encryption = **Technical** control; Training/Policy = **Administrative** control।
 
 <span style="color: #1D4ED8;">**105. Which of the following is an example of a fail-safe concept for improving the security and reliability of an information system?**</span> *[9. Senior Officer IT - Octber’2025]*  
 (a) Even when the user performs an incorrect operation, a problem does not occur in the system. | (b) Even when there is a partial system fault, the required functions of the overall system are maintained. | (c) When a device configuring the system fails, damage can be minimized by enabling the system to stop safely. | (d) When a system failure occurs, processing is continued by switching to a standby system.  
@@ -562,9 +576,112 @@
 <span style="color: #1D4ED8;">**108. ____ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.**</span> *[21. AE(IT)- Sonali, Janata & RAKUB- 2020]*  
 (a) Cryptography Proper | (b) Overt Writing | (c) Steganography | (d) Coding  
 <span style="color: #15803D;">**Answer: (c) Steganography**</span>  
-**ব্যাখ্যা:** **Steganography** হলো কোনো সাধারণ ছবি, অডিও বা ফাইলের ভেতরে গোপন তথ্য লুকিয়ে রাখার কৌশল (যাতে কেউ বুঝতে না পারে যে ভেতরে গোপন ডেটা আছে)। অন্যদিকে **Cryptography**-তে ডেটার রূপ বদলে (encrypt) পড়া অযোগ্য করা হয়।
+**ব্যাখ্যা:** **Steganography** হলো কোনো সাধারণ ছবি, অডিও বা ফাইলের ভেতরে গোপন তথ্য লুকিয়ে রাখার কৌশল (যাতে কেউ বুঝতে না পারে যে ভেতরে গোপন ডেটা আছে)। অন্যদিকে **Cryptography**-তে ডেটার রূপ বদলে (encrypt) পড়া অযোগ্য করা হয়।  
+<span style="color: #DC2626;">**MCQ Trap:**</span> **Cryptography** = ডেটাকে unreadable করা; **Steganography** = ডেটার অস্তিত্বই লুকিয়ে রাখা।
 
 <span style="color: #1D4ED8;">**109. ____ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.**</span> *[24. Officer(IT)- Sonali & Janata - 2020]*  
 (a) Cryptography Proper | (b) Overt Writing | (c) Steganography | (d) Coding  
 <span style="color: #15803D;">**Answer: (c) Steganography**</span>  
 **ব্যাখ্যা:** সাধারণ ফাইলের আড়ালে গোপন তথ্য লুকিয়ে রাখার পদ্ধতিকে **Steganography** বলে।
+
+
+---
+
+## Quick Exam Revision Summary (একনজরে সব Terminology & Real Scenarios)
+*(Based on `securityFinal.pdf` — Learning Path, Part 1–5 & Part 6 Quick Revision)*
+
+---
+
+### 1. Fundamentals, Access Control & CIA Triad
+| Term | Concept & Key Fact | Real-Life Example / Scenario |
+| :--- | :--- | :--- |
+| <span style="color: #1D4ED8;">**CIA Triad**</span> | **C** = Confidentiality, **I** = Integrity, **A** = Availability | ব্যাংকের গ্রাহকের ব্যালেন্স গোপন রাখা (**C**), টাকা ট্রান্সফারে হিসাব বদলে না যাওয়া (**I**), এবং ২৪/৭ ATM/Mobile Banking সচল থাকা (**A**)। |
+| <span style="color: #1D4ED8;">**Authentication vs Authorization**</span> | আগে **Authentication** (তুমি কে?), পরে **Authorization** (কী করতে পারবে?)। | ATM-এ PIN/OTP দিয়ে লগইন করা **Authentication**; এরপর শুধু নিজের অ্যাকাউন্ট থেকে টাকা তুলতে পারা (অন্যের নয়) **Authorization** (Admin পেজে Viewer ঢুকতে গেলে `HTTP 403` পায়)। |
+| <span style="color: #1D4ED8;">**3 Auth Factors & MFA**</span> | Know (Password/PIN), Have (Card/Phone OTP), Are (Fingerprint/Face) | অনলাইন ব্যাংকিংয়ে Password + SMS OTP দেওয়া **2FA/MFA**। (শুধু ২টি password দিলে 2FA হয় না)। |
+| <span style="color: #1D4ED8;">**Non-Repudiation**</span> | প্রেরক কাজ বা বার্তা পাঠানোর কথা পরে অস্বীকার করতে পারবে না। | ই-টেন্ডার বা ব্যাংক চেক/ডকুমেন্টে **Digital Signature** দিলে প্রেরক পরে বলতে পারবে না *"আমি এটি পাঠাইনি"*। |
+| <span style="color: #1D4ED8;">**Access Control (DAC/MAC/RBAC/ABAC)**</span> | **DAC** (মালিক অনুমতি দেয়), **MAC** (Security label, সামরিক), **RBAC** (Role অনুযায়ী), **ABAC** (Attribute যেমন সময়/স্থান)। | অফিসে "Account Manager" Role-কে `SELECT/CREATE` অনুমতি দেওয়া **RBAC**; আর শুধু অফিস সময়ে (৯–৫টা) লগইন করতে দেওয়া **ABAC**। |
+| <span style="color: #1D4ED8;">**Least Privilege**</span> | কাজের জন্য যতটুকু ন্যূনতম permission দরকার, শুধু ততটুকুই দেওয়া। | ব্যাংকের Teller-কে গ্রাহকের তথ্য দেখার অধিকার দেওয়া, কিন্তু সিস্টেমের Database delete করার অধিকার না দেওয়া। |
+
+---
+
+### 2. Numbers, Bit Sizes & Ports to Remember
+| Topic | Value / Port |
+| :--- | :--- |
+| <span style="color: #1D4ED8;">**AES** (block / key)</span> | **128 bit** block / **128, 192, 256 bit** key (বর্তমান নিরাপদ standard) |
+| <span style="color: #1D4ED8;">**DES / 3DES**</span> | DES: **56 bit** key, 64 bit block (দুর্বল/ভাঙা); 3DES: **168 bit** (effective **112 bit**) |
+| <span style="color: #1D4ED8;">**MD5 / SHA-1 / SHA-256 / SHA-512**</span> | **128** (broken) / **160** (weak) / **256** (safe) / **512 bit** (safe) |
+| <span style="color: #1D4ED8;">**HTTP / HTTPS**</span> | **80** / **443** (HTTPS = HTTP + TLS) |
+| <span style="color: #1D4ED8;">**SSH / Telnet**</span> | **22** (Encrypted CLI) / **23** (Plain-text, অনিরাপদ) |
+| <span style="color: #1D4ED8;">**FTP / SMTP / DNS**</span> | **21** (control, 20 data) / **25** (Email send) / **53** (TCP & UDP) |
+
+---
+
+### 3. Cryptography: Symmetric, Asymmetric, Hash & PKI
+| Term | Key Rule | Real-Life Example / Scenario |
+| :--- | :--- | :--- |
+| <span style="color: #1D4ED8;">**Symmetric Encryption**</span> | ১টি shared key; **Fast**; বড় ডেটার জন্য। (AES, DES, 3DES) | পেনড্রাইভ বা ব্যাংক সার্ভারের বিশাল ডেটাবেস **AES-256** দিয়ে encrypt করে রাখা। |
+| <span style="color: #1D4ED8;">**Asymmetric Encryption**</span> | ২টি key (**Public + Private**); **Slow**; Key exchange ও Signature-এ। (RSA, ECC, Diffie-Hellman) | ফাহিম প্রমিকে গোপন মেসেজ পাঠাতে প্রমির **Public Key** দিয়ে lock করে, শুধু প্রমির **Private Key** দিয়ে তা খোলে। |
+| <span style="color: #1D4ED8;">**Hash Function**</span> | One-way, fixed-length digest, no key; **Integrity** যাচাই। | সফটওয়্যার ডাউনলোডের পর **SHA-256** checksum মিলিয়ে দেখা যে ফাইলটি পথে পরিবর্তন বা corrupt হয়নি। |
+| <span style="color: #1D4ED8;">**Digital Signature**</span> | **Sender's Private Key** দিয়ে Sign, **Public Key** দিয়ে Verify। দেয়: Authenticity + Integrity + Non-repudiation (Confidentiality নয়)। | বাংলাদেশ ব্যাংক কোনো সার্কুলার PDF-এ নিজের Private Key দিয়ে sign করলে সবাই ব্যাংকের Public Key দিয়ে নিশ্চিত হতে পারে যে এটি আসল ও অপরিবর্তিত। |
+| <span style="color: #1D4ED8;">**CA & PKI**</span> | **CA (Certificate Authority)** X.509 **Digital Certificate** ইস্যু করে (Public key-কে মালিকের পরিচয়ের সাথে যুক্ত করে)। | ব্রাউজারে ব্যাংকের ওয়েবসাইটে তালা (Padlock 🔒) দেখা যায় কারণ তার SSL/TLS certificate একটি trusted CA দ্বারা signed। |
+| <span style="color: #1D4ED8;">**Diffie-Hellman**</span> | অনিরাপদ নেটওয়ার্কে shared secret key তৈরির **Key Exchange** প্রোটোকল ($K = G^{xy} \bmod N$), encryption নয়। | HTTPS/VPN শুরু করার সময় দুই পক্ষ প্রকাশ্যে কিছু সংখ্যা বিনিময় করে গোপন shared session key তৈরি করে। |
+| <span style="color: #1D4ED8;">**Steganography**</span> | সাধারণ ফাইল/ছবির ভেতরে গোপন তথ্য লুকিয়ে রাখা। | একটি সাধারণ `.jpg` ছবির ভেতরে গোপন টেক্সট লুকিয়ে পাঠানো যাতে কেউ সন্দেহই না করে (Cryptography-তে ডেটা unreadable করা হয়)। |
+
+---
+
+### 4. Network Security & Protection Tools
+| Tool / Protocol | Main Function | Real-Life Example / Scenario |
+| :--- | :--- | :--- |
+| <span style="color: #1D4ED8;">**Firewall (Packet / Stateful / Proxy / NGFW)**</span> | নেটওয়ার্ক ট্রাফিক filter করে (Packet filter = header; Stateful = connection state; NGFW = DPI + IPS)। | অফিসের নেটওয়ার্কে বাইরের অপ্রয়োজনীয় পোর্ট (যেমন Telnet 23) বন্ধ করে দেওয়া; Cisco Extended ACL (`100–199`) দিয়ে HTTP পোর্ট 80 ব্লক করা। |
+| <span style="color: #1D4ED8;">**WAF**</span> | Web Application-কে HTTP/HTTPS আক্রমণ থেকে বাঁচায়। | ই-কমার্স বা ব্যাংকিং পোর্টালে আসা **SQL Injection** বা **XSS** পেলোড সার্ভারে পৌঁছানোর আগেই ব্লক করা। |
+| <span style="color: #1D4ED8;">**IDS vs IPS**</span> | **IDS** = Detect & Alert (Passive); **IPS** = Detect & Block (Active/Inline)। | **IDS** সিসিটিভি ক্যামেরার মতো—চোর দেখলে অ্যালার্ম দেয়; **IPS** নিরাপত্তারক্ষীর মতো—অ্যালার্ম দেয় এবং দরজা আটকে চোরকে ঢুকতে দেয় না। |
+| <span style="color: #1D4ED8;">**VPN**</span> | Public ইন্টারনেটের ওপর Encrypted tunnel তৈরি করে (PPTP দুর্বল; OpenVPN/IKEv2/WireGuard/IPsec শক্তিশালী)। | বাসায় বসে ব্যাংকের কর্মকর্তা **VPN** কানেক্ট করে নিরাপদে অফিসের internal core-banking সার্ভারে কাজ করা। |
+| <span style="color: #1D4ED8;">**Proxy (Forward vs Reverse)**</span> | **Forward** = client-এর হয়ে কাজ করে (IP লুকায়/web filter); **Reverse** = server-এর সামনে থেকে load balance ও সুরক্ষা দেয়। | অফিসে ফেসবুক/ইউটিউব ব্লক করতে **Forward Proxy**; আর বড় ওয়েবসাইটে হাজারো রিকোয়েস্ট ভাগ করে সার্ভার বাঁচাতে **Reverse Proxy** (যেমন Nginx)। |
+| <span style="color: #1D4ED8;">**DMZ**</span> | Public-facing server (Web/Email) রাখার জন্য ইন্টারনেট ও Internal LAN-এর মাঝের বাফার জোন। | ওয়েব সার্ভার হ্যাক হলেও যেন হ্যাকার সরাসরি ব্যাংকের অভ্যন্তরীণ ডেটাবেস (Internal LAN)-এ ঢুকতে না পারে। |
+| <span style="color: #1D4ED8;">**IPsec & Wi-Fi**</span> | **IPsec** = Network Layer (Layer 3: AH = no encryption, ESP = encryption); **Wi-Fi** = WEP < WPA < **WPA2 (AES-CCMP)** < WPA3। | অফিসের দুটি ব্রাঞ্চের মধ্যে Site-to-Site VPN-এ **IPsec ESP** ব্যবহার; আর নিরাপদ Wi-Fi রাউটারে **WPA2/WPA3** সেট করা। |
+
+---
+
+### 5. Network, Human, Password, Malware & Web Attacks (Attack → Defense)
+| Attack | How it Works / Real-Life Scenario | Main Defense |
+| :--- | :--- | :--- |
+| <span style="color: #1D4ED8;">**DoS / DDoS**</span> | **DoS** = ১টি উৎস থেকে traffic flood; **DDoS** = অনেক উৎস (Botnet/Zombies) থেকে flood করে সার্ভার ডাউন করা। | Rate limiting, CDN, Traffic scrubbing, Load balancing |
+| <span style="color: #1D4ED8;">**MITM & Sniffing**</span> | **MITM** = মাঝখানে বসে ডেটা পড়া/বদলানো (যেমন পাবলিক ফ্রি Wi-Fi); **Sniffing** = Wireshark দিয়ে প্যাকেট ক্যাপচার (Passive attack)। | **HTTPS/TLS**, **VPN**, Switches |
+| <span style="color: #1D4ED8;">**IP / ARP / DNS Spoofing & Pharming**</span> | **IP Spoofing** = ভুয়া source IP; **ARP Spoofing** = LAN-এ ভুয়া MAC-IP লিংক; **DNS Poisoning / Pharming** = সঠিক URL দিলেও ভুয়া সাইটে নিয়ে যাওয়া। | Ingress filtering, Static ARP/DAI, **DNSSEC** |
+| <span style="color: #1D4ED8;">**Replay Attack**</span> | পুরনো valid login/payment মেসেজ রেকর্ড করে আবার পাঠানো। | **Nonce, Timestamp, OTP** |
+| <span style="color: #1D4ED8;">**Phishing / Spear / Whaling / Vishing / Smishing**</span> | ভুয়া ইমেইল (Phishing), নির্দিষ্ট ব্যক্তি (Spear), শীর্ষ কর্মকর্তা (Whaling), ফোন কল (Vishing), SMS (Smishing)। | Awareness training, MFA, লিংক যাচাই |
+| <span style="color: #1D4ED8;">**Social Engineering**</span> | মানুষকে প্রতারণা করা (Pretexting = গল্প সাজানো, Baiting = USB ফেলে রাখা, Tailgating = পেছন পেছন ঢোকা)। | **Employee Security Awareness Training** |
+| <span style="color: #1D4ED8;">**Brute Force / Dictionary / Credential Stuffing / Password Spraying**</span> | সব combination (Brute), Wordlist (Dictionary), Leaked password অন্য সাইটে (Credential Stuffing), কয়েকটি common password অনেক অ্যাকাউন্টে (Spraying)। | **Salted Hash** (Rainbow table আটকায়), Account lockout, MFA |
+| <span style="color: #1D4ED8;">**Virus vs Worm vs Trojan**</span> | **Virus** = host file + user click লাগে (Stealth virus মেমোরিতে লুকায়); **Worm** = নিজেই network-এ ছড়ায় (WannaCry); **Trojan** = ফ্রি গেম/সফটওয়্যারের ছদ্মবেশে আসে (নিজে ছড়ায় না)। | Antivirus, Patching, Trusted source |
+| <span style="color: #1D4ED8;">**Ransomware / Spyware / Rootkit / Backdoor**</span> | **Ransomware** = ফাইল encrypt করে মুক্তিপণ চায়; **Spyware/Keylogger** = গোপনে তথ্য/কীস্ট্রোক চুরি; **Rootkit** = root access + চিহ্ন লুকায়; **Backdoor** = পরে গোপনে ঢোকার পথ। | **Offline Backup** (Ransomware-এর সেরা সমাধান), Patching, MFA |
+| <span style="color: #1D4ED8;">**SQL Injection (SQLi)**</span> | ইনপুটে `' OR '1'='1` দিয়ে database query হ্যাক করা। (টুল: **Metasploit**) | **Parameterized Queries / Prepared Statements**, Input validation |
+| <span style="color: #1D4ED8;">**XSS (Cross-Site Scripting)**</span> | ওয়েব পেজে ক্ষতিকর JavaScript ঢুকিয়ে ভিক্টিমের **browser**-এ চালিয়ে cookie চুরি (Stored, Reflected, DOM)। | **Output encoding, CSP, HttpOnly cookie** |
+| <span style="color: #1D4ED8;">**CSRF (Cross-Site Request Forgery)**</span> | ভিক্টিমের active login cookie ব্যবহার করে তার অজান্তে ব্যাংক ট্রান্সফার বা পাসওয়ার্ড পরিবর্তনের ভুয়া request পাঠানো। | **CSRF Token, SameSite cookie** |
+| <span style="color: #1D4ED8;">**SSRF / XXE / Directory Traversal / Clickjacking / IDOR**</span> | **SSRF** = সার্ভারকে দিয়ে internal URL-এ রিকোয়েস্ট করানো; **XXE** = XML parser অপব্যবহার; **Directory Traversal** = `../../etc/passwd` দেখা; **Clickjacking** = লুকানো iframe-এ ক্লিক করানো; **IDOR** = `id=101` বদলে `102` করে অন্যের ডেটা দেখা। | URL allowlist (SSRF), Disable external entities (XXE), Path validation, `X-Frame-Options` (Clickjacking), Server-side auth check (IDOR) |
+
+---
+
+### 6. Incident Response, Controls & Reliability
+- **Incident Response (5 Steps):** Preparation → Detection → Containment (ছড়ানো আটকানো) → **Eradication** (Malware নির্মূল করা) → Recovery। *(২০১৬ বাংলাদেশ ব্যাংক সাইবার হ্যাকিংয়ে Incident Response করেছিল **World Informatix Cyber Security**)*।
+- **Security Controls:** **Administrative** (Policy, User Training Program) | **Physical** (Fingerprint access, CCTV, Security Guards) | **Technical/Logical** (Firewall, Encryption, Smart Cards)।
+- **System Reliability:** **Fail-safe** (ত্রুটি হলে নিরাপদে বন্ধ হওয়া) | **Fail-soft** (আংশিক ত্রুটিতেও জরুরি কাজ চলা) | **Fail-over** (তাৎক্ষণিক standby সিস্টেমে switch হওয়া)।
+- **Ethical / White Hat Hacker:** অনুমোদন নিয়ে সিস্টেমের bug/vulnerability খুঁজে ঠিক করতে সাহায্য করেন।
+- **Cloud Security:** Cloud-based provisioning-এর সবচেয়ে বড় হুমকি = **Security**।
+
+---
+
+### 7. Easy Memory Tips (শেষ মুহূর্তের Red-Flag Reminder)
+- **CIA** = Confidentiality (Encryption), Integrity (Hash), Availability (Backup/DoS)।
+- **Sign** = Sender's Private Key; 
+- **Verify** = Sender's Public Key। 
+- **Encrypt secret** = Receiver's Public Key।
+- **IDS** = Alerts only; 
+- **IPS** = Alerts + Blocks।
+- **SQLi** = Attacks Database (Fix: Prepared statements); 
+- **XSS** = Attacks User's Browser (Fix: Output encoding/CSP); 
+- **CSRF** = Forged request with active session (Fix: CSRF token)।
+- **Virus** = Host + User action; 
+- **Worm** = Self-spreading; 
+- **Trojan** = Disguise, no self-spreading।
+- **Hash** = One-way, Integrity (MD5=128, SHA-1=160, SHA-256=256 bit)। 
+- **Bug** ≠ Malware।

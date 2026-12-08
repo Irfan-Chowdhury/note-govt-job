@@ -2,6 +2,208 @@
   <h1>Previous Questions Analysis</h1>
 </div>
 
+## **0\. AME (Combined Bank - 27.11.2026)**
+
+**1. Which concept refers to the ability to move applications between cloud environments with minimal modification?** (a) Scalability | (b) Availability | (c) Portability | (d) Observability **Answer:** c
+
+**2. Which of the following is an example of Software as a Service (SaaS)?** (a) Amazon EC2 | (b) Azure Virtual Machines | (c) Microsoft 365 | (d) Physical server hosting **Answer:** c
+
+**3. What is the primary purpose of Kubernetes?** (a) Database normalization | (b) Source code compilation | (c) Container orchestration | (d) Network encryption **Answer:** c
+
+**4. Which technique distributes database data across multiple nodes?** (a) Normalization | (b) Caching | (c) Sharding | (d) Indexing **Answer:** c
+
+**5. Which mechanism determines what an authenticated user is allowed to do?** (a) Authentication | (b) Authorization | (c) Accounting | (d) Auditing **Answer:** b
+
+**6. Which architecture allows application components to scale independently?** (a) Monolithic architecture | (b) Two-tier architecture | (c) Microservices architecture | (d) Multi-tier architecture **Answer:** c
+
+**7. A bank wants to migrate an existing application with minimal code changes. Which migration strategy is most appropriate?** (a) Refactoring | (b) Rebuilding | (c) Rehosting | (d) Replacing **Answer:** c
+
+**8. Which technique helps prevent starvation in priority scheduling?** (a) Thrashing | (b) Spooling | (c) Aging | (d) Swapping **Answer:** c
+
+**9. Which condition is necessary for deadlock?** (a) Preemption | (b) Resource sharing | (c) Circular wait | (d) CPU utilization **Answer:** c
+
+**10. Which memory allocation strategy selects the smallest free block that fits a request?** (a) First Fit | (b) Worst Fit | (c) Best Fit | (d) Next Fit **Answer:** c
+
+**11. Which component regulates the voltage supplied to computer components?** (a) RAM | (b) SMPS | (c) CMOS battery | (d) Heat sink **Answer:** b
+
+**12. What is the primary function of POST (Power-On Self-Test)?** (a) Load the operating system | (b) Check hardware components during startup | (c) Format the hard disk | (d) Update BIOS **Answer:** b
+
+**13. Which component maintains the system clock and BIOS/UEFI settings when a computer is powered off?** (a) RAM | (b) CMOS battery | (c) CPU cache | (d) GPU **Answer:** b
+
+**14. A computer frequently restarts under heavy processing loads. Which hardware issue should be investigated first?** (a) Faulty mouse | (b) Overheating or insufficient power supply | (c) Incorrect screen resolution | (d) Corrupted browser cache **Answer:** b
+
+**15. Which motherboard component manages communication between the CPU, RAM, storage, and other hardware?** (a) Chipset | (b) CMOS battery | (c) Heat sink | (d) Power connector **Answer:** a
+
+**16. Which technology allows a processor to execute multiple threads simultaneously within one physical core?** (a) RAID | (b) Hyper-Threading | (c) Virtual memory | (d) Overclocking **Answer:** b
+
+**17. Which RAID level provides fault tolerance through disk mirroring without parity?** (a) RAID 0 | (b) RAID 1 | (c) RAID 5 | (d) RAID 10 **Answer:** b
+
+**18. How many pins does a standard desktop DDR4 DIMM module have?** (a) 184 pins | (b) 240 pins | (c) 260 pins | (d) 288 pins **Answer:** d
+
+**19. When testing an ATX power supply, what is the standard DC voltage on the yellow wire?** (a) +3.3 V | (b) +5 V | (c) +12 V | (d) −12 V **Answer:** c
+
+**20. A laser printer produces pages where toner smears when touched. Which component has likely failed?** (a) Drum unit | (b) Fuser assembly | (c) Pickup roller | (d) Toner cartridge wiper blade **Answer:** b
+
+**21. What does DPI stand for in scanner or printer resolution?** (a) Data Per Inch | (b) Dots Per Inch | (c) Digital Pixel Index | (d) Density Per Image **Answer:** b
+
+**22. Which OSI layer is responsible for logical addressing and routing?** (a) Data Link layer | (b) Network layer | (c) Transport layer | (d) Session layer **Answer:** b
+
+**23. What is the default port number of HTTPS?** (a) 22 | (b) 80 | (c) 443 | (d) 25 **Answer:** c
+
+**24. Which protocol automatically assigns IP addresses to network devices?** (a) DNS | (b) DHCP | (c) SMTP | (d) FTP **Answer:** b
+
+**25. How many usable host addresses are available in a conventional IPv4 /27 subnet?** (a) 14 | (b) 30 | (c) 32 | (d) 62 **Answer:** b
+
+**26. Which command is commonly used to test network connectivity between two hosts?** (a) format | (b) ping | (c) chkdsk | (d) netstat **Answer:** b
+
+**27. Which protocol translates domain names into IP addresses?** (a) FTP | (b) DNS | (c) SNMP | (d) SSH **Answer:** b
+
+**28. Which protocol is commonly used to securely access and manage a remote Linux server?** (a) Telnet | (b) FTP | (c) SSH | (d) HTTP **Answer:** c
+
+**29. Which IPv4 address belongs to a private IP address range?** (a) 8.8.8.8 | (b) 172.20.10.5 | (c) 203.0.113.10 | (d) 1.1.1.1 **Answer:** b
+
+**30. Which small-form-factor fiber connector is commonly used in SFP/SFP+ transceivers?** (a) ST | (b) SC | (c) LC | (d) BNC **Answer:** c
+
+**31. Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** (a) PPTP | (b) WireGuard | (c) Telnet | (d) FTP **Answer:** b
+
+**32. Which Windows command displays the current IP configuration?** (a) net user | (b) ipconfig | (c) diskpart | (d) ping **Answer:** b
+
+**33. Which Linux command displays running processes in real time?** (a) mkdir | (b) top | (c) pwd | (d) chmod **Answer:** b
+
+**34. Which Linux command modifies file permissions?** (a) chown | (b) chmod | (c) passwd | (d) grep **Answer:** b
+
+**35. Which Linux command displays free and used disk space on mounted filesystems in human-readable format?** (a) df -h | (b) du -p | (c) ls -l | (d) free -m **Answer:** a
+
+**36. Which Windows Server feature manages users and computers through centralized policies?** (a) Group Policy | (b) Disk Cleanup | (c) Windows Defender | (d) Task Scheduler **Answer:** a
+
+**37. Which log file commonly stores authentication-related events on Debian-based Linux systems?** (a) /etc/passwd | (b) /var/log/auth.log | (c) /etc/hostname | (d) /boot/grub/grub.cfg **Answer:** b
+
+**38. Which Windows command scans and repairs corrupted system files using cached copies?** (a) chkdsk /f | (b) sfc /scannow | (c) ipconfig /flushdns | (d) diskpart **Answer:** b
+
+**39. Which Windows startup mode loads the operating system with minimal drivers and services for troubleshooting?** (a) Hibernate Mode | (b) Safe Mode | (c) Sleep Mode | (d) Audit Mode **Answer:** b
+
+**40. Where are system and kernel log files primarily stored in Linux?** (a) /etc/log | (b) /var/log | (c) /usr/bin/log | (d) /opt/sys **Answer:** b
+
+**41. Which Linux command can identify filesystem and block-device information for a partition?** (a) blkid | (b) whoami | (c) hostname | (d) echo **Answer:** a
+
+**42. What does the CIA Triad stand for in cybersecurity?** (a) Control, Intelligence, Authentication | (b) Confidentiality, Integrity, Availability | (c) Cryptography, Inspection, Authorization | (d) Compliance, Identity, Auditing **Answer:** b
+
+**43. Convert binary 110101 to decimal.** (a) 43 | (b) 45 | (c) 47 | (d) 53 **Answer:** d
+
+**44. Which connector is commonly used for a wired Ethernet network connection?** (a) VGA | (b) HDMI | (c) RJ-45 | (d) PS/2 **Answer:** c
+
+**45. What is the primary purpose of preventive maintenance?** (a) Increase user accounts | (b) Reduce hardware failures | (c) Increase storage usage | (d) Replace operating systems **Answer:** b
+
+**46. Which Windows command displays active network connections and listening ports?** (a) dir | (b) copy | (c) netstat | (d) cls **Answer:** c
+
+**47. Which protocol is used to retrieve email from a mail server?** (a) SMTP | (b) POP3 | (c) ARP | (d) DHCP **Answer:** b
+
+**48. Which protocol resolves an IPv4 address to a MAC address on a local network?** (a) DNS | (b) ARP | (c) DHCP | (d) Default gateway **Answer:** b
+
+**49. Which device regenerates network signals to extend a transmission distance?** (a) Router | (b) Firewall | (c) Repeater | (d) Gateway **Answer:** c
+
+**50. Which protocol is used by the ping utility to test network reachability?** (a) FTP | (b) HTTP | (c) ICMP | (d) SMTP **Answer:** c
+
+**51. Which port is used by DNS by default?** (a) 25 | (b) 80 | (c) 53 | (d) 110 **Answer:** c
+
+**52. Which SQL command removes records from a table?** (a) ALTER | (b) DROP | (c) DELETE | (d) REMOVE **Answer:** c
+
+**53. Which malware encrypts files and demands payment?** (a) Spyware | (b) Adware | (c) Ransomware | (d) Rootkit **Answer:** c
+
+**54. Which document records IT incidents and their resolutions?** (a) Purchase requisition | (b) User manual | (c) Incident register | (d) Attendance sheet **Answer:** c
+
+**55. Which memory type is commonly used in servers to detect and correct memory errors?** (a) SRAM | (b) SDRAM | (c) ECC RAM | (d) VRAM **Answer:** c
+
+**56. A computer powers on, but there is no display and POST fails. Which listed component is a likely cause?** (a) Printer | (b) Mouse | (c) RAM | (d) Speaker **Answer:** c
+
+**57. A server has four 2 TB disks configured in RAID 10. What is the approximate usable capacity?** (a) 8 TB | (b) 4 TB | (c) 6 TB | (d) 2 TB **Answer:** b
+
+**58. What is the primary advantage of hot-swappable server drives?** (a) Increased CPU speed | (b) Drive replacement without shutting down | (c) Automatic encryption | (d) Reduced RAM usage **Answer:** b
+
+**59. What does SMART primarily monitor in storage devices?** (a) Network speed | (b) CPU utilization | (c) Storage health indicators | (d) RAM capacity **Answer:** c
+
+**60. Which bus is primarily used to connect high-speed expansion devices such as GPUs?** (a) SATA | (b) USB | (c) PCIe | (d) IDE **Answer:** c
+
+**61. Which protocol is commonly used to synchronize network device clocks?** (a) SMTP | (b) LDAP | (c) NTP | (d) TFTP **Answer:** c
+
+**62. Which protocol is commonly used for secure site-to-site VPN connectivity?** (a) DHCP | (b) HTTP | (c) IPsec | (d) ARP **Answer:** c
+
+**63. Which protocol provides directory access and is commonly used with centralized authentication services?** (a) DHCP | (b) DNS | (c) LDAP | (d) SMTP **Answer:** c
+
+**64. Which mechanism protects against repeated password guessing?** (a) Disable logging | (b) Use shared accounts | (c) Account lockout policy | (d) Disable MFA **Answer:** c
+
+**65. Which disaster recovery site is ready to operate with minimal delay?** (a) Cold site | (b) Empty site | (c) Hot site | (d) Storage-only site **Answer:** c
+
+**66. What permissions does chmod 640 assign?** (a) Owner rwx, group r, others none | (b) Owner rw, group r, others none | (c) Owner r, group rw, others r | (d) Owner rwx, group rw, others rw **Answer:** b
+
+**67. Which technique protects password hashes against rainbow-table attacks?** (a) Plain-text storage | (b) Reversible encryption | (c) Salted hashing | (d) Base64 encoding **Answer:** c
+
+**68. Which data format is commonly used in REST API communication?** (a) CSV | (b) XML | (c) JSON | (d) BSON **Answer:** c
+
+**69. Which technology delivers content and applications through geographically distributed servers?** (a) DHCP | (b) VLAN | (c) CDN | (d) RAID **Answer:** c
+
+**70. Which maintenance activity is appropriate when a bank must comply with a new regulatory requirement?** (a) Corrective | (b) Adaptive | (c) Perfective | (d) Preventive **Answer:** b
+
+**71. Which algorithm explores a graph level by level?** (a) DFS | (b) BFS | (c) Greedy search | (d) Backtracking **Answer:** b
+
+**72. Which metric is the harmonic mean of precision and recall?** (a) ROC | (b) AUC | (c) F1-score | (d) MSE **Answer:** c
+
+**73. Which model architecture is the foundation of modern large language models?** (a) Decision Tree | (b) CNN | (c) Transformer | (d) K-means **Answer:** c
+
+**74. Which decoding parameter generally controls the randomness of LLM output?** (a) Epoch | (b) Batch size | (c) Temperature | (d) Learning rate **Answer:** c
+
+**75. What is a major security risk when using LLMs with external tools?** (a) Data normalization | (b) Model quantization | (c) Prompt injection | (d) Tokenization **Answer:** c
+
+**76. Of 60 employees, 38 speak English, 30 speak Arabic, and 8 speak neither. How many speak both?** (a) 16 | (b) 8 | (c) 14 | (d) 22 **Answer:** a
+
+**77. The average of p, q, and r is 10. If p − q = 2 and pq = 48, what is r?** (a) 14 | (b) 16 | (c) 11 | (d) 18 **Answer:** b
+
+**78. If x − y = 5 and xy = 24, what is x + y?** (a) 7 | (b) ±11 | (c) 12 | (d) 18 **Answer:** b
+
+**79. A 20 m ladder leans against a wall and makes a 30° angle with the ground. How high up the wall does it reach?** (a) 10√3 m | (b) 10 m | (c) 15 m | (d) 20 m **Answer:** b
+
+**80. Each interior angle of a regular polygon is 135°. How many diagonals does it have?** (a) 44 | (b) 54 | (c) 20 | (d) 66 **Answer:** c
+
+**81. The inradius of an equilateral triangle is 2√3 cm. Find its area.** (a) 12√3 cm² | (b) 24√3 cm² | (c) 36√3 cm² | (d) 48√3 cm² **Answer:** c
+
+**82. If the roots of x² − px + q = 0 differ by 1, which relation is true?** (a) p² = 4q + 1 | (b) p² = 4q − 1 | (c) q² = 4p + 1 | (d) p² = 4q **Answer:** a
+
+**83. A population of 20,000 grows by 10% in year 1, decreases by 10% in year 2, and grows by 10% in year 3. What is the final population?** (a) 21,780 | (b) 22,000 | (c) 21,800 | (d) 22,220 **Answer:** a
+
+**84. Two items are each sold for Tk 990. One is sold at a 10% gain and the other at a 10% loss. What is the overall result?** (a) No gain or loss | (b) Gain of Tk 20 | (c) Loss of Tk 20 | (d) Loss of Tk 10 **Answer:** c
+
+**85. A sum at compound interest doubles in 5 years. In how many years will it become 8 times?** (a) 10 years | (b) 20 years | (c) 15 years | (d) 40 years **Answer:** c
+
+**86. The incomes of A and B are in the ratio 5:4 and their expenses are in the ratio 3:2. Each saves Tk 4,000. What is A's income?** (a) Tk 10,000 | (b) Tk 8,000 | (c) Tk 12,000 | (d) Tk 15,000 **Answer:** a
+
+**87. A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** (a) 18 days | (b) 28 days | (c) 42 days | (d) 21 days **Answer:** d
+
+**88. Two trains travel in the same direction at 72 km/h and 54 km/h. The faster train passes a person sitting in the slower train in 40 seconds. Find the length of the faster train.** (a) 200 m | (b) 150 m | (c) 180 m | (d) 250 m **Answer:** a
+
+**89. Find the greatest number that divides 148, 246, and 623 leaving remainders 4, 6, and 11 respectively.** (a) 6 | (b) 38 | (c) 18 | (d) 12 **Answer:** d
+
+**90. Assuming the intended question is: If a+b+c=10 and ab+bc+ca=31, find a²+b²+c².** (a) a²+b²+c² = 38 | (b) a²+b²+c² = 31 | (c) a+b+c = 31 | (d) abc = 10 **Answer:** a
+
+**91. Where is the Ethnic Cultural Academy at Birisiri situated?** (a) Rangamati | (b) Netrokona (Durgapur/Birisiri) | (c) Mymensingh | (d) Khulna **Answer:** b
+
+**92. From which two countries does Bangladesh import most of its soybean oil?** (a) Malaysia and Indonesia | (b) India and China | (c) Argentina and Brazil | (d) Germany and Vietnam **Answer:** c
+
+**93. Which is the deepest lake in the world?** (a) Lake Baikal | (b) Lake Tanganyika | (c) Lake Malawi | (d) Lake Huron **Answer:** a
+
+**94. Which scientist led the work on sequencing the jute genome?** (a) Dr Abul Husain | (b) Professor Maqsudul Alam | (c) Dr Jamal Nazrul Islam | (d) Siddiqullah **Answer:** b
+
+**95. Which global currency is gaining traction in cross-border trade settlements as part of de-dollarization efforts?** (a) Russian Ruble | (b) Chinese Yuan (Renminbi) | (c) Japanese Yen | (d) Swiss Franc **Answer:** b
+
+**96. Which of the following is a plainland Indigenous community in Bangladesh?** (a) Chakma | (b) Tripura | (c) Santal | (d) Marma **Answer:** c
+
+**97. Which organization formulated the European Green Deal?** (a) United Nations | (b) European Union / European Commission | (c) NATO | (d) World Bank **Answer:** b
+
+**98. The Treaty of Westphalia (1648) is often considered foundational to modern international relations. Which principle is most associated with it?** (a) Collective security | (b) Balance of power | (c) Sovereignty of states | (d) Colonial expansion **Answer:** c
+
+**99. The Teesta River water-sharing dispute between India and Bangladesh primarily concerns what?** (a) Navigation rights for cargo ships | (b) Equitable allocation of dry-season water | (c) Flood-control embankment maintenance | (d) Hydropower generation projects **Answer:** b
+
+**100. What principle did the Fifteenth Amendment (2011) to the Constitution of Bangladesh restore?** (a) Caretaker government system | (b) Secularism as a state principle | (c) Military rule in politics | (d) Parliamentary system **Answer:** b
+
 
 ## **1\. Combined Bank (AP)-31.10.2026**
 
