@@ -666,3 +666,536 @@
 | <span style="color: #1D4ED8;">**Concurrency & 2PL**</span> | **Dirty Read** = Uncommitted ডেটা পড়া; **Conflict-Serializable** $\iff$ Precedence Graph **Acyclic**; **2PL** = Growing + Shrinking phase; **Strict 2PL** = Commit পর্যন্ত সব lock ধরে রাখা। | একাউন্ট ব্যালেন্স আপডেট `COMMIT` হওয়ার আগেই অন্যজন পড়লে **Dirty Read** হয়। |
 | <span style="color: #1D4ED8;">**Indexing (B+ Tree & Bitmap)**</span> | **B+ Tree** = Leaf node-এ ডেটা/pointer থাকে (Range query দ্রুত); **B-Tree** min keys $= \lceil p/2 \rceil - 1$; **Bitmap Index** = **Low-cardinality** কলামের জন্য সেরা। | `Gender` বা `Account_Status`-এ **Bitmap Index**; `Account_No` রেঞ্জ সার্চে **B+ Tree**। |
 | <span style="color: #1D4ED8;">**Data Warehouse vs Mining**</span> | **Data Warehouse** = একাধিক উৎস থেকে ডেটা একত্র করা; **Data Mining** = প্যাটার্ন খোঁজা (Market Basket = **Association**); **Dark Data** = সংরক্ষিত কিন্তু অব্যবহৃত ডেটা। | আগে **Data Warehouse** তৈরি হয়, তারপর তার ওপর **Data Mining** চালানো হয়। |
+
+
+
+
+
+## Database Management System (DBMS) — Comprehensive Revision Guide for Bangladesh Bank AD (ICT)
+
+আপলোডকৃত ফাইলের **মোট ১২১টি বিগত পরীক্ষার প্রশ্ন** বিশ্লেষণ করে **Bangladesh Bank Assistant Director (ICT)** প্রিলিমিনারি পরীক্ষার উপযোগী একটি পূর্ণাঙ্গ, টপিক-ভিত্তিক এবং কনসেপ্ট-নির্ভর রিভিশন গাইড নিচে উপস্থাপন করা হলো।
+
+---
+
+## ১. Database Architecture, Abstraction ও Data Models (প্রশ্ন: ২৬–২৯, ৩৩–৩৪)
+
+### ১.১ মৌলিক পরিভাষা ও ডেটাবেজ প্রকারভেদ
+
+* **Metadata (মেটাডেটা):** "Data about data" বা ডেটা সম্পর্কে বর্ণনামূলক তথ্যকে Metadata বলে (যেমন: কলামের নাম, Data Type, সাইজ, Constraint)। এটি **Data Dictionary** বা System Catalog-এ সংরক্ষিত থাকে।
+
+
+* **Schema vs. Instance:**
+* **Database Schema:** ডেটাবেজের সামগ্রিক যৌক্তিক নকশা বা কাঠামো (Blueprint), যা সচরাচর পরিবর্তন হয় না।
+* **Database Instance (Snapshot):** কোনো একটি নির্দিষ্ট মুহূর্তে ডেটাবেজে সংরক্ষিত প্রকৃত ডেটার সমষ্টি।
+
+
+
+
+* **Flat-File Database:** একটিমাত্র টেবিল বা টেক্সট ফাইলে (যেমন CSV) ডেটা সংরক্ষণের পদ্ধতি। এতে রিলেশনশিপ বা জটিল ইন্ডেক্সিং থাকে না, তাই এটি কেবল **Small group situation** বা সীমিত পরিসরের ডেটার জন্য উপযোগী।
+
+
+* **Relational (RDBMS) vs. NoSQL Database:**
+
+| বৈশিষ্ট্য | Relational Database (RDBMS) | NoSQL Database |
+| --- | --- | --- |
+| **ডেটা মডেল** | Structured (Row ও Column ভিত্তিক টেবিল) | Unstructured / Semi-structured (Document, Key-Value, Graph, Column-family) |
+| **স্কিমা (Schema)** | Pre-defined ও Rigid Schema | Dynamic / Flexible Schema |
+| **প্রধান বৈশিষ্ট্য** | **ACID** Compliance নিশ্চিত করে | **BASE** (Basically Available, Soft state, Eventual consistency) অনুসরণ করে |
+| **উদাহরণ** | MySQL, Oracle, PostgreSQL, MS SQL Server | **MongoDB** (Document), Redis (Key-Value), Cassandra (Column), Neo4j (Graph)
+
+ |
+
+### ১.২ Three-Schema Architecture ও Data Independence
+
+ডেটাবেজের অভ্যন্তরীণ জটিলতা ব্যবহারকারীর কাছ থেকে আড়াল করতে (**Data Abstraction**) তিনটি স্তর ব্যবহৃত হয়:
+
+1. **Physical Level (Internal Level):** হার্ডডিস্কে ডেটা কীভাবে বাইট আকারে সংরক্ষিত আছে এবং কোন File Organization বা Index ব্যবহৃত হচ্ছে তা নির্ধারণ করে (সর্বনিম্ন স্তর)।
+2. **Logical Level (Conceptual Level):** ডেটাবেজে **কী কী ডেটা সংরক্ষিত আছে এবং তাদের মধ্যে কী সম্পর্ক (Relationships)** রয়েছে তা নির্ধারণ করে। DBA মূলত এই স্তরে কাজ করেন।
+
+
+3. **View Level (External Level):** নিরাপত্তা ও সুবিধার জন্য প্রতিটি ব্যবহারকারী গ্রুপকে ডেটাবেজের নির্দিষ্ট অংশ দেখায় (সর্বোচ্চ স্তর)।
+
+> **Data Independence (ডেটা স্বাধীনতা):** নিচের স্তরের স্কিমা পরিবর্তন করলে তার ঠিক উপরের স্তরের স্কিমা বা অ্যাপ্লিকেশন প্রোগ্রাম পরিবর্তন করার প্রয়োজন না হওয়াকে Data Independence বলে।
+> 
+> 
+> * **Physical Data Independence:** Physical schema পরিবর্তন (যেমন—SSD-তে স্থানান্তর বা নতুন B+ Tree ইন্ডেক্স যোগ) করলে Logical schema অপরিবর্তিত থাকে।
+> * **Logical Data Independence:** Logical schema পরিবর্তন (যেমন—টেবিলে নতুন কলাম যোগ) করলে External View বা অ্যাপ্লিকেশন কোড পরিবর্তন করতে হয় না (এটি অর্জন করা তুলনামূলক কঠিন)।
+> 
+> 
+
+---
+
+## ২. Relational Model, Keys ও Functional Dependency (প্রশ্ন: ১–১১, ২৩–২৫, ৩০)
+
+### ২.১ রিলেশনাল মডেলের উপাদান ও পরিভাষা
+
+* **Relation:** একটি দ্বিমাত্রিক টেবিল।
+* **Tuple:** টেবিলের প্রতিটি সারি বা **Row / Record**।
+
+
+* **Attribute:** টেবিলের প্রতিটি কলাম বা **Field / Category of Information**। *(বি.দ্র.: প্রশ্ন ২৫-এ প্রিন্টেড উত্তরপত্রে ভুলবশত "Group of related records" ছাপা থাকলেও তাত্ত্বিকভাবে Field হলো কলাম বা Category of Information, আর Group of related records হলো Table/File)*।
+
+
+* **Domain:** একটি অ্যাট্রিবিউটের জন্য অনুমোদিত বৈধ মানের সমষ্টি।
+* **Degree (Arity) vs. Cardinality:**
+* $\text{Degree} = \text{টেবিলের মোট কলাম (Attribute) সংখ্যা}$
+
+
+* $\text{Cardinality} = \text{টেবিলের মোট সারি (Tuple/Row) সংখ্যা}$
+
+
+
+### ২.২ Database Keys (অত্যন্ত গুরুত্বপূর্ণ)
+
+১. **Super Key:** এক বা একাধিক অ্যাট্রিবিউটের যেকোনো সেট যা একটি টেবিলের প্রতিটি সারি (Row)-কে স্বতন্ত্রভাবে শনাক্ত করতে পারে। (যেকোনো Super Key-এর সাথে অতিরিক্ত যেকোনো অ্যাট্রিবিউট যোগ করলেও সেটি Super Key থাকে)।
+২. **Candidate Key (Minimal Super Key):** এমন একটি Super Key যার কোনো **Proper Subset নিজে Super Key নয়**। অর্থাৎ, এটিই ন্যূনতম অ্যাট্রিবিউট সেট যা দিয়ে রেকর্ডকে অনন্যভাবে চেনা যায়।
+৩. **Primary Key:** একাধিক Candidate Key-এর মধ্য থেকে ডেটাবেজ ডিজাইনার যেটিকে মূল শনাক্তকারী হিসেবে নির্বাচন করেন।
+
+* **শর্তাবলি:** এটি অবশ্যই **Unique** হতে হবে এবং এতে কোনো **NULL** মান থাকতে পারবে না (`UNIQUE + NOT NULL`)।
+
+
+* **বাস্তব প্রয়োগ (প্রশ্ন ১১):** হাসপাতালে রোগীর `Name`, `Disease`, বা `Date of admission` ডুপ্লিকেট হতে পারে; তাই এগুলোর কোনোটিই Primary Key হতে পারে না—এর জন্য আলাদা `Patient_ID` তৈরি করতে হবে।
+৪. **Alternate Key:** যেসব Candidate Key-কে Primary Key হিসেবে নির্বাচন করা হয়নি, সেগুলোকে Alternate Key বলে।
+৫. **Unique Key:** এটিও কলামের প্রতিটি মানের স্বতন্ত্রতা (Uniqueness) নিশ্চিত করে। **পার্থক্য:** Primary Key-তে কোনো `NULL` থাকতে পারে না এবং একটি টেবিলে একটিই Primary Key থাকে; কিন্তু Unique Key-তে একটি `NULL` মান থাকতে পারে এবং একাধিক Unique Key থাকতে পারে।
+৬. **Composite Key:** দুই বা ততোধিক অ্যাট্রিবিউটের সমন্বয়ে গঠিত Primary Key বা Candidate Key (যেমন: `{Student_ID, Course_ID}`)।
+৭. **Foreign Key:** একটি টেবিলের এমন একটি কলাম যা অন্য কোনো টেবিলের (বা নিজের টেবিলের) **Primary Key**-কে নির্দেশ (Reference) করে।
+
+
+* এটি দুটি টেবিলের মধ্যে সম্পর্ক স্থাপন করে এবং **Referential Integrity** রক্ষা করে।
+
+
+* Foreign Key কলামে Duplicate মান এবং `NULL` মান থাকতে পারে।
+
+### ২.৩ Functional Dependency ও Armstrong's Axioms
+
+যদি কোনো রিলেশনে অ্যাট্রিবিউট $X$-এর মান জানা থাকলে অ্যাট্রিবিউট $Y$-এর মান নির্ভুলভাবে নির্ণয় করা যায়, তবে $Y$ ফাংশনালি $X$-এর ওপর নির্ভরশীল ($X \to Y$)। এখানে $X$ হলো **Determinant** এবং $Y$ হলো **Dependent**।
+
+* **Armstrong's Inference Rules:**
+* **Reflexivity:** যদি $Y \subseteq X$, তবে $X \to Y$।
+* **Augmentation:** যদি $X \to Y$, তবে $XZ \to YZ$।
+* **Transitivity:** যদি $X \to Y$ এবং $Y \to Z$, তবে $X \to Z$।
+* **Decomposition (প্রশ্ন ৩০):** যদি $A \to BC$ হয়, তবে $A \to B$ এবং $A \to C$ উভয়ই সত্য।
+
+
+
+
+
+---
+
+## ৩. Entity-Relationship (ER) Model ও Relational Mapping (প্রশ্ন: ১২–২২)
+
+### ৩.১ ER Diagram-এর প্রতীক ও উপাদান
+
+| উপাদান (Component) | ER প্রতীক (Symbol) | উদাহরণ ও ব্যাখ্যা |
+| --- | --- | --- |
+| **Entity (সত্তা)** | **Rectangle (আয়তক্ষেত্র)**
+
+ | বাস্তব জগতের স্বতন্ত্র বস্তু বা ধারণা, যেমন: `Student`, `Employee`, `Account`। *(Roll no বা Passport no কোনো Entity নয়, এগুলো Attribute)*।
+
+ |
+| **Weak Entity** | **Double Rectangle** | যার নিজস্ব Primary Key নেই এবং অস্তিত্বের জন্য Strong Entity-র ওপর নির্ভরশীল (যেমন: `Dependent` বা `Loan_Payment`)। |
+| **Attribute** | **Oval / Ellipse (উপবৃত্ত)** | Entity-র বৈশিষ্ট্য (যেমন: `Roll_no`, `Salary`)। Primary Key-র নিচে Underline থাকে। |
+| **Relationship** | **Diamond (রম্বস)** | দুটি Entity-র মধ্যকার সম্পর্ক (যেমন: `Enrolls`, `Works_For`)। |
+
+### ৩.২ অ্যাট্রিবিউটের প্রকারভেদ
+
+* **Simple vs. Composite Attribute:** যে অ্যাট্রিবিউটকে আর ছোট অর্থপূর্ণ অংশে ভাগ করা যায় না তা **Simple** (যেমন: `ID`, `Age`)। আর যেটিকে একাধিক উপ-অংশে ভাগ করা যায় তা **Composite Attribute** (যেমন: `Name` $\to$ `first_name, last_name`; `Address` $\to$ `city, zip`)।
+
+
+* **Single-valued vs. Multivalued Attribute:** একটি Entity-র জন্য একটিই মান থাকলে Single-valued (`NID`), আর একাধিক মান থাকতে পারলে **Multivalued** (যেমন: `Phone_Numbers`, `Skills`—ডাবল ওভাল দিয়ে দেখানো হয়)।
+* **Stored vs. Derived Attribute:** ডেটাবেজে সরাসরি সংরক্ষিত মান হলো Stored (`birth_date`), আর অন্য অ্যাট্রিবিউট থেকে হিসাব করে বের করা মান হলো **Derived Attribute** (যেমন: `birth_date` থেকে `age()`, অথবা সব কোর্সের GPA থেকে `CGPA`—ড্যাশড ওভাল দিয়ে দেখানো হয়)।
+
+
+
+### ৩.৩ Cardinality, Participation ও টেবিল রূপান্তর (ER to Relational Table Mapping)
+
+* **Cardinality Ratio:** দুটি Entity সেটের মধ্যে সম্পর্কের সংখ্যাগত অনুপাত—$1:1$, $1:N$, $N:1$, এবং $M:N$। দুটি Entity-র মধ্যে সম্ভাব্য Minimum Cardinality সেট হতে পারে $(0,0), (0,1), (1,0), (1,1)$ — মোট **৪টি**।
+
+
+* **Participation Constraint:**
+* **Total Participation (Double Line):** Entity সেটের প্রতিটি সদস্যই সম্পর্কে অংশ নিতে বাধ্য (প্রশ্ন ২০ অনুযায়ী, $E_1$ থেকে $E_2$-তে Many-to-One এবং Total participation থাকলে $E_1$-এর প্রতিটি সত্তা $E_2$-এর ঠিক একটি সত্তার সাথে যুক্ত থাকে)।
+
+
+* **Partial Participation (Single Line):** কিছু সদস্য সম্পর্কে অংশ নাও নিতে পারে।
+
+
+
+> **ER Diagram থেকে ন্যূনতম ও আদর্শ টেবিল সংখ্যা নির্ণয়ের সূত্র (প্রশ্ন ১৬–১৯):**
+> * **1:1 Relationship:** সাধারণত **২টি** টেবিল (একটির Primary Key অন্যটিতে Foreign Key হিসেবে যায়; উভয় পাশে Total participation হলে ১টি টেবিলেও মার্জ করা যায়)।
+> * **1:N (One-to-Many) Relationship:** আদর্শভাবে **২টি** টেবিল (One পাশের Primary Key-কে Many পাশের টেবিলে Foreign Key হিসেবে যুক্ত করা হয়)।
+> 
+> 
+> * **M:N (Many-to-Many) Relationship:** সবসময় **৩টি** টেবিল লাগে—দুটি Entity-র জন্য ২টি এবং Relationship-এর জন্য একটি আলাদা **Junction/Bridge Table**।
+> 
+> 
+> * **Partial Participation সহ ২টি Entity (প্রশ্ন ১৬):** ১টি রিলেশনশিপসহ ২টি Entity-তে উভয়ের Partial participation থাকলে Foreign Key পদ্ধতিতে ন্যূনতম **২টি** এবং আলাদা রিলেশন টেবিল করলে সর্বোচ্চ **৩টি** টেবিল প্রয়োজন হয়।
+> 
+> 
+> 
+> 
+
+---
+
+## ৪. Relational Algebra (প্রশ্ন: ৩১–৩২)
+
+Relational Algebra হলো একটি **Procedural Query Language**, যা রিলেশনাল টেবিলের ওপর গাণিতিক অপারেশন প্রয়োগ করে নতুন রিলেশন তৈরি করে।
+
+* **Unary Operations (একটিমাত্র টেবিলের ওপর কাজ করে):**
+
+
+1. **Selection ($\sigma$):** শর্ত (`WHERE`) সাপেক্ষে নির্দিষ্ট সারি (Row) বাছাই করে।
+2. **Projection ($\pi$):** নির্দিষ্ট কলাম (Column) বাছাই করে এবং ডুপ্লিকেট বাদ দেয়।
+3. **Rename ($\rho$):** রিলেশন বা অ্যাট্রিবিউটের নাম পরিবর্তন করে।
+
+
+* **Binary Operations (দুটি টেবিলের ওপর কাজ করে):**
+* **Union ($\cup$), Set Difference ($-$), Cartesian Product ($\times$), Intersection ($\cap$), Join ($\bowtie$)**। *(বি.দ্র.: Union, Intersection, Set Difference-এর জন্য দুটি টেবিলকে অবশ্যই Union-Compatible হতে হবে অর্থাৎ কলাম সংখ্যা ও ডেটা টাইপ সমান হতে হবে)।*
+
+
+
+
+
+**SQL থেকে Relational Algebra রূপান্তর (প্রশ্ন ৩১):**
+`SELECT marks FROM STUDENTS WHERE marks > 80`
+
+
+$$\equiv \pi_{\text{marks}}\left(\sigma_{\text{marks} > 80}(\text{STUDENTS})\right)$$
+
+
+*(প্রথমে ভেতরে $\sigma$ দিয়ে শর্তসাপেক্ষ সারি ফিল্টার হয়, তারপর বাইরে $\pi$ দিয়ে কলাম প্রজেক্ট হয়)*।
+
+---
+
+## ৫. SQL (Structured Query Language) ও Query Processing (প্রশ্ন: ৩৫–৬৮, ৮১–৯১)
+
+### ৫.১ SQL Sub-languages (DDL, DML, DCL, TCL)
+
+1. **DDL (Data Definition Language):** ডেটাবেজের স্কিমা ও টেবিল স্ট্রাকচার তৈরি, পরিবর্তন বা মুছতে ব্যবহৃত হয় (Auto-committed)।
+
+
+* কমান্ডসমূহ: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`।
+
+
+
+
+2. **DML (Data Manipulation Language):** টেবিলের ভেতরের ডেটা পরিচালনা ও কুয়েরি করতে ব্যবহৃত হয়।
+
+
+* কমান্ডসমূহ: `SELECT` (অনেক ক্ষেত্রে DQL বলা হয়), `INSERT`, `UPDATE`, `DELETE`।
+
+
+
+
+3. **DCL (Data Control Language):** ব্যবহারকারীর অ্যাক্সেস ও অনুমতি নিয়ন্ত্রণ করে।
+
+
+* কমান্ডসমূহ: `GRANT` (অনুমতি দেওয়া), `REVOKE` (অনুমতি ফিরিয়ে নেওয়া)। একাধিক ব্যবহারকারীকে সহজে অনুমতি দিতে **Role** তৈরি করে তাতে privilege দেওয়া হয়।
+
+
+
+
+4. **TCL (Transaction Control Language):** DML পরিবর্তনগুলো স্থায়ী বা বাতিল করে।
+
+
+* কমান্ডসমূহ: `COMMIT`, `ROLLBACK`, `SAVEPOINT`।
+
+
+
+
+
+> **পরীক্ষার সবচেয়ে কমন ফাঁদ: `DELETE` vs. `TRUNCATE` vs. `DROP` (প্রশ্ন ৫৭–৫৯)**
+> * **`DELETE` (DML):** `WHERE` ক্লজ দিয়ে নির্দিষ্ট সারি বা সব সারি মোছে; এটি লগ রাখে এবং `ROLLBACK` করা যায়।
+> * **`TRUNCATE` (DDL):** টেবিলের **সব সারি একসাথে মুছে দেয় কিন্তু টেবিলের স্ট্রাকচার (কলাম ও ডেটা টাইপ) অক্ষুণ্ণ রাখে**। এটি `DELETE`-এর চেয়ে দ্রুত এবং সাধারণত `ROLLBACK` করা যায় না।
+> 
+> 
+> * **`DROP` (DDL):** টেবিলের সব ডেটাসহ **সম্পূর্ণ টেবিল স্ট্রাকচারটিই ডেটাবেজ থেকে স্থায়ীভাবে মুছে ফেলে**।
+> 
+> 
+> 
+> 
+
+### ৫.২ SQL Query Execution Order ও Filtering Clauses
+
+SQL কুয়েরি লেখার ক্রম এবং ডেটাবেজ ইঞ্জিনে নির্বাহের ক্রম ভিন্ন। **Logical Execution Order:**
+
+
+$$\text{FROM} \longrightarrow \text{WHERE} \longrightarrow \text{GROUP BY} \longrightarrow \text{HAVING} \longrightarrow \text{SELECT} \longrightarrow \text{DISTINCT} \longrightarrow \text{ORDER BY}$$
+
+* সর্বপ্রথম **`FROM`** ক্লজ নির্বাহ হয় (যাতে ইঞ্জিন জানতে পারে কোন টেবিল থেকে ডেটা আনতে হবে)।
+
+
+* **`WHERE` vs. `HAVING` (প্রশ্ন ৪৩–৪৫):**
+* `WHERE` ক্লজ গ্রুপিংয়ের *আগে* একক সারি (Row) ফিল্টার করে; এতে কোনো Aggregate Function (`SUM`, `COUNT`, `AVG`, `MAX`, `MIN`) ব্যবহার করা যায় না।
+
+
+* `HAVING` ক্লজ `GROUP BY`-এর *পরে* গঠিত গ্রুপগুলোকে ফিল্টার করে; এতে Aggregate Function ব্যবহার করা যায়।
+
+
+
+
+* **`DISTINCT`:** আউটপুট থেকে ডুপ্লিকেট সারি বাদ দেয় (`SELECT DISTINCT dept FROM emp`)।
+
+
+* **`ORDER BY`:** ফলাফলকে ছোট থেকে বড় (`ASC`—ডিফল্ট) বা বড় থেকে ছোট (`DESC`) ক্রমে সাজায়।
+
+
+* **SQL Closure Property (প্রশ্ন ৪০–৪১):** SQL একটি **Non-procedural** ভাষা; এর ইনপুট একাধিক টেবিল হতে পারে, কিন্তু প্রতিটি `SELECT` কুয়েরির আউটপুট সবসময় একটি **একক টেবিল (Single Table)** হয়।
+
+
+* **Operators:** লজিক্যাল অপারেটরগুলো হলো `AND`, `OR`, `NOT` (`NOR` নামে কোনো অপারেটর SQL-এ নেই)। `LIKE` অপারেটরে `%` (০ বা ততোধিক অক্ষর) এবং `_` (ঠিক ১টি অক্ষর) ওয়াইল্ডকার্ড হিসেবে ব্যবহৃত হয়।
+
+
+
+### ৫.৩ SQL Joins
+
+দুই বা ততোধিক টেবিলের সম্পর্কিত কলামের ভিত্তিতে সারি একত্রিত করতে `JOIN` ব্যবহৃত হয়:
+
+* **INNER JOIN:** উভয় টেবিলে শর্ত পূরণকারী কেবল **ম্যাচিং সারিগুলো** রিটার্ন করে।
+
+
+* **LEFT (OUTER) JOIN:** বাম টেবিলের সব সারি এবং ডান টেবিলের ম্যাচিং সারি দেখায় (অমিল থাকলে ডান পাশে `NULL` বসে)।
+
+
+* **RIGHT (OUTER) JOIN:** ডান টেবিলের সব সারি এবং বাম টেবিলের ম্যাচিং সারি দেখায়।
+
+
+* **FULL OUTER JOIN:** উভয় টেবিলের ম্যাচিং ও নন-ম্যাচিং সব সারি দেখায়।
+
+
+* **CROSS JOIN:** দুটি টেবিলের Cartesian Product ($m \times n$ সারি) তৈরি করে।
+
+### ৫.৪ গাণিতিক ও ট্রিকি SQL কুয়েরি বিশ্লেষণ (প্রশ্ন ৬৫–৬৮)
+
+১. **`ROUND(number, decimals)` ফাংশন (প্রশ্ন ৬৫):**
+
+* `SELECT ROUND(232.420, -2)` $\rightarrow$ দ্বিতীয় প্যারামিটার `-2` মানে দশমিকের বামে ২য় অঙ্ক অর্থাৎ **শতকের ঘরে (hundreds place)** রাউন্ড করা। `232.420` সংখ্যাটি ২০০ ও ৩০০-এর মধ্যে ২০০-এর নিকটবর্তী, তাই উত্তর **200**।
+২. **`> ALL` Subquery ট্র্যাপ (প্রশ্ন ৬৬):**
+
+
+* `SELECT COUNT(*) FROM programmer WHERE SALARY > ALL (SELECT SALARY FROM programmer)`
+* কোনো সংখ্যাই টেবিলের *সকল* সংখ্যার চেয়ে বড় হতে পারে না (কারণ সর্বোচ্চ বেতনটিও নিজের চেয়ে বড় নয়, সমান)। তাই শর্তটি কখনোই সত্য হবে না এবং উত্তর হবে **0**।
+৩. **`WHERE` + `GROUP BY` গণনা (প্রশ্ন ৬৭):**
+
+
+* টেবিলে `id` = 1 (hours: 8, 8, 9), `id` = 2 (hours: 7, 8), এবং `id` = 3 (hour: 6)।
+* কুয়েরি: `SELECT id, sum(work_hour) FROM Employee WHERE work_hour > 6 GROUP BY id;`
+* প্রথমে `WHERE work_hour > 6` কার্যকর হওয়ায় `id = 3` (hour = 6) বাদ পড়বে। বাকি থাকবে `id = 1` ও `id = 2`। ফলে `GROUP BY id` করলে মোট **২টি** সারি রিটার্ন হবে।
+
+
+
+### ৫.৫ Data Types, Views, Triggers ও Embedded SQL
+
+* **Data Types:** MySQL-এ `VARCHAR`-এর সর্বোচ্চ সারি-সীমা **65,535 bytes**। `numeric(p, s)` বা `DECIMAL(2, 1)`-এ $p = \text{মোট অঙ্ক (Precision)}$ এবং $s = \text{দশমিকের পরের অঙ্ক (Scale)}$; তাই `numeric(2,1)`-এর বৈধ উদাহরণ হলো **7.2** (মোট ২ অঙ্ক, দশমিকের পর ১ অঙ্ক)।
+
+
+* **SQL Query Processing Steps:** ১. **Parsing & Translation** (সিনট্যাক্স চেক ও Relational Algebra-তে রূপান্তর) $\rightarrow$ ২. **Optimization** (সবচেয়ে সাশ্রয়ী Execution Plan নির্বাচন) $\rightarrow$ ৩. **Evaluation**।
+
+
+* **CASE in UPDATE:** একাধিক আলাদা `UPDATE` কুয়েরি চালানোর বদলে `CASE` ব্যবহার করে একসাথে আপডেট করলে একবার টেবিল স্ক্যানেই কাজ শেষ হয় এবং উল্লেখযোগ্য সময় সাশ্রয় হয়।
+
+
+* **View:** View হলো একটি **Virtual Table**, যা মূল Logical Model-এর অংশ নয় বরং External/View Level-এর অংশ। Oracle-এ View রিকম্পাইল করতে `ALTER VIEW view_name COMPILE` ব্যবহৃত হয়।
+
+
+* **Trigger:** কোনো টেবিলে `INSERT`, `UPDATE`, বা `DELETE` ইভেন্ট ঘটলে সিস্টেম কর্তৃক স্বয়ংক্রিয়ভাবে নির্বাহ হওয়া ব্লককে Trigger বলে। Oracle-এ **BEFORE**, **AFTER** এবং View-এর জন্য **INSTEAD OF** ট্রিগার সমর্থিত।
+
+
+* **Impedance Mismatch ও ODBC:** SQL হলো Set-oriented (একসাথে অনেক সারি নিয়ে কাজ করে), আর C/Java হলো Record-oriented (একটি করে রেকর্ড প্রসেস করে)—এই পার্থক্যকে **Impedance Mismatch (Manipulation of data)** বলে। ODBC-তে ডেটাবেজ সংযোগের জন্য `SQLConnect` ব্যবহৃত হয়।
+
+
+
+---
+
+## ৬. Normalization ও Functional Dependencies (প্রশ্ন: ৬৯–৮০)
+
+**Normalization** হলো ডেটাবেজ ডিজাইনের এমন একটি ধাপভিত্তিক প্রক্রিয়া যা ডেটার অপ্রয়োজনীয় পুনরাবৃত্তি (**Data Redundancy**) কমায় এবং **Insertion, Update ও Deletion Anomaly** দূর করে **Data Integrity** নিশ্চিত করে। *(মনে রাখবেন: Normalization ডুপ্লিকেট ডেটা সর্বনিম্ন পর্যায়ে কমায়—reduces duplicates, কিন্তু Foreign Key রেফারেন্সের কারণে একেবারে শূন্য করে না)*।
+
+### Normal Forms-এর তুলনামূলক ছক (1NF $\rightarrow$ BCNF)
+
+| Normal Form | যে সমস্যা দূর করে (Eliminates) | মূল শর্ত ও পরীক্ষার উদাহরণ |
+| --- | --- | --- |
+| **Unnormalized (UNF)** | — | টেবিলে Repeating groups ও পুনরাবৃত্তিমূলক ডেটা থাকে।
+
+ |
+| **1NF (First Normal Form)** | **Multi-valued ও Composite Attributes**
+
+ | প্রতিটি সেলে কেবল একটি **Atomic (অবিভাজ্য)** মান থাকতে হবে। যেমন: `Content: "Python, CSS, JS"` এক সেলে থাকলে তা 1NF ভঙ্গ করে।
+
+ |
+| **2NF (Second Normal Form)** | **Partial Functional Dependency**
+
+ | টেবিলটি 1NF-এ থাকতে হবে এবং কোনো Non-prime attribute (যে অ্যাট্রিবিউট কোনো Candidate Key-র অংশ নয়) Composite Candidate Key-র **আংশিক অংশের** ওপর নির্ভর করতে পারবে না।
+
+ |
+| **3NF (Third Normal Form)** | **Transitive Functional Dependency**
+
+ | টেবিলটি 2NF-এ থাকতে হবে এবং কোনো Non-key attribute অন্য কোনো Non-key attribute-এর ওপর নির্ভর করতে পারবে না ($A \to B \to C$, যেখানে $A$ Key এবং $B, C$ Non-key)।
+
+ |
+| **BCNF (Boyce-Codd NF)** | **Non-superkey Determinants** | প্রতিটি Non-trivial functional dependency $X \to Y$-এর জন্য বামপাশের $X$ (**Determinant**) অবশ্যই একটি **Super Key / Candidate Key** হতে হবে।
+
+ |
+| **4NF (Fourth Normal Form)** | **Multi-valued Dependency (MVD)** | BCNF-এ থাকতে হবে এবং কোনো Non-trivial Multi-valued dependency ($X \twoheadrightarrow Y$) থাকবে না। |
+
+> **দ্রুত মনে রাখার সূত্র (2NF, 3NF, BCNF সবগুলোই Functional Dependency ব্যবহার করে):**
+> 
+> 
+> * **1NF:** Atomic Values (No multi-valued/composite)
+> * **2NF:** No **Partial** Dependency (Key-র অংশের ওপর নির্ভরতা নয়)
+> * **3NF:** No **Transitive** Dependency (Non-key-র ওপর নির্ভরতা নয়)
+> * **BCNF:** Every Determinant ($X$) must be a **Candidate/Super Key**
+> 
+> 
+
+---
+
+## ৭. Transaction Management, ACID, Concurrency ও Recovery (প্রশ্ন: ৯২–১০৮)
+
+### ৭.১ ACID Properties (ব্যাংকিং সিস্টেমের প্রাণ)
+
+একটি **Transaction** হলো ডেটাবেজ কাজের একক যৌক্তিক ইউনিট (Logical Unit of Work)। সফলভাবে শেষ হলে তাকে **Committed** অবস্থা বলে এবং `COMMIT` কমান্ড দিয়ে তা সেভ করা হয়।
+
+১. **Atomicity (All-or-Nothing নীতি):** ট্রানজ্যাকশনের সব অপারেশন সম্পূর্ণরূপে সম্পন্ন হবে, অথবা একটিও হবে না (ব্যর্থ হলে সব পরিবর্তন পূর্বাবস্থায় ফিরে যাবে বা **Rollback** হবে)।
+
+* *ব্যাংকিং উদাহরণ (প্রশ্ন ৯৬):* এক অ্যাকাউন্ট থেকে টাকা ডেবিট হওয়ার পর অন্য অ্যাকাউন্টে ক্রেডিট হওয়ার আগেই সিস্টেম ক্র্যাশ করলে **Atomicity** ডেবিট হওয়া টাকাটি Rollback করে দেয়।
+২. **Consistency:** ট্রানজ্যাকশন শুরুর আগে এবং সফলভাবে শেষ হওয়ার পর ডেটাবেজ অবশ্যই একটি বৈধ ও সামঞ্জস্যপূর্ণ অবস্থায় (Integrity constraints বজায় রেখে) থাকবে (যেমন: ফান্ড ট্রান্সফারের আগে ও পরে দুটি অ্যাকাউন্টের মোট ব্যালেন্স সমান থাকা)।
+৩. **Isolation:** একাধিক ট্রানজ্যাকশন একই সাথে (Concurrently) চললেও একটির অন্তর্বর্তীকালীন কাজ অন্যটিকে প্রভাবিত করবে না; প্রতিটি ট্রানজ্যাকশন মনে করবে সে একাই সিস্টেমে চলছে।
+৪. **Durability:** ট্রানজ্যাকশন একবার `COMMIT` হয়ে গেলে, এরপর বিদ্যুৎ চলে গেলেও বা সিস্টেম ক্র্যাশ করলেও সেই পরিবর্তন হার্ডডিস্কে স্থায়ীভাবে সংরক্ষিত থাকবে। এটি **Recovery Manager** ও লগ ফাইলের মাধ্যমে নিশ্চিত করা হয়।
+
+
+
+### ৭.২ Concurrency Control Anomalies ও Serializability
+
+একাধিক ট্রানজ্যাকশন একসাথে চললে যে সমস্যাগুলো দেখা দেয়:
+
+* **Dirty Read (Uncommitted Dependency — প্রশ্ন ১০২):** ট্রানজ্যাকশন $T_1$ কোনো ডেটা আপডেট করার পর `COMMIT` করার আগেই যদি $T_2$ সেই অস্থায়ী মানটি পড়ে নেয় (এবং পরে $T_1$ যদি Rollback করে), তবে $T_2$ ভুল বা "Dirty" ডেটা পায়।
+
+
+* **Lost Update:** দুটি ট্রানজ্যাকশন একই ডেটা পড়ে আপডেট করলে একটির আপডেট অন্যটির দ্বারা মুছে যায়।
+* **Unrepeatable Read:** একটি ট্রানজ্যাকশন একই সারি দুবার পড়লে মাঝখানে অন্য ট্রানজ্যাকশনের আপডেটের কারণে ভিন্ন মান পায়।
+* **Phantom Read:** একটি ট্রানজ্যাকশন একই শর্তে দুবার কুয়েরি চালালে মাঝখানে অন্য ট্রানজ্যাকশন নতুন সারি `INSERT` বা `DELETE` করায় ভিন্ন সংখ্যক সারি পায়।
+* **Cascadeless Schedule:** কোনো ট্রানজ্যাকশন অন্য ট্রানজ্যাকশনের `COMMIT` না হওয়া ডেটা পড়তে পারে না; ফলে **Dirty Read** এবং Cascading Rollback প্রতিরোধ হয়।
+
+
+* **Conflict Serializability (প্রশ্ন ১০৪):** একটি Concurrent Schedule তখনই **Conflict-Serializable** হবে যদি এবং কেবল যদি তার **Precedence Graph (Serialization Graph)-এ কোনো চক্র না থাকে অর্থাৎ গ্রাফটি Acyclic (DAG) হয়**।
+
+
+
+### ৭.৩ Locking Protocols ও Crash Recovery
+
+* **Lock-এর প্রকারভেদ:**
+* **Shared Lock (S-Lock):** কেবল **Read** অপারেশনের অনুমতি দেয় (একাধিক ট্রানজ্যাকশন একসাথে S-Lock নিতে পারে)।
+
+
+* **Exclusive Lock (X-Lock):** **Read এবং Write (Insert/Update/Delete)** উভয় অপারেশনের অনুমতি দেয় (একসময়ে কেবল একটি ট্রানজ্যাকশন X-Lock নিতে পারে)।
+
+
+* **Two-Phase Locking (2PL) Protocol (প্রশ্ন ১০৫–১০৬):**
+* **Growing Phase:** ট্রানজ্যাকশন নতুন Lock অর্জন করতে পারে, কিন্তু কোনো Lock ছাড়তে (Release) পারে না।
+
+
+* **Shrinking Phase:** ট্রানজ্যাকশন Lock ছাড়তে পারে, কিন্তু কোনো নতুন Lock নিতে পারে না।
+
+
+* **Strict 2PL / Rigorous 2PL:** Cascading Abort ঠেকাতে ট্রানজ্যাকশন `COMMIT` বা `ABORT` না হওয়া পর্যন্ত **সব লক (বিশেষত Exclusive লক)** ধরে রাখে।
+
+
+
+
+* **Write-Ahead Logging (WAL — প্রশ্ন ১০৮):** ক্র্যাশ রিকভারি নিশ্চিত করার মূলনীতি হলো—মূল ডেটা পেজ ডিস্কে লেখার (Flush) **আগেই** সংশ্লিষ্ট **Log Record** স্থায়ী স্টোরেজে (ডিস্কে) লিখতে হবে।
+
+
+* **Oracle Background Process:** Oracle DBMS-এ **LGWR (Log Writer)** একটি **Background Process**, যা মেমোরির Redo Log Buffer থেকে ডিস্কের Redo Log File-এ লগ লেখে।
+
+
+
+---
+
+## ৮. Indexing, File Organization, RAID ও Data Warehousing (প্রশ্ন: ১০৯–১২১)
+
+### ৮.১ Indexing ও B/B+ Tree
+
+**Index** হলো একটি সহায়ক ডেটা স্ট্রাকচার যা পুরো টেবিল স্ক্যান (Full Table Scan) না করে সরাসরি কাঙ্ক্ষিত রেকর্ডের ঠিকানায় পৌঁছে দিয়ে **ডেটা উত্তোলনের গতি (Data Retrieval Speed) বহুগুণ বাড়িয়ে দেয়**। *(তবে অতিরিক্ত ইনডেক্স থাকলে `INSERT/UPDATE/DELETE` কিছুটা ধীর হয়)*।
+
+* **B+ Tree (প্রশ্ন ১১১–১১২):** আধুনিক RDBMS-এ ইনডেক্সিংয়ের আদর্শ ডেটা স্ট্রাকচার।
+
+
+* **Internal Nodes:** কেবল সার্চ Key এবং Child Pointer থাকে (কোনো প্রকৃত ডেটা থাকে না)।
+
+
+* **Leaf Nodes:** **সব প্রকৃত ডেটা (বা ডেটা রেকর্ড পয়েন্টার) কেবল Leaf Node-এ থাকে** এবং সব Leaf Node একটি Linked List হিসেবে পরস্পর যুক্ত থাকে, যা Range Query (`BETWEEN`, `>`, `<`) অত্যন্ত দ্রুত করে।
+
+
+
+
+* **B-Tree গাণিতিক সূত্র (প্রশ্ন ১১৩):**
+যদি একটি B-Tree নোডে সর্বোচ্চ $p$ সংখ্যক পয়েন্টার (Order = $p$) থাকতে পারে, তবে:
+* সর্বোচ্চ Key সংখ্যা $= p - 1$
+* Non-root / Leaf নোডে ন্যূনতম পয়েন্টার $= \lceil p/2 \rceil$
+* **Leaf নোডে ন্যূনতম Key সংখ্যা:**
+
+$$\text{Min Keys} = \left\lceil \frac{p}{2} \right\rceil - 1$$
+
+
+
+*উদাহরণ:* $p = 7$ হলে, $\text{Min Keys} = \lceil 7/2 \rceil - 1 = 4 - 1 = \mathbf{3}$।
+
+
+
+
+* **Bitmap Index (প্রশ্ন ১১৪):** যেসব কলামে স্বতন্ত্র মানের সংখ্যা খুব কম (**Low-Cardinality Columns**, যেমন: `Gender`, `Marital_Status`, `Loan_Status`), সেখানে বিট অ্যারে ব্যবহার করে দ্রুত লজিক্যাল অপারেশন (`AND/OR`) চালানোর জন্য Bitmap Index সবচেয়ে উপযোগী।
+
+
+
+### ৮.২ File Organization ও RAID
+
+* **Clustering File Organization (প্রশ্ন ১১৫):** দুটি ভিন্ন কিন্তু সম্পর্কিত টেবিলের (যেমন `Department` এবং `Employee`) সম্পর্কযুক্ত রেকর্ডগুলোকে একসাথে একই ডিস্ক ব্লকে সংরক্ষণ করার পদ্ধতিকে Clustering File Organization বলে, যা `JOIN` অপারেশনকে অনেক দ্রুত করে।
+
+
+* **RAID (Redundant Array of Independent Disks — প্রশ্ন ১১৬):** একাধিক অপেক্ষাকৃত কম দামি ডিস্ক ড্রাইভকে একত্রে যুক্ত করে **I/O পারফরম্যান্স বৃদ্ধি, খরচ কমানো এবং Fault Tolerance (ডেটা সুরক্ষা)** নিশ্চিত করা হয়।
+
+
+
+### ৮.৩ Data Warehouse, Data Mining ও Dark Data
+
+* **Data Warehouse:** প্রতিষ্ঠানের বিভিন্ন উৎস (OLTP ডেটাবেজ) থেকে ঐতিহাসিক ও বিষয়ভিত্তিক ডেটা সংগ্রহ, পরিমার্জন (ETL) এবং একত্রিত করে বিশ্লেষণের উপযোগী কেন্দ্রীয় ভান্ডার তৈরি করা।
+
+
+* **Data Mining:** বিশাল ডেটাসেট বা Data Warehouse থেকে লুকানো, অজানা ও মূল্যবান প্যাটার্ন বা প্রবণতা খুঁজে বের করার প্রক্রিয়া।
+
+
+* **সঠিক ক্রম (প্রশ্ন ১১৯):** প্রথমে **Data Warehouse** তৈরি করা হয় এবং *তারপর* তার ওপর **Data Mining** চালানো হয় (উল্টোটি মিথ্যা)।
+
+
+* **Market Basket Analysis (প্রশ্ন ১২০):** সুপারশপ বা ই-কমার্সে গ্রাহকরা কোন পণ্যগুলোর সাথে কোন পণ্য বেশি কেনেন তা বিশ্লেষণ করা **Association Rule Mining** (যেমন Apriori অ্যালগরিদম)-এর অন্তর্ভুক্ত।
+
+
+
+
+* **Dark Data (প্রশ্ন ১২১):** কোনো প্রতিষ্ঠান দৈনন্দিন কার্যক্রমে যে বিপুল পরিমাণ ডেটা সংগ্রহ ও সংরক্ষণ করে কিন্তু কখনোই বিশ্লেষণ বা ব্যবসায়িক সিদ্ধান্তে ব্যবহার করে না (**Unused Data**), তাকে Dark Data বলে।
+
+
+
+---
+
+## ৯. শেষ মুহূর্তের কুইক রিভিশন চেকলিস্ট (Common Traps & Golden Rules)
+
+* **Primary Key:** `UNIQUE + NOT NULL`। **Candidate Key:** Minimal Super Key (যার কোনো proper subset Super Key নয়)।
+
+
+* **SQL Execution Order:** `FROM` সবার আগে নির্বাহ হয়; `WHERE`-এ Aggregate Function বসে না, `HAVING`-এ বসে।
+
+
+* **Drop vs. Truncate:** `TRUNCATE` শুধু ডেটা মোছে (স্ট্রাকচার থাকে); `DROP` ডেটাসহ পুরো টেবিল স্ট্রাকচার মুছে ফেলে।
+
+
+* **Normalization:** `1NF` = Atomic value; `2NF` = No Partial Dependency; `3NF` = No Transitive Dependency; `BCNF` = Determinant অবশ্যই Candidate/Super Key।
+
+
+* **ACID:** Crash হলে Rollback = **Atomicity**; Commit-এর পর ক্র্যাশ হলেও ডেটা টিকে থাকা = **Durability**; Uncommitted ডেটা পড়া = **Dirty Read**।
+
+
+* **Conflict Serializability:** Precedence Graph অবশ্যই **Acyclic** হতে হবে।
+
+
+* **B+ Tree:** প্রকৃত ডেটা থাকে **Leaf Node**-এ। **Bitmap Index:** **Low-cardinality** কলামের জন্য সেরা।
